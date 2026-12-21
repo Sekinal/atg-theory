@@ -1,12 +1,28 @@
 # Foundations of Arithmetic Tensor Geometry
 
-*Volume I · Widths, entropy, heights and canonical tensors*
-
-*Volume II · Hyperbolic limits, multisite arithmetic, Lie algebras and spectral moduli*
+**18 chapters** · [Grand map](theorems/00_referee_audit_vol3.md#the-complete-18-chapter-grand-map-of-arithmetic-tensor-geometry) · [Referee audits](#referee-audits) · [Discovery engine](#discovery-engine) · [17 Python verifiers](#reproducing-the-checks) · [Lean 4.37.1 library](#lean-4-library)
 
 What does it cost to share a symbol among several sites? A wire measures the distance between two sites. A common alphabet on three sites can distinguish geometries with the same pairwise distances. Even when every shared alphabet has the same cost, other tensors can distinguish the prices.
 
-[Volume I referee audit](theorems/00_referee_audit.md) · [Volume II referee audit](theorems/00_referee_audit_vol2.md) · [Grand Synthesis of Volumes I & II](theorems/00_referee_audit_vol2.md#grand-synthesis-of-volumes-i--ii) · [Python checks](#reproducing-the-checks) · [Lean 4 library](#lean-4-library)
+The monograph develops this question from finite tensor restrictions to geometry, arithmetic heights and dynamics. The four closing chapters trace the existence proofs, compute examples with [`atg_solve`](atg_solve/), connect prices to operator scaling and compare the underlying arguments with Alpöge’s Project 14.
+
+| Reading route | Chapters | Start here |
+|---|---|---|
+| [Volume I](#volume-i--foundations) | I–IV | Width, entropy, heights and canonical tensors |
+| [Volume II](#volume-ii--extensions-and-moduli) | V–VIII | Hyperbolic limits, multisite arithmetic, Lie algebras and price spaces |
+| [Volume III](#volume-iii--rigidity-and-obstructions) | IX–XIII | Valuations, spectral metrics, gluing, slopes and nonassociativity |
+| [Dynamics](#dynamics) | XIV | Histories, digit circuits and periodic orbits |
+| [Strategic pillars](#strategic-pillars) | XV–XVIII | Existence, discovery, scaling and source reconstruction |
+
+## Referee audits
+
+Read the verdicts alongside the chapters. Corrections and later resolutions are collected in the audits.
+
+| Report | Coverage | Editorial guide |
+|---|---|---|
+| [Volume I](theorems/00_referee_audit.md#verdicts) | I–IV | [Prescribed degrees and rational places](theorems/00_referee_audit.md#equality-at-prescribed-degree) |
+| [Volume II](theorems/00_referee_audit_vol2.md#verdicts) | V–VIII | [Constant-field existence](theorems/00_referee_audit_vol2.md#the-constant-field-input), [octonion table](theorems/00_referee_audit_vol2.md#cartan-multiplicity-and-the-octonion-table) and [six-point inversion](theorems/00_referee_audit_vol2.md#the-six-point-inversion) |
+| [Volume III, Dynamics and pillars](theorems/00_referee_audit_vol3.md#verdicts) | IX–XVIII | [Five-site book test](theorems/00_referee_audit_vol3.md#x-and-xv--the-book-settles-the-five-site-test), [finite separation repair](theorems/00_referee_audit_vol3.md#xi--repair-of-the-finite-separation-argument) and [engine review](theorems/00_referee_audit_vol3.md#xvi--engine-review-and-a-reproducible-input-failure) |
 
 ## One triangle, three realizations
 
@@ -20,7 +36,7 @@ Place three sites at pairwise distance two. Join each pair by an independent wir
 
 Equal-budget capacity measures the largest asymptotic log-price when each local dimension grows at most as $e^N$ and the price is divided by $N$. The two tripod rows show why distances leave the width undetermined. The first two rows agree on the width of every subset. Their [format capacities](theorems/08_spectral_topology_uniqueness.md#L161-L174) still differ. In characteristic two the tensor $\mathsf W=e_{100}+e_{010}+e_{001}$ already separates those prices by $\log(32/27)$ nats. This is the [exact diameter of the binary format](theorems/08_spectral_topology_uniqueness.md#L182-L234) at the fixed distances and width $3$.
 
-The [tripod bound and contact inputs](theorems/04_canonical_calculus.md#L89-L99) give the multiplication comparison. The [tripod profiles](theorems/08_spectral_topology_uniqueness.md#L240-L267) describe the intermediate widths. A spectral coordinate need not be an integer or give a one-step restriction.
+The [tripod bound and contact inputs](theorems/04_canonical_calculus.md#L89-L98) give the multiplication comparison. The [tripod profiles](theorems/08_spectral_topology_uniqueness.md#L240-L267) describe the intermediate widths. A spectral coordinate need not be an integer or give a one-step restriction.
 
 ## Volume I · Foundations
 
@@ -31,8 +47,6 @@ The [tripod bound and contact inputs](theorems/04_canonical_calculus.md#L89-L99)
 | [III · Arithmetic Tensor Heights and Global Function-Field ATG](theorems/03_function_field_heights.md) | Finite places recover the cold term of a number-field height. Over $\mathbb F_q(t)$ a cut gives an explicit local model and Northcott finiteness. | [Heights](scripts/verify_03_heights.py) |
 | [IV · An Eulerian Calculus of Canonical Tensors](theorems/04_canonical_calculus.md) | Wire factorizations, block sums and entropy extraction evaluate or bound matrix multiplication, split algebras, alternating tensors, $\mathsf W$ and large Coppersmith–Winograd tensors. | [Calculus](scripts/verify_04_calculus.py) |
 
-Read the [Volume I audit](theorems/00_referee_audit.md) alongside the chapters. Its [prescribed-degree correction](theorems/00_referee_audit.md#equality-at-prescribed-degree) explains why the number of rational places constrains equality in Chapter III. Chapter VI gives the corresponding count for labelled blocks.
-
 ## Volume II · Extensions and moduli
 
 | Chapter | Central result | Python verifier |
@@ -42,7 +56,32 @@ Read the [Volume I audit](theorems/00_referee_audit.md) alongside the chapters. 
 | [VII · The ATG Spectrum of Simple Lie Algebras, Octonions, and the Cross-Product Gap](theorems/07_lie_algebra_spectra.md) | The alternating three-tensor has square subrank six. Root frames and split multiplication tables give asymptotic subranks for Lie brackets and octonion tensors under the stated field hypotheses. | [Lie spectra](scripts/verify_07_lie_spectra.py) |
 | [VIII · The Space of Tensor Prices](theorems/08_spectral_topology_uniqueness.md) | Four-label realizability is equivalent to CAT(0) embeddability. Segment prices are unique. Triangle fibers admit continuous deformations, and fixed-width closed convex hulls have unique representing measures. | [Spectral topology](scripts/verify_08_spectral_topology.py) |
 
-The [Volume II audit](theorems/00_referee_audit_vol2.md#verdicts) reviews all 28 named results. It supplies the [constant-field input from Euclidean existence](theorems/00_referee_audit_vol2.md#the-constant-field-input), corrects a [worked octonion product](theorems/00_referee_audit_vol2.md#cartan-multiplicity-and-the-octonion-table) and repairs the [six-point inversion proof](theorems/00_referee_audit_vol2.md#the-six-point-inversion).
+## Volume III · Rigidity and obstructions
+
+| Chapter | Central result | Python verifier |
+|---|---|---|
+| [IX · Hadwiger–Minkowski rigidity](theorems/09_hadwiger_higher_volumes.md) | On a positive-measure set, a continuous rigid-motion-invariant valuation giving ordinary widths must be a nonnegative multiple of mean width. Graded tensors admit higher volumes under restricted maps. | [Hadwiger](scripts/verify_09_hadwiger.py) |
+| [X · Spectral metrics](theorems/10_schoenberg_spectral_metrics.md) | Unweighted graph metrics are spectral exactly for block graphs. A finite two-distance table tests a whole product of stars. | [Schoenberg](scripts/verify_10_schoenberg.py) |
+| [XI · Information geometry and Čech gluing](theorems/11_hessian_cech_moduli.md) | The Gibbs Hessian measures fluctuations. Prices glue through a point, yet compatible triples on a tripod can fail to extend. | [Hessian and gluing](scripts/verify_11_hessian_cech.py) |
+| [XII · Arakelov slopes and GIT stability](theorems/12_arakelov_git_slopes.md) | Finite-place losses yield a split slope polygon for fixed block lists. Complex norm minimization tests balance at infinity. | [Arakelov and GIT](scripts/verify_12_arakelov_git.py) |
+| [XIII · Nonassociative obstructions](theorems/13_nonassociative_obstructions.md) | Split octonion multiplication has subrank four. The four-party associator has asymptotic subrank seven, with a paired cut of rank 20 in characteristic two and 21 otherwise. | [Nonassociativity](scripts/verify_13_nonassociative.py) |
+
+**A consequence across volumes.** With the spectral plane and CAT(0) results used in [XV](theorems/15_founding_existence.md#L198-L243), a priced three-page book realizes $D_{2,3}$ at cross distance $\sqrt2$. Five sites then suffice to go beyond a Euclidean core with pendants. A 60-site subset violates 1-negative type. The [audit derives both conclusions](theorems/00_referee_audit_vol3.md#x-and-xv--the-book-settles-the-five-site-test) and explains why the tripod’s length price still cannot extend to this product.
+
+## Dynamics
+
+| Chapter | Central result | Python verifier |
+|---|---|---|
+| [XIV · Non-analytic $p$-adic dynamics and Ruelle pressure](theorems/14_padic_dynamics_ergodic.md) | Readable histories recover pressure. Two isometrically conjugate ergodic systems can have linear and quadratic digit costs. Marked branch tensors bound cycle complexity. | [Dynamics](scripts/verify_14_dynamics.py) |
+
+## Strategic pillars
+
+| Pillar and chapter | Central result | Computational companion |
+|---|---|---|
+| 1 · [XV · Founding existence](theorems/15_founding_existence.md) | Spectral flats give cold prices and books. The height obstruction, sample selection and descent explain the arithmetic input. Hasse jets bound local envelopes on the projective line. | [Existence](scripts/verify_15_existence.py) |
+| 2 · [XVI · Computing prices, orbit entropy and thermal slopes](theorems/16_atg_solve_engine.md) | Fano line weights give a capacity formula. Three-party projections with the same one-body spectra realize complex border ranks 3, 4 and 5. | [Discovery](atg_solve/discover.py) · [Tests](atg_solve/test_engine.py) |
+| 3 · [XVII · Operator scaling and non-commutative rank](theorems/17_git_operator_scaling.md) | Determinant witnesses transfer arithmetic bounds to operator capacity. Subgroup reveal costs test Brascamp–Lieb feasibility. | [GIT and scaling](scripts/verify_17_git_scaling.py) |
+| 4 · [XVIII · Mathematical archaeology](theorems/18_archaeology_recovery.md) | Shifted crossings, integral separation, amplification and pinned extension recover the proof structure. Two shift arguments yield the same [no-fork inequality in Project 14 and ATG](theorems/18_archaeology_recovery.md#L312-L338). | [Archaeology](scripts/verify_18_archaeology.py) |
 
 ## Reading the formulas
 
@@ -74,33 +113,56 @@ $$
 
 The two agree through $z=xy/(x+y)$. Equal unit weights give $2$ and $9/4$. The same two growth exponents reappear for [the plane coordinate and asymptotic rank of the type A bracket](theorems/07_lie_algebra_spectra.md#L225-L254).
 
+## Discovery engine
+
+[`atg_solve`](atg_solve/__init__.py) is the computational companion to Chapter XVI. It runs directly from the repository root. [Widths](atg_solve/widths.py) handles Gaussian formulas and metric tests. [Spectral bounds](atg_solve/spectral_bounds.py) computes rank intervals, support and orbit searches, and Koszul lower bounds. [Thermal slopes](atg_solve/thermal_slopes.py) computes local orders, block and matrix curves, and numerical capacity estimates.
+
+```python
+from atg_solve import spectral_bounds, thermal_slopes, widths
+
+print(widths.gaussian_width([(0, 0), (3, 0), (0, 4)]))  # 6.0
+print(spectral_bounds.omega_tripod(1, 1, 1))            # 2.25
+
+curve = thermal_slopes.matrix_curve([[2, 0], [0, 3]])
+print(curve.hot, curve.mu(1), curve.content)           # log(sqrt(6)), log(2), 0
+```
+
+The [output guide](theorems/16_atg_solve_engine.md#L12-L28) distinguishes exact representations, bounds and searches. For large mixed-sign integers, construct `np.array(data, dtype=object)` directly from Python integers before rank calculations. The [audit reproduces a rounding failure](theorems/00_referee_audit_vol3.md#xvi--engine-review-and-a-reproducible-input-failure). A small marginal residual describes the numerical iterate. The [odd-dimensional Koszul conjecture](theorems/16_atg_solve_engine.md#L287-L296) remains open beyond the verified dimensions.
+
 ## Reproducing the checks
 
-Run from the repository root with assertions enabled. Chapters III and VI use the standard library. The other six use NumPy. The referee run used Python 3.14.6 and NumPy 2.5.1. For another interpreter choose a compatible NumPy release. Chapter III uses `math.lcm`, available from Python 3.9.
+Use Python 3.10 or newer with a compatible NumPy release. The referee run used Python 3.14.6 and NumPy 2.5.1. From the repository root, create an environment and keep Python assertions enabled.
 
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python3 -m pip install numpy==2.5.1
-
-python3 -B scripts/verify_01_curvature.py
-python3 -B scripts/verify_02_duality.py
-python3 -B scripts/verify_03_heights.py
-python3 -B scripts/verify_04_calculus.py
-python3 -B scripts/verify_05_hyperbolic.py
-python3 -B scripts/verify_06_multisite_ff.py
-python3 -B scripts/verify_07_lie_spectra.py
-python3 -B scripts/verify_08_spectral_topology.py
+python3 -m pip install numpy
 ```
 
-The scripts check finite constructions, arithmetic and numerical estimates. The [Volume I evidence](theorems/00_referee_audit.md#computational-evidence-and-limits) and [Volume II evidence](theorems/00_referee_audit_vol2.md#computational-evidence-and-reproducibility) distinguish exact checks from numerical tests and identify the existence and asymptotic arguments that require proofs.
+Run all 17 standalone verifiers, then Chapter XVI’s unit tests and discovery experiment. The subshell stops on the first failed check.
+
+```sh
+(
+  set -e
+  export PYTHONDONTWRITEBYTECODE=1
+  for verifier in scripts/verify_*.py
+  do
+    python3 "$verifier"
+  done
+  python3 -m unittest -v atg_solve.test_engine
+  python3 -m atg_solve.discover
+)
+```
+
+Each chapter table links its individual verifier. Chapter XVI uses the package in place of a standalone script. The referee run passed all 17 scripts and all 15 tests, and reproduced the [five discovery tables](theorems/16_atg_solve_engine.md#L175-L236). See the evidence notes for [Volume I](theorems/00_referee_audit.md#computational-evidence-and-limits), [Volume II](theorems/00_referee_audit_vol2.md#computational-evidence-and-reproducibility) and [Volume III through the pillars](theorems/00_referee_audit_vol3.md#computational-evidence) for the limits of finite verification.
 
 ## Lean 4 library
 
-The [entry point](ATG.lean) imports nine mathematical modules and the [axiom report](ATG/AxiomsCheck.lean). The [toolchain](lean-toolchain) selects Lean 4.37.1. With Lean and Lake available through `elan`, build the [default library target](lakefile.lean) from the root.
+The standalone [library entry point](ATG.lean) imports **15 mathematical modules** and the separate [`ATG/AxiomsCheck` report](ATG/AxiomsCheck.lean). The [toolchain](lean-toolchain) pins Lean 4.37.1. The [Lake project](lakefile.lean) has no Mathlib dependency. With `elan` and Lake available, run
 
 ```sh
 lake build
+lake env lean ATG/AxiomsCheck.lean
 ```
 
 | Module | Selected formal content |
@@ -109,18 +171,24 @@ lake build
 | [ATG/Core/Price](ATG/Core/Price.lean) | Log-cost axioms, pullbacks, the maximum rule and reveal bounds |
 | [ATG/Geometry/Curvature](ATG/Geometry/Curvature.lean) | Tripod and circle obstructions, cut widths and intersecting submodularity |
 | [ATG/Geometry/Hyperbolic](ATG/Geometry/Hyperbolic.lean) | Tour increments, four-site detours, fifth-site obstruction and hexagon Gram certificates |
+| [ATG/Geometry/Hadwiger](ATG/Geometry/Hadwiger.lean) | Zero-wire collapse, higher-degree scaling and both signs of area differences |
+| [ATG/Geometry/SpectralMetrics](ATG/Geometry/SpectralMetrics.lean) | Ultrametric comparisons, a product obstruction and a rational seven-point negative-type violation |
 | [ATG/Arithmetic/Height](ATG/Arithmetic/Height.lean) | Weighted local maxima, projective invariance and height additivity |
 | [ATG/Arithmetic/FunctionField](ATG/Arithmetic/FunctionField.lean) | Polynomial orders over $\mathbb F_2[t]$, two-error threshold and binomial jet estimates |
+| [ATG/Arithmetic/GITCapacity](ATG/Arithmetic/GITCapacity.lean) | Integral basis changes, balanced alternating tuple, invertible blow-up and shrunk subspace |
 | [ATG/Calculus/Canonical](ATG/Calculus/Canonical.lean) | Tripod optimization, Euclidean bounds and alternating contractions |
 | [ATG/Calculus/LieOctonion](ATG/Calculus/LieOctonion.lean) | Integral matrix multiplication restriction, octonion identities and $\mathfrak{sl}_2$ trace calculations |
+| [ATG/Calculus/Associator](ATG/Calculus/Associator.lean) | Compact octonion associator, alternation and weighted Fano marginals |
 | [ATG/Spectral/Moduli](ATG/Spectral/Moduli.lean) | Four-point negative type, binary ratio and strict midpoint defect |
-| [ATG/AxiomsCheck](ATG/AxiomsCheck.lean) | Separate `#print axioms` reports for selected declarations and constructions |
+| [ATG/Spectral/InformationGeometry](ATG/Spectral/InformationGeometry.lean) | The 47-copy obstruction, wire error threshold and linearized block law |
+| [ATG/Dynamics/Transfer](ATG/Dynamics/Transfer.lean) | Branch composition, periodic returns, binary carries and squared-distance interpolation |
 
-The local library formalizes selected results. Its price model uses rational costs and a parameter for the positive-width sum operation. The [reference excerpts](reference/) come from a separate development with upstream `OAI.*` imports. The [source audit](theorems/00_referee_audit_vol2.md#what-the-21-reference-files-establish) distinguishes definitions, class hypotheses and proved declarations.
+The local library formalizes selected results. Its price model uses rational costs and a parameter for the positive-width sum operation. The [reference collection](reference/) includes separate upstream Lean excerpts and release records. The [Chapter XVIII comparison](theorems/18_archaeology_recovery.md#L270-L338) explains their scope. The [source audit](theorems/00_referee_audit_vol2.md#what-the-21-reference-files-establish) distinguishes definitions, class hypotheses and proved declarations.
 
 ## Open questions
 
 - [Hyperbolic realization](theorems/05_hyperbolic_existence.md#L325-L329) asks whether one price realizes the metric on all of $\mathbb H^2$ and whether it can attain every Crofton width. The centered hexagon excludes Hilbert cores with pendants.
 - [Arithmetic uniformity](theorems/06_multisite_function_field.md#L411-L415) asks whether one genuine thermal sample per place works for every test, and whether general thermal finiteness holds at low temperatures.
 - [Canonical tensor prices](theorems/07_lie_algebra_spectra.md#L403-L408) remain undetermined for the equilateral cross product and octonions. The Cartan multiplicity in positive characteristic is also open in general.
-- [Spectral geometry and uniqueness](theorems/08_spectral_topology_uniqueness.md#L333-L338) asks about five-site sufficiency, universal negative type, the topology of triangle fibers and variation of global cold prices.
+- [Metric products](theorems/10_schoenberg_spectral_metrics.md#L305-L310) remain open for general $\ell_2$ products, including the $D_{3,4}$ endpoint. The [topology of triangle fibers](theorems/08_spectral_topology_uniqueness.md#L333-L338) is a separate question.
+- [Operator scaling](theorems/17_git_operator_scaling.md#L292-L298) asks how efficiently integral blow-ups can certify capacity and when thermal lower bounds extend beyond repeated balanced blocks.
