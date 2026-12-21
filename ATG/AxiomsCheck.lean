@@ -1,0 +1,154 @@
+import ATG.Core.Layout
+import ATG.Core.Price
+import ATG.Geometry.Curvature
+import ATG.Arithmetic.Height
+import ATG.Calculus.Canonical
+
+/-! Kernel dependency reports for every public theorem and the principal constructions. -/
+
+-- Layout
+#print axioms ATG.mem_grid
+#print axioms ATG.grid_nodup
+#print axioms ATG.live_tmul
+#print axioms ATG.Layout.ext
+#print axioms ATG.Layout.prod
+#print axioms ATG.Layout.map
+#print axioms ATG.Layout.Supported.map
+#print axioms ATG.Layout.map_id
+#print axioms ATG.Layout.map_comp
+#print axioms ATG.Layout.map_prod
+#print axioms ATG.Layout.shared
+#print axioms ATG.Layout.shared_prod
+#print axioms ATG.Layout.shared_map
+#print axioms ATG.Layout.Pure.map
+#print axioms ATG.Layout.Pure.comap
+#print axioms ATG.Layout.Pure.tmul
+#print axioms ATG.Layout.pure_id
+#print axioms ATG.IsBlock.subset
+#print axioms ATG.IsBlock.map
+#print axioms ATG.total_cons
+#print axioms ATG.total_zero
+#print axioms ATG.total_single
+#print axioms ATG.label_tmul
+#print axioms ATG.label_blocks
+#print axioms ATG.contract_id
+#print axioms ATG.Res.refl
+#print axioms ATG.total_add
+#print axioms ATG.total_scale
+#print axioms ATG.total_grid
+#print axioms ATG.parallel
+#print axioms ATG.contract_parallel
+#print axioms ATG.Res.parallel_step
+#print axioms ATG.Res.tensor
+#print axioms ATG.contract_comp
+#print axioms ATG.Res.trans
+
+-- Price
+#print axioms ATG.triv
+#print axioms ATG.soft
+#print axioms ATG.FlexPrice.pull
+#print axioms ATG.FlexPrice.pull_val
+#print axioms ATG.FlexPrice.pull_comp
+#print axioms ATG.FlexPrice.pull_id
+#print axioms ATG.FlexPrice.val_unit
+#print axioms ATG.FlexPrice.invariant
+#print axioms ATG.FlexPrice.nonneg
+#print axioms ATG.ColdPrice.scalar
+#print axioms ATG.Price.pull
+#print axioms ATG.Price.pull_comp
+#print axioms ATG.Price.direct_zero
+#print axioms ATG.live_block
+#print axioms ATG.tropical_spec
+#print axioms ATG.tropical_fold
+#print axioms ATG.Tropical
+#print axioms ATG.tropical_direct
+#print axioms ATG.live_reveal
+#print axioms ATG.tropical_reveal
+#print axioms ATG.reveal_bounds
+#print axioms ATG.Cost.trans
+#print axioms ATG.Cost.antisymm
+#print axioms ATG.triv_bound
+#print axioms ATG.FlexPrice.mono_res
+#print axioms ATG.erase_reveal
+#print axioms ATG.FlexPrice.reveal_mono
+#print axioms ATG.Price.shared_zero
+#print axioms ATG.Price.zero_width
+#print axioms ATG.Price.reveal_zero
+#print axioms ATG.Price.pull_val
+#print axioms ATG.Price.pull_id
+
+-- Curvature
+#print axioms ATG.Geometry.tripod_gap
+#print axioms ATG.Geometry.tripod_strict
+#print axioms ATG.Geometry.tripod_obstruction
+#print axioms ATG.Geometry.Circle.d
+#print axioms ATG.Geometry.Circle.metric
+#print axioms ATG.Geometry.Circle.ptolemy_defect
+#print axioms ATG.Geometry.Circle.midpoint_defect
+#print axioms ATG.Geometry.Circle.arc_defect
+#print axioms ATG.Geometry.Cut.splits_mono
+#print axioms ATG.Geometry.Cut.cost_mono
+#print axioms ATG.Geometry.Cut.no_bridge
+#print axioms ATG.Geometry.Cut.cross_iff
+#print axioms ATG.Geometry.Cut.balance
+#print axioms ATG.Geometry.W_mono
+#print axioms ATG.Geometry.W_balance
+#print axioms ATG.Geometry.mass_nonneg
+#print axioms ATG.Geometry.mass_zero
+#print axioms ATG.Geometry.W_intersecting
+#print axioms ATG.Geometry.W_submodular
+#print axioms ATG.Geometry.W_equality_iff
+#print axioms ATG.Geometry.W_equality_general
+#print axioms ATG.Geometry.disjoint_counterexample
+
+-- Height
+#print axioms ATG.Arithmetic.weighted_add
+#print axioms ATG.Arithmetic.weighted_mono
+#print axioms ATG.Arithmetic.Global.product_formula
+#print axioms ATG.Arithmetic.Global.sum_add
+#print axioms ATG.Arithmetic.Place.peak_exists
+#print axioms ATG.Arithmetic.Place.peak
+#print axioms ATG.Arithmetic.Place.Peak.unique
+#print axioms ATG.Arithmetic.Place.local_smul
+#print axioms ATG.Arithmetic.Place.local_tmul
+#print axioms ATG.Arithmetic.weil_nonneg
+#print axioms ATG.Arithmetic.projective
+#print axioms ATG.Arithmetic.height_nonneg
+#print axioms ATG.Arithmetic.height_tmul
+#print axioms ATG.Arithmetic.boundary_tradeoff
+#print axioms ATG.Arithmetic.Primitive.content_one
+#print axioms ATG.Arithmetic.Primitive.choose
+#print axioms ATG.Arithmetic.Primitive.choose_past
+#print axioms ATG.Arithmetic.Primitive.sigma_shift
+#print axioms ATG.Arithmetic.Primitive.sigma_linear
+#print axioms ATG.Arithmetic.Primitive.pascal_term
+#print axioms ATG.Arithmetic.Primitive.binomial
+#print axioms ATG.Arithmetic.Primitive.squared_norm
+#print axioms ATG.Arithmetic.Primitive.growth
+
+-- Canonical
+#print axioms ATG.Calculus.square_nonneg
+#print axioms ATG.Calculus.Tripod.completion
+#print axioms ATG.Calculus.Tripod.Weights.den_pos
+#print axioms ATG.Calculus.Tripod.gap
+#print axioms ATG.Calculus.Tripod.upper_bound
+#print axioms ATG.Calculus.Tripod.contact_iff
+#print axioms ATG.Calculus.Tripod.contact_exists
+#print axioms ATG.Calculus.Tripod.optimum
+#print axioms ATG.Calculus.Tripod.square_case
+#print axioms ATG.Calculus.Tripod.dual_threshold
+#print axioms ATG.Calculus.Tripod.boundary_optimum
+#print axioms ATG.Calculus.Euclidean.slack
+#print axioms ATG.Calculus.Euclidean.upper_bound
+#print axioms ATG.Calculus.Euclidean.attained
+#print axioms ATG.Calculus.Euclidean.square_separation
+#print axioms ATG.Calculus.LeviCivita.eps
+#print axioms ATG.Calculus.LeviCivita.cyclic
+#print axioms ATG.Calculus.LeviCivita.antisymmetric
+#print axioms ATG.Calculus.LeviCivita.support
+#print axioms ATG.Calculus.LeviCivita.normalized
+#print axioms ATG.Calculus.LeviCivita.contraction
+#print axioms ATG.Calculus.LeviCivita.flatten
+#print axioms ATG.Calculus.LeviCivita.slice_eq
+#print axioms ATG.Calculus.LeviCivita.left_inverse
+#print axioms ATG.Calculus.LeviCivita.flattening_rank
