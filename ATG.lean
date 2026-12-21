@@ -15,4 +15,7 @@ import ATG.Calculus.Associator
 import ATG.Dynamics.Transfer
 import ATG.Dynamics.MixedLittlewood
 import ATG.Arithmetic.HarmonicGamma
+import ATG.Spectral.EdgeSupport
+import ATG.Calculus.HigherSubrank
+import ATG.Geometry.ToyodaCounterexample
 import ATG.AxiomsCheck

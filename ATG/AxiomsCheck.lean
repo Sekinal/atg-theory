@@ -15,6 +15,9 @@ import ATG.Calculus.Associator
 import ATG.Dynamics.Transfer
 import ATG.Dynamics.MixedLittlewood
 import ATG.Arithmetic.HarmonicGamma
+import ATG.Spectral.EdgeSupport
+import ATG.Calculus.HigherSubrank
+import ATG.Geometry.ToyodaCounterexample
 
 /-! Kernel dependency reports for every public theorem and the principal constructions. -/
 
@@ -369,3 +372,158 @@ import ATG.Arithmetic.HarmonicGamma
 #print axioms ATG.Arithmetic.HarmonicGamma.counterexample_equal_weights
 #print axioms ATG.Arithmetic.HarmonicGamma.counterexample_zero_vector
 #print axioms ATG.Arithmetic.HarmonicGamma.counterexample_increasing_weights
+
+-- EdgeSupport (Alman-Li-Pratt arXiv:2604.01386v2 Conjecture 8.14 disproof)
+#print axioms ATG.Spectral.EdgeSupport.total_congr
+#print axioms ATG.Spectral.EdgeSupport.total_const
+#print axioms ATG.Spectral.EdgeSupport.count_zero
+#print axioms ATG.Spectral.EdgeSupport.card_true
+#print axioms ATG.Spectral.EdgeSupport.card_single
+#print axioms ATG.Spectral.EdgeSupport.card_remove
+#print axioms ATG.Spectral.EdgeSupport.card_mono
+#print axioms ATG.Spectral.EdgeSupport.card_le
+#print axioms ATG.Spectral.EdgeSupport.card_union
+#print axioms ATG.Spectral.EdgeSupport.tripleLe_refl
+#print axioms ATG.Spectral.EdgeSupport.tripleLe_trans
+#print axioms ATG.Spectral.EdgeSupport.tripleLe_antisymm
+#print axioms ATG.Spectral.EdgeSupport.maxSupp_inj_row_slice
+#print axioms ATG.Spectral.EdgeSupport.maxSupp_row_deg_le
+#print axioms ATG.Spectral.EdgeSupport.maxSupp_row_deg_le_three
+#print axioms ATG.Spectral.EdgeSupport.exists_pair_neighbors_le_five
+#print axioms ATG.Spectral.EdgeSupport.no_uniform_coupling
+#print axioms ATG.Spectral.EdgeSupport.midpoint_strict
+#print axioms ATG.Spectral.EdgeSupport.hall_implies_uniform_coupling_3x8
+#print axioms ATG.Spectral.EdgeSupport.zero_add
+#print axioms ATG.Spectral.EdgeSupport.zero_mul
+#print axioms ATG.Spectral.EdgeSupport.one_mul
+#print axioms ATG.Spectral.EdgeSupport.add_mul
+#print axioms ATG.Spectral.EdgeSupport.sub_zero_iff
+#print axioms ATG.Spectral.EdgeSupport.neg_zero
+#print axioms ATG.Spectral.EdgeSupport.mul_cancel_zero
+#print axioms ATG.Spectral.EdgeSupport.rank_bound
+#print axioms ATG.Spectral.EdgeSupport.L_surjective
+#print axioms ATG.Spectral.EdgeSupport.ker_L_iff
+#print axioms ATG.Spectral.EdgeSupport.antiId3_full_row_rank
+#print axioms ATG.Spectral.EdgeSupport.L_linear
+#print axioms ATG.Spectral.EdgeSupport.combine_linear
+#print axioms ATG.Spectral.EdgeSupport.map_combine
+#print axioms ATG.Spectral.EdgeSupport.basis_spans
+#print axioms ATG.Spectral.EdgeSupport.sliceSum_linear
+#print axioms ATG.Spectral.EdgeSupport.sliceSum_eq
+#print axioms ATG.Spectral.EdgeSupport.rowsIn_card
+#print axioms ATG.Spectral.EdgeSupport.proper_expansion
+#print axioms ATG.Spectral.EdgeSupport.one_row_independent
+#print axioms ATG.Spectral.EdgeSupport.two_rows_independent
+#print axioms ATG.Spectral.EdgeSupport.three_rows_span
+#print axioms ATG.Spectral.EdgeSupport.expansion_arithmetic
+#print axioms ATG.Spectral.EdgeSupport.full_support_hall
+#print axioms ATG.Spectral.EdgeSupport.edge_separation
+#print axioms ATG.Spectral.EdgeSupport.standard_independent
+#print axioms ATG.Spectral.EdgeSupport.displayed_support
+#print axioms ATG.Spectral.EdgeSupport.unique_nonmaximal
+#print axioms ATG.Spectral.EdgeSupport.maximal_graph_displayed
+#print axioms ATG.Spectral.EdgeSupport.displayed_singleton
+#print axioms ATG.Spectral.EdgeSupport.displayed_pair
+#print axioms ATG.Spectral.EdgeSupport.displayed_blocks
+#print axioms ATG.Spectral.EdgeSupport.lift_projection
+#print axioms ATG.Spectral.EdgeSupport.strict_amgm
+#print axioms ATG.Spectral.EdgeSupport.rational_concavity_witnesses
+
+-- HigherSubrank (Chang-Gesmundo-Zuiddam arXiv:2604.19872 sharp local cutoff & Remark 3.8)
+#print axioms ATG.Calculus.HigherSubrank.conv_comm
+#print axioms ATG.Calculus.HigherSubrank.conv_assoc
+#print axioms ATG.Calculus.HigherSubrank.coeff_over
+#print axioms ATG.Calculus.HigherSubrank.coeff_mul
+#print axioms ATG.Calculus.HigherSubrank.Bmul_comm
+#print axioms ATG.Calculus.HigherSubrank.Bmul_assoc
+#print axioms ATG.Calculus.HigherSubrank.Bone_mul
+#print axioms ATG.Calculus.HigherSubrank.Bmul_one
+#print axioms ATG.Calculus.HigherSubrank.iterMul_cons
+#print axioms ATG.Calculus.HigherSubrank.iterMul_append
+#print axioms ATG.Calculus.HigherSubrank.coeff_combine
+#print axioms ATG.Calculus.HigherSubrank.Bmul_linear
+#print axioms ATG.Calculus.HigherSubrank.coeff_zero
+#print axioms ATG.Calculus.HigherSubrank.power_zero
+#print axioms ATG.Calculus.HigherSubrank.power_over
+#print axioms ATG.Calculus.HigherSubrank.power_mul_power
+#print axioms ATG.Calculus.HigherSubrank.power_mul_same
+#print axioms ATG.Calculus.HigherSubrank.line_linear
+#print axioms ATG.Calculus.HigherSubrank.branchX_linear
+#print axioms ATG.Calculus.HigherSubrank.branchY_linear
+#print axioms ATG.Calculus.HigherSubrank.readout_linear
+#print axioms ATG.Calculus.HigherSubrank.coeff_line_mul
+#print axioms ATG.Calculus.HigherSubrank.coeff_other_mul
+#print axioms ATG.Calculus.HigherSubrank.line_prefix
+#print axioms ATG.Calculus.HigherSubrank.branchX_prefix
+#print axioms ATG.Calculus.HigherSubrank.branchY_prefix
+#print axioms ATG.Calculus.HigherSubrank.other_block
+#print axioms ATG.Calculus.HigherSubrank.sharp_local_restriction
+#print axioms ATG.Calculus.HigherSubrank.sharp_local_endpoint
+#print axioms ATG.Calculus.HigherSubrank.sharp_local_subrank
+#print axioms ATG.Calculus.HigherSubrank.endpoint_subrank
+#print axioms ATG.Calculus.HigherSubrank.word_eta
+#print axioms ATG.Calculus.HigherSubrank.R3_support_iff
+#print axioms ATG.Calculus.HigherSubrank.R3_two_zeros
+#print axioms ATG.Calculus.HigherSubrank.R3_cover_le_two
+#print axioms ATG.Calculus.HigherSubrank.binarySix_distinct
+#print axioms ATG.Calculus.HigherSubrank.binarySix_support
+#print axioms ATG.Calculus.HigherSubrank.R3_no_single_change
+#print axioms ATG.Calculus.HigherSubrank.binarySix_diagonal
+#print axioms ATG.Calculus.HigherSubrank.uniformMass_on
+#print axioms ATG.Calculus.HigherSubrank.uniformMass_off
+#print axioms ATG.Calculus.HigherSubrank.R3_probability
+#print axioms ATG.Calculus.HigherSubrank.R3_marginals
+#print axioms ATG.Calculus.HigherSubrank.binarySix_iff
+#print axioms ATG.Calculus.HigherSubrank.R3_gram
+#print axioms ATG.Calculus.HigherSubrank.R3_marginal_ge_two
+#print axioms ATG.Calculus.HigherSubrank.R3_product_entry
+#print axioms ATG.Calculus.HigherSubrank.R3_pairing
+#print axioms ATG.Calculus.HigherSubrank.R3_disjoint_terms
+#print axioms ATG.Calculus.HigherSubrank.R3_all_bases_ge_two
+#print axioms ATG.Calculus.HigherSubrank.R3words_iff
+#print axioms ATG.Calculus.HigherSubrank.R3_stable_rank_eq_two
+#print axioms ATG.Calculus.HigherSubrank.coverWeight_eq_max
+#print axioms ATG.Calculus.HigherSubrank.cover_sum
+#print axioms ATG.Calculus.HigherSubrank.truncated_line_cover
+#print axioms ATG.Calculus.HigherSubrank.truncated_line_support_cover
+#print axioms ATG.Calculus.HigherSubrank.truncated_line_cost
+
+-- ToyodaCounterexample (Toyoda IMRN 2025 / arXiv:2411.13877 §1.3 negative answer)
+#print axioms ATG.Geometry.ToyodaCounterexample.D_symm
+#print axioms ATG.Geometry.ToyodaCounterexample.D_diag_zero
+#print axioms ATG.Geometry.ToyodaCounterexample.D_pos
+#print axioms ATG.Geometry.ToyodaCounterexample.D_triangle
+#print axioms ATG.Geometry.ToyodaCounterexample.omega_centered
+#print axioms ATG.Geometry.ToyodaCounterexample.omega_factor
+#print axioms ATG.Geometry.ToyodaCounterexample.omega_psd
+#print axioms ATG.Geometry.ToyodaCounterexample.omega_signs
+#print axioms ATG.Geometry.ToyodaCounterexample.omega_deficit
+#print axioms ATG.Geometry.ToyodaCounterexample.D_sqrt_metric
+#print axioms ATG.Geometry.ToyodaCounterexample.stress_D
+#print axioms ATG.Geometry.ToyodaCounterexample.delta_nonneg
+#print axioms ATG.Geometry.ToyodaCounterexample.delta_concave
+#print axioms ATG.Geometry.ToyodaCounterexample.delta_bounds
+#print axioms ATG.Geometry.ToyodaCounterexample.two_against_three
+#print axioms ATG.Geometry.ToyodaCounterexample.stress_expansion
+#print axioms ATG.Geometry.ToyodaCounterexample.planar_cat0_inequality
+#print axioms ATG.Geometry.ToyodaCounterexample.D_not_cat0_embeddable
+#print axioms ATG.Geometry.ToyodaCounterexample.no_octahedron_comparison
+#print axioms ATG.Geometry.ToyodaCounterexample.sum_add
+#print axioms ATG.Geometry.ToyodaCounterexample.sum_mul
+#print axioms ATG.Geometry.ToyodaCounterexample.sum_zero
+#print axioms ATG.Geometry.ToyodaCounterexample.sum_sub
+#print axioms ATG.Geometry.ToyodaCounterexample.sum_congr
+#print axioms ATG.Geometry.ToyodaCounterexample.pivot_identity
+#print axioms ATG.Geometry.ToyodaCounterexample.isIntPD_sound
+#print axioms ATG.Geometry.ToyodaCounterexample.all_quadruples_euclidean
+#print axioms ATG.Geometry.ToyodaCounterexample.completed_symm
+#print axioms ATG.Geometry.ToyodaCounterexample.completed_agrees
+#print axioms ATG.Geometry.ToyodaCounterexample.all_180_completions_euclidean
+#print axioms ATG.Geometry.ToyodaCounterexample.toyoda_slack_identity
+#print axioms ATG.Geometry.ToyodaCounterexample.toyoda_gram
+#print axioms ATG.Geometry.ToyodaCounterexample.anchored_realization
+#print axioms ATG.Geometry.ToyodaCounterexample.pd_psd
+#print axioms ATG.Geometry.ToyodaCounterexample.completed_hollow
+#print axioms ATG.Geometry.ToyodaCounterexample.toyoda_transfer
+#print axioms ATG.Geometry.ToyodaCounterexample.D_satisfies_toyoda_bijections
+#print axioms ATG.Geometry.ToyodaCounterexample.no_gram_comparison

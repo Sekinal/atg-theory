@@ -1,6 +1,6 @@
 # Foundations of Arithmetic Tensor Geometry
 
-**18 chapters** · [Grand map](theorems/00_referee_audit_vol3.md#the-complete-18-chapter-grand-map-of-arithmetic-tensor-geometry) · [Referee audits](#referee-audits) · [Incubation lab](#incubation-lab--open-problem-probes) · [Discovery engine](#discovery-engine) · [Python verifiers](#reproducing-the-checks) · [Lean 4.37.1 library](#lean-4-library)
+**18 chapters** · [Open-problem strikes (2024–2026)](#open-problem-strikes-20242026) · [Grand map](theorems/00_referee_audit_vol3.md#the-complete-18-chapter-grand-map-of-arithmetic-tensor-geometry) · [Referee audits](#referee-audits) · [Incubation lab](#incubation-lab--open-problem-probes) · [Discovery engine](#discovery-engine) · [Lean 4.37.1 library](#lean-4-library)
 
 What does it cost to share a symbol among several sites? A wire measures the distance between two sites. A common alphabet on three sites can distinguish geometries with the same pairwise distances. Even when every shared alphabet has the same cost, other tensors can distinguish the prices.
 
@@ -14,6 +14,17 @@ The monograph develops this question from finite tensor restrictions to geometry
 | [Dynamics](#dynamics) | XIV | Histories, digit circuits and periodic orbits |
 | [Strategic pillars](#strategic-pillars) | XV–XVIII | Existence, discovery, scaling and source reconstruction |
 | [Incubation lab](#incubation-lab--open-problem-probes) | Rounds 1–2 | Mixed Littlewood and Euler–Mascheroni $\gamma$ |
+| [Open-problem strikes](#open-problem-strikes-20242026) | Strikes 1–3 | Disproof of Alman–Li–Pratt Conj. 8.14, sharp CGZ cutoff & $R^G$, and negative answer to Toyoda §1.3 |
+
+## Open-problem strikes (2024–2026)
+
+Applying ATG's machinery directly to published 2024–2026 open problems and conjectures in [`strikes/`](strikes/), each backed by an exact Python verifier and a standalone zero-`sorry` Lean 4.37.1 module:
+
+| Strike | Target paper & open problem | Outcome | Report & verifier | Lean 4 module |
+|---|---|---|---|---|
+| 1 | Alman–Li–Pratt ([arXiv:2604.01386v2](https://arxiv.org/abs/2604.01386v2), FOCS 2026), **Conjecture 8.14** | **Disproved** over every field of every characteristic via an explicit $3\times 8\times 3$ stable tensor (and infinite family $T_{n,k,d}$) with $\zeta_\theta(T)=2^\rho 5^{1-\rho}+3^{1-\rho} < 3^\rho 8^{1-\rho}=\zeta^\theta(T)$ for all $0<\rho<1$. | [Strike 01](strikes/strike_01_edge_support.md) · [Verifier](strikes/strike_01_edge_support.py) | [EdgeSupport](ATG/Spectral/EdgeSupport.lean) |
+| 2 | Chang–Gesmundo–Zuiddam ([arXiv:2604.19872](https://arxiv.org/abs/2604.19872), Apr 2026), **Prop. 3.1 local cutoff & Remark 3.8** | **Two open questions resolved:** $B_s=\mathbb C[x,y]/(xy,x^{s+1},y^{s+1})$ has ordinary subrank $2$ at $k=2s$ (proving $k\ge 2s+1$ is exact for every $s\ge 1$), and $R^G(T_{R_3}^{(3)})=2$; plus $q_k(R_{s+1})=1$ for $2(k+1)>3s$, $k_0(M_n)\ge\binom{n+1}{2}$, $\underline Q(\mu_{\mathbb O})=5$, $\underline Q(\mathrm{Assoc}_{\mathbb O})=4$, and $\mathrm{GR}(T_{\mathfrak{sl}_3}^{(k)})=6$. | [Strike 02](strikes/strike_02_border_subrank.md) · [Verifier](strikes/strike_02_border_subrank.py) | [HigherSubrank](ATG/Calculus/HigherSubrank.lean) |
+| 3 | Tetsu Toyoda ([arXiv:2411.13877](https://arxiv.org/abs/2411.13877), *IMRN* 2025), **§1.3 sufficiency question** | **Answered negatively:** explicit integer-squared-distance 6-point metric satisfying every instance of Toyoda's (1.2) (all 5 parameters, all 720 bijections via 180 exact Euclidean completions, and all repeated-label maps), yet failing $O_3$-comparison and CAT(0) embeddability ($\Phi_\Omega=384>0$ vs. elementary CAT(0) upper bound $\Phi_\Omega\le 0$). | [Strike 03](strikes/strike_03_cat0_o3.md) · [Verifier](strikes/strike_03_cat0_o3.py) | [ToyodaCounterexample](ATG/Geometry/ToyodaCounterexample.lean) |
 
 ## Referee audits
 
@@ -169,7 +180,7 @@ Each chapter table links its individual verifier. Chapter XVI uses the package i
 
 ## Lean 4 library
 
-The standalone [library entry point](ATG.lean) imports **17 mathematical modules** and the separate [`ATG/AxiomsCheck` report](ATG/AxiomsCheck.lean) (318 audited declarations across the 17 modules, zero `sorry`, zero `native_decide`, zero custom axioms). The [toolchain](lean-toolchain) pins Lean 4.37.1. The [Lake project](lakefile.lean) has no Mathlib dependency. With `elan` and Lake available, run
+The standalone [library entry point](ATG.lean) imports **20 mathematical modules** and the separate [`ATG/AxiomsCheck` report](ATG/AxiomsCheck.lean) (467 audited declarations across the 20 modules, zero `sorry`, zero `native_decide`, zero custom axioms). The [toolchain](lean-toolchain) pins Lean 4.37.1. The [Lake project](lakefile.lean) has no Mathlib dependency. With `elan` and Lake available, run
 
 ```sh
 lake build
@@ -195,6 +206,9 @@ lake env lean ATG/AxiomsCheck.lean
 | [ATG/Dynamics/Transfer](ATG/Dynamics/Transfer.lean) | Branch composition, periodic returns, binary carries and squared-distance interpolation |
 | [ATG/Dynamics/MixedLittlewood](ATG/Dynamics/MixedLittlewood.lean) | Antipodal Mixed Littlewood cycle certificates, dyadic Fibonacci lifting, reflection antipodality, exact kill cutoffs ($197, 441, 70$) and lifted-grid obstruction |
 | [ATG/Arithmetic/HarmonicGamma](ATG/Arithmetic/HarmonicGamma.lean) | Laguerre recurrence, arbitrary-modulus periodicity, consecutive coprimality, $3$-adic and $5$-adic barriers, Sondow creative telescoping and generic ordered-ring prefix positivity |
+| [ATG/Spectral/EdgeSupport](ATG/Spectral/EdgeSupport.lean) | Arbitrary-field disproof of Alman–Li–Pratt Conjecture 8.14: max-support row-degree bound, pigeonhole coupling obstruction, rank-3 kernel stability and Hall uniform coupling |
+| [ATG/Calculus/HigherSubrank](ATG/Calculus/HigherSubrank.lean) | Sharp local cutoff $Q(T_{B_s}^{(s+t)})\ge 2$ over arbitrary commutative rings, basis-independent $R^G(T_{R_3}^{(3)})=2$ and truncated-line support covers |
+| [ATG/Geometry/ToyodaCounterexample](ATG/Geometry/ToyodaCounterexample.lean) | Negative answer to Toyoda §1.3: exact integer 6-point metric, kernel-certified PD of all 15 quadruples and 180 Euclidean completions, Hilbert slack identity and abstract CAT(0) non-embeddability |
 
 The local library formalizes selected results. Its price model uses rational costs and a parameter for the positive-width sum operation. The [reference collection](reference/) includes separate upstream Lean excerpts and release records. The [Chapter XVIII comparison](theorems/18_archaeology_recovery.md#L270-L338) explains their scope. The [source audit](theorems/00_referee_audit_vol2.md#what-the-21-reference-files-establish) distinguishes definitions, class hypotheses and proved declarations.
 
