@@ -14,6 +14,7 @@ import ATG.Arithmetic.GITCapacity
 import ATG.Calculus.Associator
 import ATG.Dynamics.Transfer
 import ATG.Dynamics.MixedLittlewood
+import ATG.Arithmetic.HarmonicGamma
 
 /-! Kernel dependency reports for every public theorem and the principal constructions. -/
 
@@ -308,3 +309,63 @@ import ATG.Dynamics.MixedLittlewood
 #print axioms ATG.Dynamics.MixedLittlewood.lift
 #print axioms ATG.Dynamics.MixedLittlewood.first_column
 #print axioms ATG.Dynamics.MixedLittlewood.fibonacci_valuation
+#print axioms ATG.Dynamics.MixedLittlewood.reflection_antipodal
+#print axioms ATG.Dynamics.MixedLittlewood.reflection_divisibility
+#print axioms ATG.Dynamics.MixedLittlewood.binary_survival
+#print axioms ATG.Dynamics.MixedLittlewood.binary_first_loss
+#print axioms ATG.Dynamics.MixedLittlewood.binary_plateau
+#print axioms ATG.Dynamics.MixedLittlewood.binary_drop
+#print axioms ATG.Dynamics.MixedLittlewood.binary_phase_unit
+#print axioms ATG.Dynamics.MixedLittlewood.binary_universal_bound
+#print axioms ATG.Dynamics.MixedLittlewood.binary_zero
+#print axioms ATG.Dynamics.MixedLittlewood.binary_running_minimum
+#print axioms ATG.Dynamics.MixedLittlewood.ternary_survival
+#print axioms ATG.Dynamics.MixedLittlewood.ternary_first_loss
+#print axioms ATG.Dynamics.MixedLittlewood.ternary_running_minimum
+#print axioms ATG.Dynamics.MixedLittlewood.three_adic_lift
+#print axioms ATG.Dynamics.MixedLittlewood.lifted_grid_order
+#print axioms ATG.Dynamics.MixedLittlewood.lifted_grid_fiber
+#print axioms ATG.Dynamics.MixedLittlewood.lifted_grid_hit
+
+-- HarmonicGamma
+#print axioms ATG.Arithmetic.HarmonicGamma.sumRange_succ
+#print axioms ATG.Arithmetic.HarmonicGamma.binom_pascal
+#print axioms ATG.Arithmetic.HarmonicGamma.binom_eq_zero
+#print axioms ATG.Arithmetic.HarmonicGamma.binom_self
+#print axioms ATG.Arithmetic.HarmonicGamma.binom_symm
+#print axioms ATG.Arithmetic.HarmonicGamma.binom_absorb_succ
+#print axioms ATG.Arithmetic.HarmonicGamma.binom_absorb
+#print axioms ATG.Arithmetic.HarmonicGamma.weight_absorb_succ
+#print axioms ATG.Arithmetic.HarmonicGamma.weight_absorb
+#print axioms ATG.Arithmetic.HarmonicGamma.q_zero
+#print axioms ATG.Arithmetic.HarmonicGamma.q_one
+#print axioms ATG.Arithmetic.HarmonicGamma.q_two
+#print axioms ATG.Arithmetic.HarmonicGamma.q_three
+#print axioms ATG.Arithmetic.HarmonicGamma.q_four
+#print axioms ATG.Arithmetic.HarmonicGamma.weight_moment
+#print axioms ATG.Arithmetic.HarmonicGamma.q_step
+#print axioms ATG.Arithmetic.HarmonicGamma.q_mod_self
+#print axioms ATG.Arithmetic.HarmonicGamma.q_coprime_succ
+#print axioms ATG.Arithmetic.HarmonicGamma.q_period
+#print axioms ATG.Arithmetic.HarmonicGamma.q_mod
+#print axioms ATG.Arithmetic.HarmonicGamma.q_mod_prime
+#print axioms ATG.Arithmetic.HarmonicGamma.q_mod_three_ne_zero
+#print axioms ATG.Arithmetic.HarmonicGamma.q_mod_five_ne_zero
+#print axioms ATG.Arithmetic.HarmonicGamma.f_succ_right
+#print axioms ATG.Arithmetic.HarmonicGamma.f_succ_left
+#print axioms ATG.Arithmetic.HarmonicGamma.G_step
+#print axioms ATG.Arithmetic.HarmonicGamma.G_step_int
+#print axioms ATG.Arithmetic.HarmonicGamma.binom_half_central
+#print axioms ATG.Arithmetic.HarmonicGamma.G_endpoint
+#print axioms ATG.Arithmetic.HarmonicGamma.f_endpoint
+#print axioms ATG.Arithmetic.HarmonicGamma.B_step
+#print axioms ATG.Arithmetic.HarmonicGamma.B_zero
+#print axioms ATG.Arithmetic.HarmonicGamma.B_one
+#print axioms ATG.Arithmetic.HarmonicGamma.B_two
+#print axioms ATG.Arithmetic.HarmonicGamma.prefixSum_succ
+#print axioms ATG.Arithmetic.HarmonicGamma.prefix_abel
+#print axioms ATG.Arithmetic.HarmonicGamma.prefix_exists_pos
+#print axioms ATG.Arithmetic.HarmonicGamma.prefix_dot_pos
+#print axioms ATG.Arithmetic.HarmonicGamma.counterexample_equal_weights
+#print axioms ATG.Arithmetic.HarmonicGamma.counterexample_zero_vector
+#print axioms ATG.Arithmetic.HarmonicGamma.counterexample_increasing_weights

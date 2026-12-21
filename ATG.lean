@@ -14,4 +14,5 @@ import ATG.Arithmetic.GITCapacity
 import ATG.Calculus.Associator
 import ATG.Dynamics.Transfer
 import ATG.Dynamics.MixedLittlewood
+import ATG.Arithmetic.HarmonicGamma
 import ATG.AxiomsCheck

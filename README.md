@@ -1,6 +1,6 @@
 # Foundations of Arithmetic Tensor Geometry
 
-**18 chapters** · [Grand map](theorems/00_referee_audit_vol3.md#the-complete-18-chapter-grand-map-of-arithmetic-tensor-geometry) · [Referee audits](#referee-audits) · [Discovery engine](#discovery-engine) · [17 Python verifiers](#reproducing-the-checks) · [Lean 4.37.1 library](#lean-4-library)
+**18 chapters** · [Grand map](theorems/00_referee_audit_vol3.md#the-complete-18-chapter-grand-map-of-arithmetic-tensor-geometry) · [Referee audits](#referee-audits) · [Incubation lab](#incubation-lab--open-problem-probes) · [Discovery engine](#discovery-engine) · [Python verifiers](#reproducing-the-checks) · [Lean 4.37.1 library](#lean-4-library)
 
 What does it cost to share a symbol among several sites? A wire measures the distance between two sites. A common alphabet on three sites can distinguish geometries with the same pairwise distances. Even when every shared alphabet has the same cost, other tensors can distinguish the prices.
 
@@ -13,6 +13,7 @@ The monograph develops this question from finite tensor restrictions to geometry
 | [Volume III](#volume-iii--rigidity-and-obstructions) | IX–XIII | Valuations, spectral metrics, gluing, slopes and nonassociativity |
 | [Dynamics](#dynamics) | XIV | Histories, digit circuits and periodic orbits |
 | [Strategic pillars](#strategic-pillars) | XV–XVIII | Existence, discovery, scaling and source reconstruction |
+| [Incubation lab](#incubation-lab--open-problem-probes) | Rounds 1–2 | Mixed Littlewood and Euler–Mascheroni $\gamma$ |
 
 ## Referee audits
 
@@ -82,6 +83,16 @@ The [tripod bound and contact inputs](theorems/04_canonical_calculus.md#L89-L98)
 | 2 · [XVI · Computing prices, orbit entropy and thermal slopes](theorems/16_atg_solve_engine.md) | Fano line weights give a capacity formula. Three-party projections with the same one-body spectra realize complex border ranks 3, 4 and 5. | [Discovery](atg_solve/discover.py) · [Tests](atg_solve/test_engine.py) |
 | 3 · [XVII · Operator scaling and non-commutative rank](theorems/17_git_operator_scaling.md) | Determinant witnesses transfer arithmetic bounds to operator capacity. Subgroup reveal costs test Brascamp–Lieb feasibility. | [GIT and scaling](scripts/verify_17_git_scaling.py) |
 | 4 · [XVIII · Mathematical archaeology](theorems/18_archaeology_recovery.md) | Shifted crossings, integral separation, amplification and pinned extension recover the proof structure. Two shift arguments yield the same [no-fork inequality in Project 14 and ATG](theorems/18_archaeology_recovery.md#L312-L338). | [Archaeology](scripts/verify_18_archaeology.py) |
+
+## Incubation lab · Open-problem probes
+
+Fresh-context "incubation walks" (isolated from ATG notation) followed by adversarial desk synthesis, exact Python verification, and Lean 4 formalization in [`incubation/`](incubation/).
+
+| Round & target | Walks | Desk synthesis | Exact verifier | Central findings |
+|---|---|---|---|---|
+| Round 1 · Mixed Littlewood | [01](incubation/walk_01_thermo.md), [02](incubation/walk_02_dynamics.md), [03](incubation/walk_03_coding.md), [04](incubation/walk_04_harmonic.md) | [05 · Round 1 synthesis](incubation/05_desk_synthesis_atg.md) | [stress_test.py](incubation/stress_test.py) | Modular reset kills the thin cigar word for every prime; exact finite game certificates at $B = 33, 65, 255$ with unique antipodal cycles at $B = 65$ ($27943/262145$ and $16601911/129140164$). |
+| Round 2 · Mixed Littlewood | [05](incubation/walk_05_ml_sumproduct.md), [06](incubation/walk_06_ml_cyclotomic.md) | [06 · Transfer-operator collapse](incubation/06_desk_ml_round2_atg.md) | [stress_test_ml_round2.py](incubation/stress_test_ml_round2.py) | Six-way equivalence uniting $S_\infty(c)=\varnothing$, finite-cutoff Markov collapse $\rho(G_B) \le 1$, and superlogarithmic composite survivors $t \ge \exp((\log q)^{1/3})$; exact cutoffs $B_0, B_\varnothing$ for five $(p, c)$ pairs; lower bound $\log B_0(p, c) \gg_p c^{-1/2}$; lifted-grid obstruction family $3^{s-1}(2^r+1)$. |
+| Round 2 · Euler–Mascheroni $\gamma$ | [07](incubation/walk_07_gamma_stokes.md), [08](incubation/walk_08_gamma_padic.md) | [07 · Two-cutoff adelic ATG](incubation/07_desk_gamma_atg.md) | [stress_test_gamma.py](incubation/stress_test_gamma.py) | Density-one factorial barrier ($3 \nmid q_n$, $Z_p = O(p^{2/3})$), $O_\delta(\log^2 X)$ sparse denominator cancellation in both Sondow and Hessami Pilehrood families via a creative-telescoping recurrence for $B_t$, accelerated $\exp(-(2/3)n^{2/3})$ Chebyshev contour forms, and Diamond's $\gamma_p^D \in p\mathbb{Z}_p$ obstruction. |
 
 ## Reading the formulas
 
@@ -158,7 +169,7 @@ Each chapter table links its individual verifier. Chapter XVI uses the package i
 
 ## Lean 4 library
 
-The standalone [library entry point](ATG.lean) imports **15 mathematical modules** and the separate [`ATG/AxiomsCheck` report](ATG/AxiomsCheck.lean). The [toolchain](lean-toolchain) pins Lean 4.37.1. The [Lake project](lakefile.lean) has no Mathlib dependency. With `elan` and Lake available, run
+The standalone [library entry point](ATG.lean) imports **17 mathematical modules** and the separate [`ATG/AxiomsCheck` report](ATG/AxiomsCheck.lean) (318 audited declarations across the 17 modules, zero `sorry`, zero `native_decide`, zero custom axioms). The [toolchain](lean-toolchain) pins Lean 4.37.1. The [Lake project](lakefile.lean) has no Mathlib dependency. With `elan` and Lake available, run
 
 ```sh
 lake build
@@ -182,6 +193,8 @@ lake env lean ATG/AxiomsCheck.lean
 | [ATG/Spectral/Moduli](ATG/Spectral/Moduli.lean) | Four-point negative type, binary ratio and strict midpoint defect |
 | [ATG/Spectral/InformationGeometry](ATG/Spectral/InformationGeometry.lean) | The 47-copy obstruction, wire error threshold and linearized block law |
 | [ATG/Dynamics/Transfer](ATG/Dynamics/Transfer.lean) | Branch composition, periodic returns, binary carries and squared-distance interpolation |
+| [ATG/Dynamics/MixedLittlewood](ATG/Dynamics/MixedLittlewood.lean) | Antipodal Mixed Littlewood cycle certificates, dyadic Fibonacci lifting, reflection antipodality, exact kill cutoffs ($197, 441, 70$) and lifted-grid obstruction |
+| [ATG/Arithmetic/HarmonicGamma](ATG/Arithmetic/HarmonicGamma.lean) | Laguerre recurrence, arbitrary-modulus periodicity, consecutive coprimality, $3$-adic and $5$-adic barriers, Sondow creative telescoping and generic ordered-ring prefix positivity |
 
 The local library formalizes selected results. Its price model uses rational costs and a parameter for the positive-width sum operation. The [reference collection](reference/) includes separate upstream Lean excerpts and release records. The [Chapter XVIII comparison](theorems/18_archaeology_recovery.md#L270-L338) explains their scope. The [source audit](theorems/00_referee_audit_vol2.md#what-the-21-reference-files-establish) distinguishes definitions, class hypotheses and proved declarations.
 
