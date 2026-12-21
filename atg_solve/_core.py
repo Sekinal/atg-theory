@@ -6,7 +6,9 @@ import numpy as np
 
 
 def array(t, three=False):
-    z = np.asarray(t)
+    # Inferring a common dtype for 2**63 and -1 can round integers to float64.
+    # Keep existing arrays in their supplied dtype and box nested input first.
+    z = np.asarray(t) if isinstance(t, np.ndarray) else np.asarray(t, dtype=object)
     if z.ndim < 2 or (three and z.ndim != 3) or not z.size:
         raise ValueError("expected a nonempty tensor of the requested order")
     if z.dtype.kind == "O" and all(isinstance(x, Integral) for x in z.flat):

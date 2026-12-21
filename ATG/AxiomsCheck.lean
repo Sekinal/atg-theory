@@ -13,6 +13,7 @@ import ATG.Spectral.InformationGeometry
 import ATG.Arithmetic.GITCapacity
 import ATG.Calculus.Associator
 import ATG.Dynamics.Transfer
+import ATG.Dynamics.MixedLittlewood
 
 /-! Kernel dependency reports for every public theorem and the principal constructions. -/
 
@@ -296,3 +297,14 @@ import ATG.Dynamics.Transfer
 #print axioms ATG.Dynamics.Transfer.Plane.variance
 #print axioms ATG.Dynamics.Transfer.Plane.midpoint
 #print axioms ATG.Dynamics.Transfer.Plane.contraction
+
+-- MixedLittlewood
+#print axioms ATG.Dynamics.MixedLittlewood.binary_cycle
+#print axioms ATG.Dynamics.MixedLittlewood.ternary_cycle
+#print axioms ATG.Dynamics.MixedLittlewood.binary_bound
+#print axioms ATG.Dynamics.MixedLittlewood.ternary_bound
+#print axioms ATG.Dynamics.MixedLittlewood.scores_attained
+#print axioms ATG.Dynamics.MixedLittlewood.square
+#print axioms ATG.Dynamics.MixedLittlewood.lift
+#print axioms ATG.Dynamics.MixedLittlewood.first_column
+#print axioms ATG.Dynamics.MixedLittlewood.fibonacci_valuation

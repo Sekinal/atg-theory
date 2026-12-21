@@ -77,6 +77,12 @@ class Spectral(unittest.TestCase):
         with self.assertRaises(ValueError):
             sb.price_bounds(ghz(2), (1,3,1))
 
+    def test_mixed_sign_integer_list_rank(self):
+        a = 2**63
+        # The determinant is 1, but float64 would identify a and a + 1.
+        tensor = [[[a, a + 1], [-1, -1]]]
+        self.assertEqual(sb.flattening_ranks(tensor), (1, 2, 2))
+
     def test_integer_rank_and_border(self):
         z = ghz(2).astype(object)
         z[0,0,0] = 10**60
