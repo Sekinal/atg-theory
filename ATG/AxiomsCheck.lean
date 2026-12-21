@@ -3,6 +3,10 @@ import ATG.Core.Price
 import ATG.Geometry.Curvature
 import ATG.Arithmetic.Height
 import ATG.Calculus.Canonical
+import ATG.Geometry.Hyperbolic
+import ATG.Arithmetic.FunctionField
+import ATG.Calculus.LieOctonion
+import ATG.Spectral.Moduli
 
 /-! Kernel dependency reports for every public theorem and the principal constructions. -/
 
@@ -152,3 +156,60 @@ import ATG.Calculus.Canonical
 #print axioms ATG.Calculus.LeviCivita.slice_eq
 #print axioms ATG.Calculus.LeviCivita.left_inverse
 #print axioms ATG.Calculus.LeviCivita.flattening_rank
+
+-- Hyperbolic
+#print axioms ATG.Geometry.Hyperbolic.tour_mono
+#print axioms ATG.Geometry.Hyperbolic.tour_bound
+#print axioms ATG.Geometry.Hyperbolic.three_tours
+#print axioms ATG.Geometry.Hyperbolic.excess_range
+#print axioms ATG.Geometry.Hyperbolic.admissible_excess
+#print axioms ATG.Geometry.Hyperbolic.star_endpoint
+#print axioms ATG.Geometry.Hyperbolic.squared_failure
+#print axioms ATG.Geometry.Hyperbolic.fifth_site
+#print axioms ATG.Geometry.Hyperbolic.five_metric
+#print axioms ATG.Geometry.Hyperbolic.no_extension
+#print axioms ATG.Geometry.Hyperbolic.Hexagon.chord_identity
+#print axioms ATG.Geometry.Hyperbolic.Hexagon.gap_identity
+#print axioms ATG.Geometry.Hyperbolic.Hexagon.adjacent
+#print axioms ATG.Geometry.Hyperbolic.Hexagon.gram_identity
+#print axioms ATG.Geometry.Hyperbolic.Hexagon.rational_certificate
+#print axioms ATG.Geometry.Hyperbolic.Hexagon.no_hilbert_core
+
+-- FunctionField
+#print axioms ATG.Arithmetic.FunctionField.Poly.degree_add
+#print axioms ATG.Arithmetic.FunctionField.Poly.infinity_ultra
+#print axioms ATG.Arithmetic.FunctionField.Poly.zero_ultra
+#print axioms ATG.Arithmetic.FunctionField.Poly.product
+#print axioms ATG.Arithmetic.FunctionField.Poly.infinity_mul
+#print axioms ATG.Arithmetic.FunctionField.Poly.ord_le_degree
+#print axioms ATG.Arithmetic.FunctionField.Poly.valuations_pow
+#print axioms ATG.Arithmetic.FunctionField.Poly.product_formula
+#print axioms ATG.Arithmetic.FunctionField.Poly.two_error_threshold
+#print axioms ATG.Arithmetic.FunctionField.Jet.conservation
+#print axioms ATG.Arithmetic.FunctionField.Jet.peak_spec
+#print axioms ATG.Arithmetic.FunctionField.Jet.envelope
+
+-- LieOctonion
+#print axioms ATG.Calculus.Restriction.linear
+#print axioms ATG.Calculus.Restriction.integral_restriction
+#print axioms ATG.Calculus.Octonion.hurwitz
+#print axioms ATG.Calculus.Octonion.left_alternative
+#print axioms ATG.Calculus.Octonion.right_alternative
+#print axioms ATG.Calculus.Octonion.non_associative
+#print axioms ATG.Calculus.Octonion.antisymmetric
+#print axioms ATG.Calculus.Octonion.orthogonal
+#print axioms ATG.Calculus.Sl₂.bracket_matrix
+#print axioms ATG.Calculus.Sl₂.trace_pairing
+#print axioms ATG.Calculus.Sl₂.trace_bracket
+#print axioms ATG.Calculus.Sl₂.pairing_inverse
+#print axioms ATG.Calculus.Sl₂.pairing_not_onto_int
+#print axioms ATG.Calculus.Sl₂.full_rank
+#print axioms ATG.Calculus.Sl₂.image_char_two
+#print axioms ATG.Calculus.Sl₂.central_char_two
+
+-- Moduli
+#print axioms ATG.Spectral.four_point_negative_type
+#print axioms ATG.Spectral.binary_fiber_ratio
+#print axioms ATG.Spectral.midpoint_defect
+#print axioms ATG.Spectral.strict_midpoint
+#print axioms ATG.Spectral.soft_nonconvex
