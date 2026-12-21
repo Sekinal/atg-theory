@@ -7,6 +7,12 @@ import ATG.Geometry.Hyperbolic
 import ATG.Arithmetic.FunctionField
 import ATG.Calculus.LieOctonion
 import ATG.Spectral.Moduli
+import ATG.Geometry.Hadwiger
+import ATG.Geometry.SpectralMetrics
+import ATG.Spectral.InformationGeometry
+import ATG.Arithmetic.GITCapacity
+import ATG.Calculus.Associator
+import ATG.Dynamics.Transfer
 
 /-! Kernel dependency reports for every public theorem and the principal constructions. -/
 
@@ -213,3 +219,80 @@ import ATG.Spectral.Moduli
 #print axioms ATG.Spectral.midpoint_defect
 #print axioms ATG.Spectral.strict_midpoint
 #print axioms ATG.Spectral.soft_nonconvex
+
+-- Hadwiger
+#print axioms ATG.Geometry.Hadwiger.behrend_zero
+#print axioms ATG.Geometry.Hadwiger.finite_zero
+#print axioms ATG.Geometry.Hadwiger.higher_degree
+#print axioms ATG.Geometry.Hadwiger.no_linear_bound
+#print axioms ATG.Geometry.Hadwiger.Planar.violates_submodularity
+#print axioms ATG.Geometry.Hadwiger.Planar.violates_supermodularity
+
+-- SpectralMetrics
+#print axioms ATG.Geometry.SpectralMetrics.strict_triangle
+#print axioms ATG.Geometry.SpectralMetrics.pairing
+#print axioms ATG.Geometry.SpectralMetrics.four_sums
+#print axioms ATG.Geometry.SpectralMetrics.four_products
+#print axioms ATG.Geometry.SpectralMetrics.ptolemy
+#print axioms ATG.Geometry.SpectralMetrics.product_obstruction
+#print axioms ATG.Geometry.SpectralMetrics.Stars.realization
+#print axioms ATG.Geometry.SpectralMetrics.Stars.metric
+#print axioms ATG.Geometry.SpectralMetrics.Stars.negative_type_failure
+
+-- InformationGeometry
+#print axioms ATG.Spectral.InformationGeometry.copies47
+#print axioms ATG.Spectral.InformationGeometry.no_gluing
+#print axioms ATG.Spectral.InformationGeometry.ceilings_exact
+#print axioms ATG.Spectral.InformationGeometry.quadrilateral
+#print axioms ATG.Spectral.InformationGeometry.cycle_impossible
+#print axioms ATG.Spectral.InformationGeometry.wire_threshold
+#print axioms ATG.Spectral.InformationGeometry.perturbation
+#print axioms ATG.Spectral.InformationGeometry.wire_counterexample
+#print axioms ATG.Spectral.InformationGeometry.tangent_constant
+#print axioms ATG.Spectral.InformationGeometry.tangent_linear
+#print axioms ATG.Spectral.InformationGeometry.tangent_mono
+
+-- GITCapacity
+#print axioms ATG.Arithmetic.GITCapacity.inverse₂
+#print axioms ATG.Arithmetic.GITCapacity.inverse₃
+#print axioms ATG.Arithmetic.GITCapacity.content₂
+#print axioms ATG.Arithmetic.GITCapacity.content₃
+#print axioms ATG.Arithmetic.GITCapacity.tensor₂
+#print axioms ATG.Arithmetic.GITCapacity.tensor₃
+#print axioms ATG.Arithmetic.GITCapacity.Alternating.balanced
+#print axioms ATG.Arithmetic.GITCapacity.Alternating.frobenius
+#print axioms ATG.Arithmetic.GITCapacity.Alternating.singular
+#print axioms ATG.Arithmetic.GITCapacity.Alternating.blowup_injective
+#print axioms ATG.Arithmetic.GITCapacity.Alternating.full_blowup
+#print axioms ATG.Arithmetic.GITCapacity.shrunk_plane
+
+-- Associator
+#print axioms ATG.Calculus.Octonion.trilinear
+#print axioms ATG.Calculus.Octonion.quadrilinear
+#print axioms ATG.Calculus.Octonion.assoc_swaps
+#print axioms ATG.Calculus.Octonion.four_swaps
+#print axioms ATG.Calculus.Octonion.real_zero
+#print axioms ATG.Calculus.Octonion.nonzero
+#print axioms ATG.Calculus.Octonion.seven_terms
+#print axioms ATG.Calculus.Octonion.seven_diagonal
+#print axioms ATG.Calculus.Octonion.Fano.compact_table
+#print axioms ATG.Calculus.Octonion.Fano.cyclic
+#print axioms ATG.Calculus.Octonion.Fano.row_mass
+#print axioms ATG.Calculus.Octonion.Fano.marginal
+#print axioms ATG.Calculus.Octonion.Fano.all_legs
+#print axioms ATG.Calculus.Octonion.Fano.uniform
+#print axioms ATG.Calculus.Octonion.Fano.frobenius
+
+-- Transfer
+#print axioms ATG.Dynamics.Transfer.compose
+#print axioms ATG.Dynamics.Transfer.periodic
+#print axioms ATG.Dynamics.Transfer.return_divides
+#print axioms ATG.Dynamics.Transfer.binary_ternary
+#print axioms ATG.Dynamics.Transfer.ooe
+#print axioms ATG.Dynamics.Transfer.ooe_coefficients
+#print axioms ATG.Dynamics.Transfer.carry
+#print axioms ATG.Dynamics.Transfer.digit_increment
+#print axioms ATG.Dynamics.Transfer.Plane.segment
+#print axioms ATG.Dynamics.Transfer.Plane.variance
+#print axioms ATG.Dynamics.Transfer.Plane.midpoint
+#print axioms ATG.Dynamics.Transfer.Plane.contraction

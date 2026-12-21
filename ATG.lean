@@ -7,4 +7,10 @@ import ATG.Geometry.Hyperbolic
 import ATG.Arithmetic.FunctionField
 import ATG.Calculus.LieOctonion
 import ATG.Spectral.Moduli
+import ATG.Geometry.Hadwiger
+import ATG.Geometry.SpectralMetrics
+import ATG.Spectral.InformationGeometry
+import ATG.Arithmetic.GITCapacity
+import ATG.Calculus.Associator
+import ATG.Dynamics.Transfer
 import ATG.AxiomsCheck
