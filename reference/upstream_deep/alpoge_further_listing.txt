@@ -1,0 +1,6 @@
+README.md
+bridges
+challenges
+formal-conjectures
+statements
+theorems.tsv

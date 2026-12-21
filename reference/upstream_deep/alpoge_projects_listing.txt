@@ -1,0 +1,15 @@
+01-torsion-lang-silverman-shafarevich
+02-sharp-mordell-faltings-bmy
+03-effective-mordell-skolem-ridout
+04-bombieri-lang-heights-hypersurfaces
+05-szpiro-fueter-polya-faltings-cosets
+06-vojta
+07-polynomial-values
+08-uniform-mordell-count
+09-bombieri-lang-heights-explicit
+10-szpiro-over-rationals
+11-abc-roth-subspace-class-groups
+12-four-term-equation
+13-abc-number-fields
+14-l-function-zeros
+15-zilber-pink
