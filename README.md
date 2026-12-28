@@ -1,6 +1,6 @@
 # Foundations of Arithmetic Tensor Geometry
 
-**22 chapters** · [Volume IV · Harvest of `openai/math`](#volume-iv--the-great-harvest-openaimath-families-001387) · [Open-problem strikes (2024–2026)](#open-problem-strikes-20242026) · [Grand map](theorems/00_referee_audit_vol3.md#the-complete-18-chapter-grand-map-of-arithmetic-tensor-geometry) · [Referee audits](#referee-audits) · [Incubation lab](#incubation-lab--open-problem-probes) · [Discovery engine](#discovery-engine) · [Lean 4.37.1 library](#lean-4-library)
+**22 chapters** · [The Three Walls](#the-three-walls-campaign) · [Volume IV · Harvest of `openai/math`](#volume-iv--the-great-harvest-openaimath-families-001387) · [Open-problem strikes (2024–2026)](#open-problem-strikes-20242026) · [Grand map](theorems/00_referee_audit_vol3.md#the-complete-18-chapter-grand-map-of-arithmetic-tensor-geometry) · [Referee audits](#referee-audits) · [Incubation lab](#incubation-lab--open-problem-probes) · [Discovery engine](#discovery-engine) · [Lean 4.37.1 library](#lean-4-library)
 
 What does it cost to share a symbol among several sites? A wire measures the distance between two sites. A common alphabet on three sites can distinguish geometries with the same pairwise distances. Even when every shared alphabet has the same cost, other tensors can distinguish the prices.
 
@@ -16,6 +16,7 @@ The monograph develops this question from finite tensor restrictions to geometry
 | [Volume IV · The Great Harvest](#volume-iv--the-great-harvest-openaimath-families-001387) | XIX–XXII | Complete reusable extraction of `openai/math` (all 382 families through Dec 27, 2026) |
 | [Incubation lab](#incubation-lab--open-problem-probes) | Rounds 1–2 | Mixed Littlewood and Euler–Mascheroni $\gamma$ |
 | [Open-problem strikes](#open-problem-strikes-20242026) | Strikes 1–3 | Disproof of Alman–Li–Pratt Conj. 8.14, sharp CGZ cutoff & $R^G$, and negative answer to Toyoda §1.3 |
+| [The Three Walls](#the-three-walls-campaign) | Walls 1–3 | Direct assault on ATG's three deepest barriers: adelic selection & triangle defect, Euler $\gamma$ determinants, and Mixed Littlewood $c\to 0$ |
 
 ## Open-problem strikes (2024–2026)
 
@@ -26,6 +27,16 @@ Applying ATG's machinery directly to published 2024–2026 open problems and con
 | 1 | Alman–Li–Pratt ([arXiv:2604.01386v2](https://arxiv.org/abs/2604.01386v2), FOCS 2026), **Conjecture 8.14** | **Disproved** over every field of every characteristic via an explicit $3\times 8\times 3$ stable tensor (and infinite family $T_{n,k,d}$) with $\zeta_\theta(T)=2^\rho 5^{1-\rho}+3^{1-\rho} < 3^\rho 8^{1-\rho}=\zeta^\theta(T)$ for all $0<\rho<1$. | [Strike 01](strikes/strike_01_edge_support.md) · [Verifier](strikes/strike_01_edge_support.py) | [EdgeSupport](ATG/Spectral/EdgeSupport.lean) |
 | 2 | Chang–Gesmundo–Zuiddam ([arXiv:2604.19872](https://arxiv.org/abs/2604.19872), Apr 2026), **Prop. 3.1 local cutoff & Remark 3.8** | **Two open questions resolved:** $B_s=\mathbb C[x,y]/(xy,x^{s+1},y^{s+1})$ has ordinary subrank $2$ at $k=2s$ (proving $k\ge 2s+1$ is exact for every $s\ge 1$), and $R^G(T_{R_3}^{(3)})=2$; plus $q_k(R_{s+1})=1$ for $2(k+1)>3s$, $k_0(M_n)\ge\binom{n+1}{2}$, $\underline Q(\mu_{\mathbb O})=5$, $\underline Q(\mathrm{Assoc}_{\mathbb O})=4$, and $\mathrm{GR}(T_{\mathfrak{sl}_3}^{(k)})=6$. | [Strike 02](strikes/strike_02_border_subrank.md) · [Verifier](strikes/strike_02_border_subrank.py) | [HigherSubrank](ATG/Calculus/HigherSubrank.lean) |
 | 3 | Tetsu Toyoda ([arXiv:2411.13877](https://arxiv.org/abs/2411.13877), *IMRN* 2025), **§1.3 sufficiency question** | **Answered negatively:** explicit integer-squared-distance 6-point metric satisfying every instance of Toyoda's (1.2) (all 5 parameters, all 720 bijections via 180 exact Euclidean completions, and all repeated-label maps), yet failing $O_3$-comparison and CAT(0) embeddability ($\Phi_\Omega=384>0$ vs. elementary CAT(0) upper bound $\Phi_\Omega\le 0$). | [Strike 03](strikes/strike_03_cat0_o3.md) · [Verifier](strikes/strike_03_cat0_o3.py) | [ToyodaCounterexample](ATG/Geometry/ToyodaCounterexample.lean) |
+
+## The Three Walls Campaign
+
+Direct structural assault on the three core bottlenecks left open across Volumes I–IV and Incubation Rounds 1–2 in [`walls/`](walls/), each backed by an independent exact Python verifier and a standalone zero-`sorry` Lean 4.37.1 module:
+
+| Wall | Target bottleneck | What cracked & exact remaining boundary | Report & verifier | Lean 4 module |
+|---|---|---|---|---|
+| 1 | **Global adelic selection, thermal Northcott & bare-triangle defect** (Ch. VI Open Problems 1–3 & Ch. XX) | **Ch. VI Open Problem 3 resolved** (agreement on $k$-arrays forces zero generic divergence on rational curves); exact minimax formula for uniform selection (deterministic succeeds iff $H_0$ is Frobenius invariant); closed thermal minima for all cut ranks $r > q+1$; unconditional low-temperature Northcott on the full binary triple; and **universal sign-averaging** $\mathbb E_\varepsilon \det(W - A_\varepsilon) = \mathrm{matching}(W, A^2)$ for every finite graph plus triangle non-absorbability. | [Wall 01](walls/wall_01_adelic_selection.md) · [Verifier](walls/wall_01_adelic_selection.py) | [AdelicSelection](ATG/Spectral/AdelicSelection.lean) |
+| 2 | **Euler–Mascheroni $\gamma$ determinant wall** (Round 2 & Ch. XXII Gem C) | Exact Pascal–Laguerre characteristic congruence $U(a) M(a) W^t = K(a)$ with exact denominator exponent $3/4$ and energy $\mathcal E(\Delta_n) = \frac34 n^2 + \log\operatorname{dist}(\gamma,\operatorname{spec}K_n) + o(n^2)$ ($O(\sqrt X)$ exceptions); paired pencil $Q_{2n}(T) = F_n(T)^2 + F_{n-1}(T)^2$ giving unconditional real exponent $0$ and arithmetic exponent $3/8$; Sondow prime-log decomposition & symmetric cancellation obstruction; and Chebyshev-window determinant decay $\exp(-(2/3+o(1))L\ell^{2/3})$. | [Wall 02](walls/wall_02_gamma_determinant.md) · [Verifier](walls/wall_02_gamma_determinant.py) | [GammaDeterminant](ATG/Arithmetic/GammaDeterminant.lean) |
+| 3 | **Mixed Littlewood $c \to 0$ / global $S$-unit wall** (Round 2 & Ch. XIX/XXI) | **Quadratic cutoff upgrade** via tangent-disk packing: $\liminf_{c\to 0} c\log(1/c)\log B_0(p,c) \ge \frac{\pi\log p}{4e}$; unconditional **global signed-overlap & Thue–Morse extinction** ($(2^D+1)\|(2^D+1)T^{2D}\tau\| \le (1+2^{-D})2^{-2D}$, all-shift search through $2^{64}$); 23 exact cutoff rows up to $B_0=53{,}407$; integer coset-orthogonality prime exclusion and fourth-moment bound reaching $t \gg q^{2/5}$. | [Wall 03](walls/wall_03_mixed_littlewood_wall.md) · [Verifier](walls/wall_03_mixed_littlewood_wall.py) | [OverlapExtinction](ATG/Dynamics/OverlapExtinction.lean) |
 
 ## Referee audits
 
@@ -192,7 +203,7 @@ Each chapter table links its individual verifier. Chapter XVI uses the package i
 
 ## Lean 4 library
 
-The standalone [library entry point](ATG.lean) imports **24 mathematical modules** and the separate [`ATG/AxiomsCheck` report](ATG/AxiomsCheck.lean) (514 audited declarations across the 24 modules, zero `sorry`, zero `native_decide`, zero custom axioms). The [toolchain](lean-toolchain) pins Lean 4.37.1. The [Lake project](lakefile.lean) has no Mathlib dependency. With `elan` and Lake available, run
+The standalone [library entry point](ATG.lean) imports **27 mathematical modules** and the separate [`ATG/AxiomsCheck` report](ATG/AxiomsCheck.lean) (653 audited declarations across the 27 modules, zero `sorry`, zero `native_decide`, zero custom axioms). The [toolchain](lean-toolchain) pins Lean 4.37.1. The [Lake project](lakefile.lean) has no Mathlib dependency. With `elan` and Lake available, run
 
 ```sh
 lake build
@@ -225,6 +236,9 @@ lake env lean ATG/AxiomsCheck.lean
 | [ATG/Spectral/ForestRiemannRoch](ATG/Spectral/ForestRiemannRoch.lean) | Exact forest-determinant matching identity, sign invariance, $C_3$ ($2xyz$) and $C_4$ ($-2xyzu$) cycle defects, and the four-site non-tree spectral-price obstruction |
 | [ATG/Arithmetic/AdelicTower](ATG/Arithmetic/AdelicTower.lean) | Adelic expected-gap inequality, dyadic height spacing, occupied-interval counts, degree saving and signed Frobenius trace bounds |
 | [ATG/Calculus/UniversalHarvest](ATG/Calculus/UniversalHarvest.lean) | Discrete parallel-line defect constancy, doubled-coordinate three-flat tree routing, Student profile rational certificate, `FormulaHitting` dimension bound & word automaton, shared-leg phase identity and cube growth |
+| [ATG/Spectral/AdelicSelection](ATG/Spectral/AdelicSelection.lean) | Universal graph sign-averaging identity $\sum_\varepsilon \det(A_\varepsilon) = 2^m \mathrm{involutions}(A)$, triangle holonomy gauge invariance & non-absorbability, uniform adelic minimax bounds and cut-slope Northcott finiteness |
+| [ATG/Arithmetic/GammaDeterminant](ATG/Arithmetic/GammaDeterminant.lean) | Dual-number Chu–Vandermonde convolution, Pascal–Laguerre congruence $U(a)M(a)W^t = K(a)$, alternating harmonic binomial sum, Laplace pencil determinant theorem, paired-block positivity and $2p$ modular reduction |
+| [ATG/Dynamics/OverlapExtinction](ATG/Dynamics/OverlapExtinction.lean) | Global signed-overlap & Thue–Morse Mixed Littlewood extinction (`ZeroScore 2 tm`), integer coset-orthogonality prime exclusion $(tR)^2 \le (q-t)(q-R)^2$, cutoff recurrence invariant, Ford-disk spacing and full-fibre descent |
 
 The local library formalizes selected results. Its price model uses rational costs and a parameter for the positive-width sum operation. The [reference collection](reference/) includes separate upstream Lean excerpts and release records. The [Chapter XVIII comparison](theorems/18_archaeology_recovery.md#L270-L338) explains their scope. The [source audit](theorems/00_referee_audit_vol2.md#what-the-21-reference-files-establish) distinguishes definitions, class hypotheses and proved declarations.
 

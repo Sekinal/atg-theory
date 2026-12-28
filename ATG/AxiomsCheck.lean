@@ -22,6 +22,9 @@ import ATG.Arithmetic.PowerPrice
 import ATG.Spectral.ForestRiemannRoch
 import ATG.Arithmetic.AdelicTower
 import ATG.Calculus.UniversalHarvest
+import ATG.Spectral.AdelicSelection
+import ATG.Arithmetic.GammaDeterminant
+import ATG.Dynamics.OverlapExtinction
 
 /-! Kernel dependency reports for every public theorem and the principal constructions. -/
 
@@ -586,3 +589,148 @@ import ATG.Calculus.UniversalHarvest
 #print axioms ATG.Calculus.UniversalHarvest.zero_loads
 #print axioms ATG.Calculus.UniversalHarvest.cube_growth_zero
 #print axioms ATG.Calculus.UniversalHarvest.zero_wire
+
+-- AdelicSelection (Wall 1 · Uniform adelic selection, Northcott cuts & universal sign averaging)
+#print axioms ATG.Spectral.AdelicSelection.moment
+#print axioms ATG.Spectral.AdelicSelection.linear
+#print axioms ATG.Spectral.AdelicSelection.sign_average
+#print axioms ATG.Spectral.AdelicSelection.paired
+#print axioms ATG.Spectral.AdelicSelection.leibniz_average
+#print axioms ATG.Spectral.AdelicSelection.price_bound
+#print axioms ATG.Spectral.AdelicSelection.two_classes
+#print axioms ATG.Spectral.AdelicSelection.triangle
+#print axioms ATG.Spectral.AdelicSelection.obstruction
+#print axioms ATG.Spectral.AdelicSelection.game
+#print axioms ATG.Spectral.AdelicSelection.forced
+#print axioms ATG.Spectral.AdelicSelection.gauge
+#print axioms ATG.Spectral.AdelicSelection.merge
+#print axioms ATG.Spectral.AdelicSelection.wrap
+#print axioms ATG.Spectral.AdelicSelection.cut_bound
+#print axioms ATG.Spectral.AdelicSelection.northcott
+
+-- GammaDeterminant (Wall 2 · Pascal-Laguerre characteristic congruence, pencil det & paired block)
+#print axioms ATG.Arithmetic.GammaDeterminant.sum_congr
+#print axioms ATG.Arithmetic.GammaDeterminant.sum_head
+#print axioms ATG.Arithmetic.GammaDeterminant.sum_add
+#print axioms ATG.Arithmetic.GammaDeterminant.sum_mul
+#print axioms ATG.Arithmetic.GammaDeterminant.sum_lin
+#print axioms ATG.Arithmetic.GammaDeterminant.sum_cut
+#print axioms ATG.Arithmetic.GammaDeterminant.harm_step
+#print axioms ATG.Arithmetic.GammaDeterminant.binomDual_nat_eps
+#print axioms ATG.Arithmetic.GammaDeterminant.binomDual_nat
+#print axioms ATG.Arithmetic.GammaDeterminant.binomDual_conv
+#print axioms ATG.Arithmetic.GammaDeterminant.binomDual_pascal
+#print axioms ATG.Arithmetic.GammaDeterminant.sign_succ
+#print axioms ATG.Arithmetic.GammaDeterminant.sign_add
+#print axioms ATG.Arithmetic.GammaDeterminant.sign_sq
+#print axioms ATG.Arithmetic.GammaDeterminant.reflect_binom
+#print axioms ATG.Arithmetic.GammaDeterminant.binomQ_ne
+#print axioms ATG.Arithmetic.GammaDeterminant.binomQ_first
+#print axioms ATG.Arithmetic.GammaDeterminant.binomQ_symm
+#print axioms ATG.Arithmetic.GammaDeterminant.binomQ_split
+#print axioms ATG.Arithmetic.GammaDeterminant.U_diag
+#print axioms ATG.Arithmetic.GammaDeterminant.W_entry
+#print axioms ATG.Arithmetic.GammaDeterminant.W_pascal
+#print axioms ATG.Arithmetic.GammaDeterminant.W_choose
+#print axioms ATG.Arithmetic.GammaDeterminant.binomQ_choose
+#print axioms ATG.Arithmetic.GammaDeterminant.diff_zero
+#print axioms ATG.Arithmetic.GammaDeterminant.diff_step
+#print axioms ATG.Arithmetic.GammaDeterminant.rising_binom
+#print axioms ATG.Arithmetic.GammaDeterminant.alt_harmonic_sum
+#print axioms ATG.Arithmetic.GammaDeterminant.W_nested
+#print axioms ATG.Arithmetic.GammaDeterminant.W_involution
+#print axioms ATG.Arithmetic.GammaDeterminant.mass_congruence
+#print axioms ATG.Arithmetic.GammaDeterminant.harmonic_congruence
+#print axioms ATG.Arithmetic.GammaDeterminant.pencil_congruence
+#print axioms ATG.Arithmetic.GammaDeterminant.lap_row_linear
+#print axioms ATG.Arithmetic.GammaDeterminant.lap_row_scale
+#print axioms ATG.Arithmetic.GammaDeterminant.lap_swap
+#print axioms ATG.Arithmetic.GammaDeterminant.lap_repeated
+#print axioms ATG.Arithmetic.GammaDeterminant.minor_row
+#print axioms ATG.Arithmetic.GammaDeterminant.minor_col
+#print axioms ATG.Arithmetic.GammaDeterminant.minor_transpose
+#print axioms ATG.Arithmetic.GammaDeterminant.det_transpose
+#print axioms ATG.Arithmetic.GammaDeterminant.minor_congr
+#print axioms ATG.Arithmetic.GammaDeterminant.det_congr
+#print axioms ATG.Arithmetic.GammaDeterminant.det_lower_mul
+#print axioms ATG.Arithmetic.GammaDeterminant.det_ident
+#print axioms ATG.Arithmetic.GammaDeterminant.det_lower
+#print axioms ATG.Arithmetic.GammaDeterminant.det_unit_lower
+#print axioms ATG.Arithmetic.GammaDeterminant.det_upper
+#print axioms ATG.Arithmetic.GammaDeterminant.det_unit_upper
+#print axioms ATG.Arithmetic.GammaDeterminant.det_right
+#print axioms ATG.Arithmetic.GammaDeterminant.U_lower
+#print axioms ATG.Arithmetic.GammaDeterminant.pencil_det
+#print axioms ATG.Arithmetic.GammaDeterminant.pair2_det
+#print axioms ATG.Arithmetic.GammaDeterminant.paired_pos
+#print axioms ATG.Arithmetic.GammaDeterminant.pair2_nonzero
+#print axioms ATG.Arithmetic.GammaDeterminant.lap_exchange
+#print axioms ATG.Arithmetic.GammaDeterminant.det_block_lower
+#print axioms ATG.Arithmetic.GammaDeterminant.det_block_upper
+#print axioms ATG.Arithmetic.GammaDeterminant.paired_det
+#print axioms ATG.Arithmetic.GammaDeterminant.paired_pencil_det
+#print axioms ATG.Arithmetic.GammaDeterminant.paired_pencil_pos
+#print axioms ATG.Arithmetic.GammaDeterminant.kernel_zero
+#print axioms ATG.Arithmetic.GammaDeterminant.kernel_signs
+#print axioms ATG.Arithmetic.GammaDeterminant.shifted_upper
+#print axioms ATG.Arithmetic.GammaDeterminant.shifted_two
+#print axioms ATG.Arithmetic.GammaDeterminant.det_empty
+#print axioms ATG.Arithmetic.GammaDeterminant.pencil_three
+#print axioms ATG.Arithmetic.GammaDeterminant.det_residue
+#print axioms ATG.Arithmetic.GammaDeterminant.pairedReduction_det
+#print axioms ATG.Arithmetic.GammaDeterminant.kernel_residue
+#print axioms ATG.Arithmetic.GammaDeterminant.det_scale
+#print axioms ATG.Arithmetic.GammaDeterminant.paired_prime_regression
+#print axioms ATG.Arithmetic.GammaDeterminant.paired_odd_prime
+
+-- OverlapExtinction (Wall 3 · Signed-overlap extinction, Thue-Morse, prime exclusion & cutoff invariant)
+#print axioms ATG.Dynamics.OverlapExtinction.splitBlock
+#print axioms ATG.Dynamics.OverlapExtinction.smallBlock
+#print axioms ATG.Dynamics.OverlapExtinction.bothSigns
+#print axioms ATG.Dynamics.OverlapExtinction.complementBlock
+#print axioms ATG.Dynamics.OverlapExtinction.equalBlock
+#print axioms ATG.Dynamics.OverlapExtinction.signedOverlap
+#print axioms ATG.Dynamics.OverlapExtinction.tm_digit
+#print axioms ATG.Dynamics.OverlapExtinction.tm_even
+#print axioms ATG.Dynamics.OverlapExtinction.tm_odd
+#print axioms ATG.Dynamics.OverlapExtinction.tm_complement
+#print axioms ATG.Dynamics.OverlapExtinction.tm_zeroScore
+#print axioms ATG.Dynamics.OverlapExtinction.iterateRatio
+#print axioms ATG.Dynamics.OverlapExtinction.cutoffInvariant
+#print axioms ATG.Dynamics.OverlapExtinction.cutoffGrowth
+#print axioms ATG.Dynamics.OverlapExtinction.cutoffDoubling
+#print axioms ATG.Dynamics.OverlapExtinction.radialBandWidth
+#print axioms ATG.Dynamics.OverlapExtinction.fordSpacing
+#print axioms ATG.Dynamics.OverlapExtinction.cauchySchwarzIdentity
+#print axioms ATG.Dynamics.OverlapExtinction.cauchySchwarz
+#print axioms ATG.Dynamics.OverlapExtinction.cosetPartition_exists
+#print axioms ATG.Dynamics.OverlapExtinction.cosetDifferences
+#print axioms ATG.Dynamics.OverlapExtinction.cosetOrthogonality
+#print axioms ATG.Dynamics.OverlapExtinction.centered_sum
+#print axioms ATG.Dynamics.OverlapExtinction.centered_energy
+#print axioms ATG.Dynamics.OverlapExtinction.avoided_dot
+#print axioms ATG.Dynamics.OverlapExtinction.primeCosetExclusion
+#print axioms ATG.Dynamics.OverlapExtinction.primeOrderExclusion
+#print axioms ATG.Dynamics.OverlapExtinction.fullLiftDistance
+#print axioms ATG.Dynamics.OverlapExtinction.fullLiftScore
+#print axioms ATG.Dynamics.OverlapExtinction.fibres_of_order
+#print axioms ATG.Dynamics.OverlapExtinction.binaryReturn
+#print axioms ATG.Dynamics.OverlapExtinction.binaryStrictHit
+#print axioms ATG.Dynamics.OverlapExtinction.binaryOrderHit
+#print axioms ATG.Dynamics.OverlapExtinction.cellMeets_iff
+#print axioms ATG.Dynamics.OverlapExtinction.cellInside_iff
+#print axioms ATG.Dynamics.OverlapExtinction.twoSubcells
+#print axioms ATG.Dynamics.OverlapExtinction.gridGap
+#print axioms ATG.Dynamics.OverlapExtinction.prefixPacking
+#print axioms ATG.Dynamics.OverlapExtinction.suffixLossCount
+#print axioms ATG.Dynamics.OverlapExtinction.Endpoint
+#print axioms ATG.Dynamics.OverlapExtinction.markForward
+#print axioms ATG.Dynamics.OverlapExtinction.Walk
+#print axioms ATG.Dynamics.OverlapExtinction.branchCertificate
+#print axioms ATG.Dynamics.OverlapExtinction.rankLength
+#print axioms ATG.Dynamics.OverlapExtinction.rankDecode
+#print axioms ATG.Dynamics.OverlapExtinction.rankLoopUnique
+#print axioms ATG.Dynamics.OverlapExtinction.periodicNumerator
+#print axioms ATG.Dynamics.OverlapExtinction.reduceShift
+#print axioms ATG.Dynamics.OverlapExtinction.firstLoss_iff
+#print axioms ATG.Dynamics.OverlapExtinction.lastLoss_iff

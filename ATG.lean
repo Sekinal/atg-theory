@@ -22,4 +22,7 @@ import ATG.Arithmetic.PowerPrice
 import ATG.Spectral.ForestRiemannRoch
 import ATG.Arithmetic.AdelicTower
 import ATG.Calculus.UniversalHarvest
+import ATG.Spectral.AdelicSelection
+import ATG.Arithmetic.GammaDeterminant
+import ATG.Dynamics.OverlapExtinction
 import ATG.AxiomsCheck
