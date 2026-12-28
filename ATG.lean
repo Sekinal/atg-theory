@@ -25,4 +25,7 @@ import ATG.Calculus.UniversalHarvest
 import ATG.Spectral.AdelicSelection
 import ATG.Arithmetic.GammaDeterminant
 import ATG.Dynamics.OverlapExtinction
+import ATG.Arithmetic.GaloisDescent
+import ATG.Geometry.SimplicialHolonomy
+import ATG.Spectral.SpectralZeta
 import ATG.AxiomsCheck

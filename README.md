@@ -1,6 +1,6 @@
 # Foundations of Arithmetic Tensor Geometry
 
-**22 chapters** · [The Three Walls](#the-three-walls-campaign) · [Volume IV · Harvest of `openai/math`](#volume-iv--the-great-harvest-openaimath-families-001387) · [Open-problem strikes (2024–2026)](#open-problem-strikes-20242026) · [Grand map](theorems/00_referee_audit_vol3.md#the-complete-18-chapter-grand-map-of-arithmetic-tensor-geometry) · [Referee audits](#referee-audits) · [Incubation lab](#incubation-lab--open-problem-probes) · [Discovery engine](#discovery-engine) · [Lean 4.37.1 library](#lean-4-library)
+**25 chapters** · [Volume V · Uncharted ATG](#volume-v--uncharted-architectures-galois-holonomy--spectral-zeta) · [The Three Walls](#the-three-walls-campaign) · [Volume IV · Harvest of `openai/math`](#volume-iv--the-great-harvest-openaimath-families-001387) · [Open-problem strikes (2024–2026)](#open-problem-strikes-20242026) · [Grand map](theorems/00_referee_audit_vol3.md#the-complete-18-chapter-grand-map-of-arithmetic-tensor-geometry) · [Referee audits](#referee-audits) · [Incubation lab](#incubation-lab--open-problem-probes) · [Discovery engine](#discovery-engine) · [Lean 4.37.1 library](#lean-4-library)
 
 What does it cost to share a symbol among several sites? A wire measures the distance between two sites. A common alphabet on three sites can distinguish geometries with the same pairwise distances. Even when every shared alphabet has the same cost, other tensors can distinguish the prices.
 
@@ -14,6 +14,7 @@ The monograph develops this question from finite tensor restrictions to geometry
 | [Dynamics](#dynamics) | XIV | Histories, digit circuits and periodic orbits |
 | [Strategic pillars](#strategic-pillars) | XV–XVIII | Existence, discovery, scaling and source reconstruction |
 | [Volume IV · The Great Harvest](#volume-iv--the-great-harvest-openaimath-families-001387) | XIX–XXII | Complete reusable extraction of `openai/math` (all 382 families through Dec 27, 2026) |
+| [Volume V · Uncharted Architectures](#volume-v--uncharted-architectures-galois-holonomy--spectral-zeta) | XXIII–XXV | Galois-equivariant descent, bosonic/fermionic simplicial holonomy & ATG spectral zeta functions |
 | [Incubation lab](#incubation-lab--open-problem-probes) | Rounds 1–2 | Mixed Littlewood and Euler–Mascheroni $\gamma$ |
 | [Open-problem strikes](#open-problem-strikes-20242026) | Strikes 1–3 | Disproof of Alman–Li–Pratt Conj. 8.14, sharp CGZ cutoff & $R^G$, and negative answer to Toyoda §1.3 |
 | [The Three Walls](#the-three-walls-campaign) | Walls 1–3 | Direct assault on ATG's three deepest barriers: adelic selection & triangle defect, Euler $\gamma$ determinants, and Mixed Littlewood $c\to 0$ |
@@ -118,6 +119,16 @@ Systematic recovery and ATG integration of every reusable proof architecture acr
 | [XXI · Adelic Hodge filtrations, effective Diophantine heights & ERH](theorems/21_adelic_hodge_diophantine_erh.md) | Families 382–384 & 386: adelic Hodge filtration comparison, 2-adic monodromy / Schanuel, effective truncated Vojta & effective $abc$ (logarithmic height spacing across 7.6M triples), and Frobenius-graph intersection ERH / Elliptic RH signed trace bounds. | [Hodge & ERH](scripts/verify_21_hodge_erh.py) | [AdelicTower](ATG/Arithmetic/AdelicTower.lean) |
 | [XXII · Universal harvest — three-flats, matrix multiplication, PIT & irrationality](theorems/22_universal_harvest_matrix_pit_irrationality.md) | Exhaustive 382-family register plus deep extraction of `HyperbolicObstruction` / `ThreeFlat` ($\omega_3 \approx 2.150975$), Family 107 ($\omega = 9/4$ & staggered extraction $\approx 2.371055$), Family 116 (`FormulaHitting` jets & word probes), `Catalan` (3 mod-101 determinants `27, 50, 74`), `PiExponent`, `ZetaFive` (`29/300`) vs. Euler–Mascheroni $\gamma$, and geometric/entropy transfers. | [Universal harvest](scripts/verify_22_universal_harvest.py) | [UniversalHarvest](ATG/Calculus/UniversalHarvest.lean) |
 
+## Volume V · Uncharted architectures (Galois, holonomy & spectral zeta)
+
+Three original pure-mathematics extensions built from first principles beyond the late-2026 arXiv frontier:
+
+| Chapter | Central theorems & constructions | Python verifier | Lean 4 module |
+|---|---|---|---|
+| [XXIII · Galois-equivariant ATG & spectral descent](theorems/23_galois_equivariant_atg.md) | Galois action $\operatorname{Gal}(L/k) \curvearrowright \operatorname{Spec}_{\mathrm{ATG}}(L)$, Jensen–Gibbs averaging obstruction, **Galois-Square Spectral Collapse** ($\mu_{L/k}^{\otimes 2} \cong_k \mu_{L/k}^{\oplus d} \implies P_k(\mu_{L/k}) = W\log d$ despite strict finite-rank jumps $3\to 2$, $6\to 3$), elliptic pencil identification $\mu_{\mathbb F_4/\mathbb F_2}$ (square rank $6\to 4$), inseparable subrank drop, and Galois-orbit uniform adelic repair. | [Galois ATG](scripts/verify_23_galois_atg.py) | [GaloisDescent](ATG/Arithmetic/GaloisDescent.lean) |
+| [XXIV · Higher-simplicial curvature, bosonic/fermionic holonomy & diversity separation](theorems/24_simplicial_holonomy_super_atg.md) | Cut-metric Möbius curvature vanishing & non-flat Regge tetrahedral defect, **bosonic vs. fermionic (skew-symmetric / Kasteleyn) cycle parity duality** (all odd cycles vanish identically with $\mathrm{Var}_{\mathrm{skew}}(C_3) = 0$; Kasteleyn Pfaffian perfect squares on even cycles), and two-level strict separation between Bryant–Tupper diversities and ATG spectral prices ($\mathsf W$-tensor ratio $32/27$). | [Simplicial holonomy](scripts/verify_24_simplicial_holonomy.py) | [SimplicialHolonomy](ATG/Geometry/SimplicialHolonomy.lean) |
+| [XXV · ATG spectral zeta functions, arithmetic partition functions & freezing phase transitions](theorems/25_spectral_zeta_phase_transitions.md) | Exact rational height & orbit-stratified zeta functions over $\mathbb F_q(t)$ matching Wall 1's brute-force counts (`pure: 27, 162`, `pair: 54, 1674`, binary-triple abscissa $\beta_c = 8$), rank-2 modified-energy freezing transition at $\beta_* = 2$, and **Ruelle–ATG dynamical zeta cyclotomic collapse** ($1 - z^6 - z^{12} - z^{18} - 2z^{21} - z^{30}$ at $B=8$ collapsing onto unit-circle cyclotomic poles at $B_0$ and $1$ at $B_\varnothing$). | [Spectral zeta](scripts/verify_25_spectral_zeta.py) | [SpectralZeta](ATG/Spectral/SpectralZeta.lean) |
+
 ## Incubation lab · Open-problem probes
 
 Fresh-context "incubation walks" (isolated from ATG notation) followed by adversarial desk synthesis, exact Python verification, and Lean 4 formalization in [`incubation/`](incubation/).
@@ -184,7 +195,7 @@ python3 -m venv .venv
 python3 -m pip install numpy
 ```
 
-Run all 21 standalone verifiers, then Chapter XVI’s unit tests and discovery experiment. The subshell stops on the first failed check.
+Run all 24 standalone verifiers, then Chapter XVI’s unit tests and discovery experiment. The subshell stops on the first failed check.
 
 ```sh
 (
@@ -203,7 +214,7 @@ Each chapter table links its individual verifier. Chapter XVI uses the package i
 
 ## Lean 4 library
 
-The standalone [library entry point](ATG.lean) imports **27 mathematical modules** and the separate [`ATG/AxiomsCheck` report](ATG/AxiomsCheck.lean) (653 audited declarations across the 27 modules, zero `sorry`, zero `native_decide`, zero custom axioms). The [toolchain](lean-toolchain) pins Lean 4.37.1. The [Lake project](lakefile.lean) has no Mathlib dependency. With `elan` and Lake available, run
+The standalone [library entry point](ATG.lean) imports **30 mathematical modules** and the separate [`ATG/AxiomsCheck` report](ATG/AxiomsCheck.lean) (716 audited declarations across the 30 modules, zero `sorry`, zero `native_decide`, zero custom axioms). The [toolchain](lean-toolchain) pins Lean 4.37.1. The [Lake project](lakefile.lean) has no Mathlib dependency. With `elan` and Lake available, run
 
 ```sh
 lake build
@@ -239,6 +250,9 @@ lake env lean ATG/AxiomsCheck.lean
 | [ATG/Spectral/AdelicSelection](ATG/Spectral/AdelicSelection.lean) | Universal graph sign-averaging identity $\sum_\varepsilon \det(A_\varepsilon) = 2^m \mathrm{involutions}(A)$, triangle holonomy gauge invariance & non-absorbability, uniform adelic minimax bounds and cut-slope Northcott finiteness |
 | [ATG/Arithmetic/GammaDeterminant](ATG/Arithmetic/GammaDeterminant.lean) | Dual-number Chu–Vandermonde convolution, Pascal–Laguerre congruence $U(a)M(a)W^t = K(a)$, alternating harmonic binomial sum, Laplace pencil determinant theorem, paired-block positivity and $2p$ modular reduction |
 | [ATG/Dynamics/OverlapExtinction](ATG/Dynamics/OverlapExtinction.lean) | Global signed-overlap & Thue–Morse Mixed Littlewood extinction (`ZeroScore 2 tm`), integer coset-orthogonality prime exclusion $(tR)^2 \le (q-t)(q-R)^2$, cutoff recurrence invariant, Ford-disk spacing and full-fibre descent |
+| [ATG/Arithmetic/GaloisDescent](ATG/Arithmetic/GaloisDescent.lean) | Group action on log-prices, Galois-square spectral collapse, quadratic Jensen–Gibbs strict inequality, $\mathrm{GL}_4(\mathbb F_2)$ intertwining $\mu_{\mathbb F_4/\mathbb F_2}^{\otimes 2} \cong \mu_{\mathbb F_4/\mathbb F_2}^{\oplus 2}$, rank-3 optimality over $\mathbb F_2$ and Galois-orbit adelic ensemble cancellation |
+| [ATG/Geometry/SimplicialHolonomy](ATG/Geometry/SimplicialHolonomy.lean) | Exact cut-metric Möbius curvature vanishing, contact tripod gap $2/3$ and $\mathsf W$-tensor ratio $32/27$, bosonic vs. fermionic triangle/square determinants, Kasteleyn perfect square, odd-cycle reversal cancellation and diversity triangle inequality |
+| [ATG/Spectral/SpectralZeta](ATG/Spectral/SpectralZeta.lean) | Formal power-series inverse algebra, exact projective height zeta identity, rank-1/rank-2 and binary-triple orbit shell counts (`27, 54, 162, 1674, 64770`), simple-cycle trace & cyclotomic determinant $1 - z^L$ and DAG collapse $\zeta \equiv 1$ |
 
 The local library formalizes selected results. Its price model uses rational costs and a parameter for the positive-width sum operation. The [reference collection](reference/) includes separate upstream Lean excerpts and release records. The [Chapter XVIII comparison](theorems/18_archaeology_recovery.md#L270-L338) explains their scope. The [source audit](theorems/00_referee_audit_vol2.md#what-the-21-reference-files-establish) distinguishes definitions, class hypotheses and proved declarations.
 

@@ -25,6 +25,9 @@ import ATG.Calculus.UniversalHarvest
 import ATG.Spectral.AdelicSelection
 import ATG.Arithmetic.GammaDeterminant
 import ATG.Dynamics.OverlapExtinction
+import ATG.Arithmetic.GaloisDescent
+import ATG.Geometry.SimplicialHolonomy
+import ATG.Spectral.SpectralZeta
 
 /-! Kernel dependency reports for every public theorem and the principal constructions. -/
 
@@ -734,3 +737,72 @@ import ATG.Dynamics.OverlapExtinction
 #print axioms ATG.Dynamics.OverlapExtinction.reduceShift
 #print axioms ATG.Dynamics.OverlapExtinction.firstLoss_iff
 #print axioms ATG.Dynamics.OverlapExtinction.lastLoss_iff
+
+-- GaloisDescent (Ch. XXIII · Galois action on spectral prices, square collapse & F4/F2 descent)
+#print axioms ATG.Arithmetic.GaloisDescent.pull_one
+#print axioms ATG.Arithmetic.GaloisDescent.pull_mul
+#print axioms ATG.Arithmetic.GaloisDescent.pullCopies
+#print axioms ATG.Arithmetic.GaloisDescent.logInt
+#print axioms ATG.Arithmetic.GaloisDescent.squarePrice
+#print axioms ATG.Arithmetic.GaloisDescent.coordinate
+#print axioms ATG.Arithmetic.GaloisDescent.gibbs
+#print axioms ATG.Arithmetic.GaloisDescent.gibbsRoots
+#print axioms ATG.Arithmetic.GaloisDescent.Binary.rankThree
+#print axioms ATG.Arithmetic.GaloisDescent.Binary.noRankTwo
+#print axioms ATG.Arithmetic.GaloisDescent.Binary.linear
+#print axioms ATG.Arithmetic.GaloisDescent.Binary.inverse
+#print axioms ATG.Arithmetic.GaloisDescent.Binary.intertwines
+#print axioms ATG.Arithmetic.GaloisDescent.Ensemble.rootChoice
+#print axioms ATG.Arithmetic.GaloisDescent.Ensemble.cancel
+#print axioms ATG.Arithmetic.GaloisDescent.Ensemble.localMean
+#print axioms ATG.Arithmetic.GaloisDescent.Ensemble.adelic
+
+-- SimplicialHolonomy (Ch. XXIV · Cut-metric Möbius curvature, bosonic/fermionic duality & diversity)
+#print axioms ATG.SimplicialHolonomy.mobius_sign
+#print axioms ATG.SimplicialHolonomy.cut_indicator
+#print axioms ATG.SimplicialHolonomy.cut_alt
+#print axioms ATG.SimplicialHolonomy.cut_mobius_exact
+#print axioms ATG.SimplicialHolonomy.cut_curvature_zero
+#print axioms ATG.SimplicialHolonomy.contact_gap
+#print axioms ATG.SimplicialHolonomy.tensor_ratio
+#print axioms ATG.SimplicialHolonomy.bosonic_triangle_defect
+#print axioms ATG.SimplicialHolonomy.fermionic_triangle_zero_defect
+#print axioms ATG.SimplicialHolonomy.bosonic_square_defect
+#print axioms ATG.SimplicialHolonomy.fermionic_square_defect
+#print axioms ATG.SimplicialHolonomy.kasteleyn_square
+#print axioms ATG.SimplicialHolonomy.reversal
+#print axioms ATG.SimplicialHolonomy.odd_cycle_reversal_cancellation
+#print axioms ATG.SimplicialHolonomy.diversity_triangle
+
+-- SpectralZeta (Ch. XXV · Projective height zeta, orbit stratification & Ruelle cyclotomic collapse)
+#print axioms ATG.Spectral.SpectralZeta.zero_mul
+#print axioms ATG.Spectral.SpectralZeta.one_mul
+#print axioms ATG.Spectral.SpectralZeta.shift_mul
+#print axioms ATG.Spectral.SpectralZeta.sub_mul
+#print axioms ATG.Spectral.SpectralZeta.linear_mul
+#print axioms ATG.Spectral.SpectralZeta.geom_inverse
+#print axioms ATG.Spectral.SpectralZeta.clear_projective
+#print axioms ATG.Spectral.SpectralZeta.Z_N_coeff
+#print axioms ATG.Spectral.SpectralZeta.proj_zeta_identity
+#print axioms ATG.Spectral.SpectralZeta.proj_zeta_cleared
+#print axioms ATG.Spectral.SpectralZeta.rank1_plus_rank2
+#print axioms ATG.Spectral.SpectralZeta.pure_coeff_deg1
+#print axioms ATG.Spectral.SpectralZeta.pair_coeff_deg0
+#print axioms ATG.Spectral.SpectralZeta.pair_coeff_deg1
+#print axioms ATG.Spectral.SpectralZeta.binary_values
+#print axioms ATG.Spectral.SpectralZeta.shell_sum_deg1
+#print axioms ATG.Spectral.SpectralZeta.total_const
+#print axioms ATG.Spectral.SpectralZeta.total_pick
+#print axioms ATG.Spectral.SpectralZeta.cycle_power
+#print axioms ATG.Spectral.SpectralZeta.return_iff
+#print axioms ATG.Spectral.SpectralZeta.cycle_trace
+#print axioms ATG.Spectral.SpectralZeta.cycle_trace_iff
+#print axioms ATG.Spectral.SpectralZeta.increasing_power
+#print axioms ATG.Spectral.SpectralZeta.dag_trace
+#print axioms ATG.Spectral.SpectralZeta.mul_prefix
+#print axioms ATG.Spectral.SpectralZeta.det_unique
+#print axioms ATG.Spectral.SpectralZeta.mono_mul
+#print axioms ATG.Spectral.SpectralZeta.cycle_det
+#print axioms ATG.Spectral.SpectralZeta.cycle_zeta
+#print axioms ATG.Spectral.SpectralZeta.dag_det
+#print axioms ATG.Spectral.SpectralZeta.dag_zeta
