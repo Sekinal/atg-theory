@@ -48,6 +48,10 @@ import ATG.Spectral.SpectralQuantization
 import ATG.Geometry.OddCycleHolonomy
 import ATG.Spectral.QuantumNetworkFlow
 import ATG.Calculus.DetPermSeparation
+import ATG.Combinatorics.DiagonalFilterSunflower
+import ATG.Geometry.DiamondPotentialCAT0
+import ATG.Analysis.CrouzeixCertificates
+import ATG.Geometry.HypergraphTuranSOS
 
 /-! Kernel dependency reports for every public theorem and the principal constructions. -/
 
@@ -1659,3 +1663,131 @@ import ATG.Calculus.DetPermSeparation
 #print axioms ATG.Calculus.DetPermSeparation.signed3_rank_le_four_iff
 #print axioms ATG.Calculus.DetPermSeparation.det3_perm3_same_support_and_zeta
 #print axioms ATG.Calculus.DetPermSeparation.det3_perm3_identical_support_functional
+
+-- DiagonalFilterSunflower
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.naslund_sawin_equiv_W
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.S_values
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.pencil_formula
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.S_split
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.double_root_to_P
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.distinct_pencil
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.filter_discriminant_dichotomy
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.sunflower_restriction
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.sunflower_antichain_bound
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.sunflower_chain_weighted
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.sunflower_layer_bound
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.weighted_chain_bound
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.sunflower_cube_bound
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.four_color_sym_bound
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.four_color_asym_bound
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.asym_base
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.induced_separated
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.asym_strict
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.complement_sunflower_iff_facets
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.link_six
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.link_tight
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.f23_eq_six
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.link_bound
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.eight_triple_exclusion
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.triple_witness
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.f33_count
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.level1_closed
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.level2_closed
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.level3_closed
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.level4_closed
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.level5_closed
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.level6_closed
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.level7_closed
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.level8_closed
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.level9_closed
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.level10_closed
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.type_endpoints
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.matching_rigidity_bound
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.H8_rank2_ge_16
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.H4_rank1_le_4
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.H4_rank2_le_3
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.H4_rank3_le_1
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.H8_rank2_le_16
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.H8_rank4_le_6
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.H8_rank5_le_4
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.H8_rank6_le_3
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.H8_six_entries
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.H8_rank2_exact
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.H4_rigidity_exact
+#print axioms ATG.Combinatorics.DiagonalFilterSunflower.DFT3_rigidity
+
+-- DiamondPotentialCAT0
+#print axioms ATG.Geometry.DiamondPotentialCAT0.table_checks
+#print axioms ATG.Geometry.DiamondPotentialCAT0.psdTest_sound
+#print axioms ATG.Geometry.DiamondPotentialCAT0.eight_point_fivesets_eucl
+#print axioms ATG.Geometry.DiamondPotentialCAT0.eight_point_all_O3
+#print axioms ATG.Geometry.DiamondPotentialCAT0.concave_deficit_interior_zero
+#print axioms ATG.Geometry.DiamondPotentialCAT0.midpoint_CN
+#print axioms ATG.Geometry.DiamondPotentialCAT0.broken
+#print axioms ATG.Geometry.DiamondPotentialCAT0.eight_point_not_cat0
+#print axioms ATG.Geometry.DiamondPotentialCAT0.diamond_cell
+#print axioms ATG.Geometry.DiamondPotentialCAT0.laakso_cell
+#print axioms ATG.Geometry.DiamondPotentialCAT0.rhombus_slope_short
+#print axioms ATG.Geometry.DiamondPotentialCAT0.telescope
+#print axioms ATG.Geometry.DiamondPotentialCAT0.pow_positive
+#print axioms ATG.Geometry.DiamondPotentialCAT0.diamond_telescoping_lower
+#print axioms ATG.Geometry.DiamondPotentialCAT0.laakso_weighted_identity
+#print axioms ATG.Geometry.DiamondPotentialCAT0.laakso_lower
+#print axioms ATG.Geometry.DiamondPotentialCAT0.diamond_valid
+#print axioms ATG.Geometry.DiamondPotentialCAT0.diamond_CAT0_lower
+#print axioms ATG.Geometry.DiamondPotentialCAT0.laakso_valid
+#print axioms ATG.Geometry.DiamondPotentialCAT0.laakso_CAT0_lower
+#print axioms ATG.Geometry.DiamondPotentialCAT0.D2_hilbert_gt_3
+#print axioms ATG.Geometry.DiamondPotentialCAT0.D2_radical
+#print axioms ATG.Geometry.DiamondPotentialCAT0.Mean.D2_coordinates
+#print axioms ATG.Geometry.DiamondPotentialCAT0.D2_fails_1negtype
+#print axioms ATG.Geometry.DiamondPotentialCAT0.quartic_reduce
+#print axioms ATG.Geometry.DiamondPotentialCAT0.D3_endpoint_integers
+#print axioms ATG.Geometry.DiamondPotentialCAT0.D3_eliminate
+#print axioms ATG.Geometry.DiamondPotentialCAT0.D3_quartic_identity
+#print axioms ATG.Geometry.DiamondPotentialCAT0.D3_exact_bracket
+#print axioms ATG.Geometry.DiamondPotentialCAT0.D4_block_counts
+
+-- CrouzeixCertificates
+#print axioms ATG.Analysis.CrouzeixCertificates.disk_sos_transfer
+#print axioms ATG.Analysis.CrouzeixCertificates.crouzeix_2x2_cubic_slack
+#print axioms ATG.Analysis.CrouzeixCertificates.okubo_ando_poly_identities
+#print axioms ATG.Analysis.CrouzeixCertificates.schur_link
+#print axioms ATG.Analysis.CrouzeixCertificates.weighted_shift_product_bound
+#print axioms ATG.Analysis.CrouzeixCertificates.jordan_J3_exact_2
+#print axioms ATG.Analysis.CrouzeixCertificates.jordan_J4_relation
+#print axioms ATG.Analysis.CrouzeixCertificates.nonelliptic_rank2_lmi
+#print axioms ATG.Analysis.CrouzeixCertificates.nonelliptic_1_64_sandwich
+#print axioms ATG.Analysis.CrouzeixCertificates.flat_family_centered_lmi_obstruction
+#print axioms ATG.Analysis.CrouzeixCertificates.finite_exit_induction
+#print axioms ATG.Analysis.CrouzeixCertificates.finite_exit_no_bound
+#print axioms ATG.Analysis.CrouzeixCertificates.Nilpotent.at_plus
+#print axioms ATG.Analysis.CrouzeixCertificates.Nilpotent.at_scale
+#print axioms ATG.Analysis.CrouzeixCertificates.Nilpotent.at_times
+#print axioms ATG.Analysis.CrouzeixCertificates.Nilpotent.first
+#print axioms ATG.Analysis.CrouzeixCertificates.Nilpotent.homogeneous
+#print axioms ATG.Analysis.CrouzeixCertificates.Nilpotent.interpret
+#print axioms ATG.Analysis.CrouzeixCertificates.Nilpotent.second
+#print axioms ATG.Analysis.CrouzeixCertificates.Nilpotent.nonneg
+#print axioms ATG.Analysis.CrouzeixCertificates.Nilpotent.support_window
+#print axioms ATG.Analysis.CrouzeixCertificates.nilpotent_deg5_lower_cert
+
+-- HypergraphTuranSOS
+#print axioms ATG.Geometry.HypergraphTuranSOS.gp72_homogeneous_bound
+#print axioms ATG.Geometry.HypergraphTuranSOS.allPairs_eq_clique
+#print axioms ATG.Geometry.HypergraphTuranSOS.gp72_cat0_exact_17
+#print axioms ATG.Geometry.HypergraphTuranSOS.gp72_cut_witness
+#print axioms ATG.Geometry.HypergraphTuranSOS.quartic_expansion
+#print axioms ATG.Geometry.HypergraphTuranSOS.polarized_free_iff
+#print axioms ATG.Geometry.HypergraphTuranSOS.quartic_tetrahedron_free_iff
+#print axioms ATG.Geometry.HypergraphTuranSOS.order5_slack_identity
+#print axioms ATG.Geometry.HypergraphTuranSOS.turan34_order5_three_fifths
+#print axioms ATG.Geometry.HypergraphTuranSOS.fano_transversal_cap_20
+#print axioms ATG.Geometry.HypergraphTuranSOS.flag_sound
+#print axioms ATG.Geometry.HypergraphTuranSOS.distinct_only
+#print axioms ATG.Geometry.HypergraphTuranSOS.distinct_only_cubic_transfer
+#print axioms ATG.Geometry.HypergraphTuranSOS.complement_free
+#print axioms ATG.Geometry.HypergraphTuranSOS.tetra_cubic_transfer
+#print axioms ATG.Geometry.HypergraphTuranSOS.sunflower_complement_transfer
+#print axioms ATG.Geometry.HypergraphTuranSOS.sunflower_density
+#print axioms ATG.Geometry.HypergraphTuranSOS.padded_copositive

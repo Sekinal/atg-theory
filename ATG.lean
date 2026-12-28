@@ -15,7 +15,11 @@ import ATG.Geometry.ProductMetricFrontier
 import ATG.Geometry.ProductPriceability
 import ATG.Geometry.CopositiveGraphBound
 import ATG.Geometry.OddCycleHolonomy
+import ATG.Geometry.DiamondPotentialCAT0
+import ATG.Geometry.HypergraphTuranSOS
 import ATG.Calculus.DetPermSeparation
+import ATG.Combinatorics.DiagonalFilterSunflower
+import ATG.Analysis.CrouzeixCertificates
 import ATG.Geometry.Curvature
 import ATG.Arithmetic.Height
 import ATG.Calculus.Canonical
