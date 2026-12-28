@@ -18,4 +18,8 @@ import ATG.Arithmetic.HarmonicGamma
 import ATG.Spectral.EdgeSupport
 import ATG.Calculus.HigherSubrank
 import ATG.Geometry.ToyodaCounterexample
+import ATG.Arithmetic.PowerPrice
+import ATG.Spectral.ForestRiemannRoch
+import ATG.Arithmetic.AdelicTower
+import ATG.Calculus.UniversalHarvest
 import ATG.AxiomsCheck

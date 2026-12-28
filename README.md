@@ -1,6 +1,6 @@
 # Foundations of Arithmetic Tensor Geometry
 
-**18 chapters** · [Open-problem strikes (2024–2026)](#open-problem-strikes-20242026) · [Grand map](theorems/00_referee_audit_vol3.md#the-complete-18-chapter-grand-map-of-arithmetic-tensor-geometry) · [Referee audits](#referee-audits) · [Incubation lab](#incubation-lab--open-problem-probes) · [Discovery engine](#discovery-engine) · [Lean 4.37.1 library](#lean-4-library)
+**22 chapters** · [Volume IV · Harvest of `openai/math`](#volume-iv--the-great-harvest-openaimath-families-001387) · [Open-problem strikes (2024–2026)](#open-problem-strikes-20242026) · [Grand map](theorems/00_referee_audit_vol3.md#the-complete-18-chapter-grand-map-of-arithmetic-tensor-geometry) · [Referee audits](#referee-audits) · [Incubation lab](#incubation-lab--open-problem-probes) · [Discovery engine](#discovery-engine) · [Lean 4.37.1 library](#lean-4-library)
 
 What does it cost to share a symbol among several sites? A wire measures the distance between two sites. A common alphabet on three sites can distinguish geometries with the same pairwise distances. Even when every shared alphabet has the same cost, other tensors can distinguish the prices.
 
@@ -13,6 +13,7 @@ The monograph develops this question from finite tensor restrictions to geometry
 | [Volume III](#volume-iii--rigidity-and-obstructions) | IX–XIII | Valuations, spectral metrics, gluing, slopes and nonassociativity |
 | [Dynamics](#dynamics) | XIV | Histories, digit circuits and periodic orbits |
 | [Strategic pillars](#strategic-pillars) | XV–XVIII | Existence, discovery, scaling and source reconstruction |
+| [Volume IV · The Great Harvest](#volume-iv--the-great-harvest-openaimath-families-001387) | XIX–XXII | Complete reusable extraction of `openai/math` (all 382 families through Dec 27, 2026) |
 | [Incubation lab](#incubation-lab--open-problem-probes) | Rounds 1–2 | Mixed Littlewood and Euler–Mascheroni $\gamma$ |
 | [Open-problem strikes](#open-problem-strikes-20242026) | Strikes 1–3 | Disproof of Alman–Li–Pratt Conj. 8.14, sharp CGZ cutoff & $R^G$, and negative answer to Toyoda §1.3 |
 
@@ -95,6 +96,17 @@ The [tripod bound and contact inputs](theorems/04_canonical_calculus.md#L89-L98)
 | 3 · [XVII · Operator scaling and non-commutative rank](theorems/17_git_operator_scaling.md) | Determinant witnesses transfer arithmetic bounds to operator capacity. Subgroup reveal costs test Brascamp–Lieb feasibility. | [GIT and scaling](scripts/verify_17_git_scaling.py) |
 | 4 · [XVIII · Mathematical archaeology](theorems/18_archaeology_recovery.md) | Shifted crossings, integral separation, amplification and pinned extension recover the proof structure. Two shift arguments yield the same [no-fork inequality in Project 14 and ATG](theorems/18_archaeology_recovery.md#L312-L338). | [Archaeology](scripts/verify_18_archaeology.py) |
 
+## Volume IV · The Great Harvest (`openai/math`, Families 001–387)
+
+Systematic recovery and ATG integration of every reusable proof architecture across all **382 result families** (764 manuscripts, 255 Lean scope notes, 471 Comparator configurations) of [`openai/math`](https://github.com/openai/math) through commit `0364b3e0` (Dec 27, 2026), with explicit separation between kernel-checked theorems, finite computational checks, upstream manuscript claims, and open gaps.
+
+| Chapter | Upstream coverage & central extracted machinery | Python verifier | Lean 4 module |
+|---|---|---|---|
+| [XIX · Simultaneous adelic comparison & Beal power prices](theorems/19_simultaneous_adelic_beal.md) | Family 385 (`Beal/`, `PowerPrice`, `ProbeCalculus`, `NeutralSubstitution`, `Cut`/`Band`/`Cone`): simultaneous adelic comparison, absolute spectral height inequalities on $\mathbb P^1$, Beal / FLT power-price calculus, and Erdős–Mollin–Walsh ($\beta = 1 - 3/\sqrt{10} \approx 0.051317$). | [Simultaneous Beal](scripts/verify_19_simultaneous_beal.py) | [PowerPrice](ATG/Arithmetic/PowerPrice.lean) |
+| [XX · Synthetic arithmetic cohomology & forest Riemann–Roch](theorems/20_synthetic_cohomology_forest_rr.md) | Family 387 (`Synthetic arithmetic cohomology I–IV`, Artin holomorphy, Strong BSD) and `FunctionFieldBSD/SpectralPrices/`: exact forest-determinant matching identity, $C_3/C_4/K_4$ cycle defects, $S_3$ Fourier jets, and the four-site non-tree spectral-price obstruction. | [Synthetic cohomology](scripts/verify_20_synthetic_cohomology.py) | [ForestRiemannRoch](ATG/Spectral/ForestRiemannRoch.lean) |
+| [XXI · Adelic Hodge filtrations, effective Diophantine heights & ERH](theorems/21_adelic_hodge_diophantine_erh.md) | Families 382–384 & 386: adelic Hodge filtration comparison, 2-adic monodromy / Schanuel, effective truncated Vojta & effective $abc$ (logarithmic height spacing across 7.6M triples), and Frobenius-graph intersection ERH / Elliptic RH signed trace bounds. | [Hodge & ERH](scripts/verify_21_hodge_erh.py) | [AdelicTower](ATG/Arithmetic/AdelicTower.lean) |
+| [XXII · Universal harvest — three-flats, matrix multiplication, PIT & irrationality](theorems/22_universal_harvest_matrix_pit_irrationality.md) | Exhaustive 382-family register plus deep extraction of `HyperbolicObstruction` / `ThreeFlat` ($\omega_3 \approx 2.150975$), Family 107 ($\omega = 9/4$ & staggered extraction $\approx 2.371055$), Family 116 (`FormulaHitting` jets & word probes), `Catalan` (3 mod-101 determinants `27, 50, 74`), `PiExponent`, `ZetaFive` (`29/300`) vs. Euler–Mascheroni $\gamma$, and geometric/entropy transfers. | [Universal harvest](scripts/verify_22_universal_harvest.py) | [UniversalHarvest](ATG/Calculus/UniversalHarvest.lean) |
+
 ## Incubation lab · Open-problem probes
 
 Fresh-context "incubation walks" (isolated from ATG notation) followed by adversarial desk synthesis, exact Python verification, and Lean 4 formalization in [`incubation/`](incubation/).
@@ -161,7 +173,7 @@ python3 -m venv .venv
 python3 -m pip install numpy
 ```
 
-Run all 17 standalone verifiers, then Chapter XVI’s unit tests and discovery experiment. The subshell stops on the first failed check.
+Run all 21 standalone verifiers, then Chapter XVI’s unit tests and discovery experiment. The subshell stops on the first failed check.
 
 ```sh
 (
@@ -180,7 +192,7 @@ Each chapter table links its individual verifier. Chapter XVI uses the package i
 
 ## Lean 4 library
 
-The standalone [library entry point](ATG.lean) imports **20 mathematical modules** and the separate [`ATG/AxiomsCheck` report](ATG/AxiomsCheck.lean) (467 audited declarations across the 20 modules, zero `sorry`, zero `native_decide`, zero custom axioms). The [toolchain](lean-toolchain) pins Lean 4.37.1. The [Lake project](lakefile.lean) has no Mathlib dependency. With `elan` and Lake available, run
+The standalone [library entry point](ATG.lean) imports **24 mathematical modules** and the separate [`ATG/AxiomsCheck` report](ATG/AxiomsCheck.lean) (514 audited declarations across the 24 modules, zero `sorry`, zero `native_decide`, zero custom axioms). The [toolchain](lean-toolchain) pins Lean 4.37.1. The [Lake project](lakefile.lean) has no Mathlib dependency. With `elan` and Lake available, run
 
 ```sh
 lake build
@@ -209,6 +221,10 @@ lake env lean ATG/AxiomsCheck.lean
 | [ATG/Spectral/EdgeSupport](ATG/Spectral/EdgeSupport.lean) | Arbitrary-field disproof of Alman–Li–Pratt Conjecture 8.14: max-support row-degree bound, pigeonhole coupling obstruction, rank-3 kernel stability and Hall uniform coupling |
 | [ATG/Calculus/HigherSubrank](ATG/Calculus/HigherSubrank.lean) | Sharp local cutoff $Q(T_{B_s}^{(s+t)})\ge 2$ over arbitrary commutative rings, basis-independent $R^G(T_{R_3}^{(3)})=2$ and truncated-line support covers |
 | [ATG/Geometry/ToyodaCounterexample](ATG/Geometry/ToyodaCounterexample.lean) | Negative answer to Toyoda §1.3: exact integer 6-point metric, kernel-certified PD of all 15 quadruples and 180 Euclidean completions, Hilbert slack identity and abstract CAT(0) non-embeddability |
+| [ATG/Arithmetic/PowerPrice](ATG/Arithmetic/PowerPrice.lean) | Band/sector cuts, cone mixing, signal additivity, copy multiplication, layer splitting and empirical row-balance inequalities for simultaneous adelic Beal power prices |
+| [ATG/Spectral/ForestRiemannRoch](ATG/Spectral/ForestRiemannRoch.lean) | Exact forest-determinant matching identity, sign invariance, $C_3$ ($2xyz$) and $C_4$ ($-2xyzu$) cycle defects, and the four-site non-tree spectral-price obstruction |
+| [ATG/Arithmetic/AdelicTower](ATG/Arithmetic/AdelicTower.lean) | Adelic expected-gap inequality, dyadic height spacing, occupied-interval counts, degree saving and signed Frobenius trace bounds |
+| [ATG/Calculus/UniversalHarvest](ATG/Calculus/UniversalHarvest.lean) | Discrete parallel-line defect constancy, doubled-coordinate three-flat tree routing, Student profile rational certificate, `FormulaHitting` dimension bound & word automaton, shared-leg phase identity and cube growth |
 
 The local library formalizes selected results. Its price model uses rational costs and a parameter for the positive-width sum operation. The [reference collection](reference/) includes separate upstream Lean excerpts and release records. The [Chapter XVIII comparison](theorems/18_archaeology_recovery.md#L270-L338) explains their scope. The [source audit](theorems/00_referee_audit_vol2.md#what-the-21-reference-files-establish) distinguishes definitions, class hypotheses and proved declarations.
 

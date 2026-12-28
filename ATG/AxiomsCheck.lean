@@ -18,6 +18,10 @@ import ATG.Arithmetic.HarmonicGamma
 import ATG.Spectral.EdgeSupport
 import ATG.Calculus.HigherSubrank
 import ATG.Geometry.ToyodaCounterexample
+import ATG.Arithmetic.PowerPrice
+import ATG.Spectral.ForestRiemannRoch
+import ATG.Arithmetic.AdelicTower
+import ATG.Calculus.UniversalHarvest
 
 /-! Kernel dependency reports for every public theorem and the principal constructions. -/
 
@@ -527,3 +531,58 @@ import ATG.Geometry.ToyodaCounterexample
 #print axioms ATG.Geometry.ToyodaCounterexample.toyoda_transfer
 #print axioms ATG.Geometry.ToyodaCounterexample.D_satisfies_toyoda_bijections
 #print axioms ATG.Geometry.ToyodaCounterexample.no_gram_comparison
+
+-- PowerPrice (Ch. XIX · Simultaneous adelic comparison & Beal power-price calculus)
+#print axioms ATG.Arithmetic.PowerPrice.cone_mix
+#print axioms ATG.Arithmetic.PowerPrice.restrict_cut
+#print axioms ATG.Arithmetic.PowerPrice.signal_add
+#print axioms ATG.Arithmetic.PowerPrice.copy
+#print axioms ATG.Arithmetic.PowerPrice.signs
+#print axioms ATG.Arithmetic.PowerPrice.flag_balance
+#print axioms ATG.Arithmetic.PowerPrice.probe
+#print axioms ATG.Arithmetic.PowerPrice.denom_bound
+#print axioms ATG.Arithmetic.PowerPrice.layer_split
+#print axioms ATG.Arithmetic.PowerPrice.empirical
+#print axioms ATG.Arithmetic.PowerPrice.collect
+#print axioms ATG.Arithmetic.PowerPrice.balance
+
+-- ForestRiemannRoch (Ch. XX · Synthetic cohomology forest determinant & spectral prices)
+#print axioms ATG.Spectral.ForestRiemannRoch.forest_det
+#print axioms ATG.Spectral.ForestRiemannRoch.triangle
+#print axioms ATG.Spectral.ForestRiemannRoch.square
+#print axioms ATG.Spectral.ForestRiemannRoch.signed
+#print axioms ATG.Spectral.ForestRiemannRoch.Prices.no_patch
+#print axioms ATG.Spectral.ForestRiemannRoch.Prices.impossible
+#print axioms ATG.Spectral.ForestRiemannRoch.Prices.non_tree
+
+-- AdelicTower (Ch. XXI · Adelic Hodge filtration, Vojta/abc spacing & ERH signed traces)
+#print axioms ATG.Arithmetic.AdelicTower.expectedGap
+#print axioms ATG.Arithmetic.AdelicTower.spaced
+#print axioms ATG.Arithmetic.AdelicTower.classCount
+#print axioms ATG.Arithmetic.AdelicTower.occupied
+#print axioms ATG.Arithmetic.AdelicTower.degreeSaving
+#print axioms ATG.Arithmetic.AdelicTower.signedTrace
+
+-- UniversalHarvest (Ch. XXII · Three-flat, matrix multiplication, PIT & irrationality harvest)
+#print axioms ATG.Calculus.UniversalHarvest.sq_pair
+#print axioms ATG.Calculus.UniversalHarvest.defect_mid
+#print axioms ATG.Calculus.UniversalHarvest.defect_const
+#print axioms ATG.Calculus.UniversalHarvest.tree_route_max_iff
+#print axioms ATG.Calculus.UniversalHarvest.tree_route
+#print axioms ATG.Calculus.UniversalHarvest.profile_certificate
+#print axioms ATG.Calculus.UniversalHarvest.pairs_mono
+#print axioms ATG.Calculus.UniversalHarvest.two_pairs_add
+#print axioms ATG.Calculus.UniversalHarvest.choose_twice_add
+#print axioms ATG.Calculus.UniversalHarvest.multiplicity_dimension_bound
+#print axioms ATG.Calculus.UniversalHarvest.run_some_iff
+#print axioms ATG.Calculus.UniversalHarvest.run_nil_iff
+#print axioms ATG.Calculus.UniversalHarvest.probe_coeff
+#print axioms ATG.Calculus.UniversalHarvest.probe_singleton
+#print axioms ATG.Calculus.UniversalHarvest.label_square
+#print axioms ATG.Calculus.UniversalHarvest.cube_growth
+#print axioms ATG.Calculus.UniversalHarvest.empty_word
+#print axioms ATG.Calculus.UniversalHarvest.constant_distance_mid
+#print axioms ATG.Calculus.UniversalHarvest.equal_phases
+#print axioms ATG.Calculus.UniversalHarvest.zero_loads
+#print axioms ATG.Calculus.UniversalHarvest.cube_growth_zero
+#print axioms ATG.Calculus.UniversalHarvest.zero_wire
