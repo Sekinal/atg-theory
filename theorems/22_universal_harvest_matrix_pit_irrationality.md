@@ -356,8 +356,8 @@ In the [Round 2 dossier](../incubation/07_desk_gamma_atg.md), take $a_{nk}=\bino
 |---|---:|---:|---:|---:|
 | Euler transform for $G$ | 33.68 | 64.58 | 144.04 | 299.61 |
 | Euler transform for $(15/16)\zeta(5)$ | 42.40 | 108.80 | 204.47 | 448.55 |
-| Normalized Laguerre pair | 18.57 | 55.37 | 143.44 | 346.00 |
-| Sondow rational term alone | 9.87 | 31.29 | 74.76 | 152.04 |
+| Normalized Laguerre pair | 22.24 | 55.37 | 143.44 | 346.00 |
+| Sondow rational term alone | 18.57 | 31.29 | 74.76 | 152.04 |
 
 For Sondow $A_n^S=\sum_k\binom nk^2H_{n+k}$, $C_n=\binom{2n}n$ and $I_n=C_n\gamma+L_n-A_n^S\asymp16^{-n}/n>0$. Replacing the logarithm $L_n$ by $u/v$ gives the **exact** residual $|(L_n-u/v)-I_n|$. With $g_0=\gcd(vd_{2n}C_n,vd_{2n}A_n^S-d_{2n}u)$, a relative error at most $I_n/2$ leaves a margin $(\log16-2)n-\log(v/g_0)+o(n)$. The floor choice can instead annihilate the form under rationality.
 

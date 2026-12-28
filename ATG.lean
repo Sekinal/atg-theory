@@ -3,6 +3,10 @@ import ATG.Core.Price
 import ATG.Core.ConstructivePrice
 import ATG.Core.StrassenExistence
 import ATG.Core.RealBridge
+import ATG.Core.TensorSemiring
+import ATG.Spectral.SupportFunctional
+import ATG.Arithmetic.FrobeniusInvariance
+import ATG.Geometry.ProductMetricFrontier
 import ATG.Geometry.Curvature
 import ATG.Arithmetic.Height
 import ATG.Calculus.Canonical

@@ -48,7 +48,7 @@ $$
 $$
 Group the maps at each site. They are local linear maps, including the functionals with target $K$. Monotonicity gives the bound for every $x$, hence for the infimum. $\square$
 
-This is the pure-kernel operation of [Layout](../ATG/Core/Layout.lean) and [Price](../ATG/Core/Price.lean). The kernel is a product of local matrix entries. The trivial valuation admits every such entry. No direct-sum rule for the ordinary sum over internal letters is used.
+This product of local maps gives a pure kernel in [Layout](../ATG/Core/Layout.lean) and [Price](../ATG/Core/Price.lean). For the converse at positive cut rank price, [`RectPrice.mono_kernel`](../ATG/Core/ConstructivePrice.lean#L1036-L1038) requires `Rectangular U M` on the **output** layout $M$ for the chosen cut $U$. Every pair of opposite side assignments occurring in $M$ must recombine in $M$. Unrestricted sparse outputs would let the constant kernel on the unit produce a free diagonal of rank two. The kernel is a product of local matrix entries. The trivial valuation admits every such entry. No direct-sum rule for the ordinary sum over internal letters is used.
 
 **Hyperedges and simplices.** An equality hyperedge $h$ supplies a single common letter at its incident flags. With $S_h=\{x_v:v\in h\}$ the same proof gives
 $$
