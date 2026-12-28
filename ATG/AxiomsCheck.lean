@@ -39,6 +39,11 @@ import ATG.Core.TensorSemiring
 import ATG.Spectral.SupportFunctional
 import ATG.Arithmetic.FrobeniusInvariance
 import ATG.Geometry.ProductMetricFrontier
+import ATG.Core.SliceRankSeparation
+import ATG.Geometry.CopositiveGraphBound
+import ATG.Spectral.EdgeSpectrumRigidity
+import ATG.Arithmetic.PencilModuliCollapse
+import ATG.Geometry.ProductPriceability
 
 /-! Kernel dependency reports for every public theorem and the principal constructions. -/
 
@@ -1446,3 +1451,131 @@ import ATG.Geometry.ProductMetricFrontier
 #print axioms ATG.Geometry.ProductMetricFrontier.refined_book_violation
 #print axioms ATG.Geometry.ProductMetricFrontier.strict_midpoint
 #print axioms ATG.Geometry.ProductMetricFrontier.hyperbolic_scale
+
+-- SliceRankSeparation
+#print axioms ATG.Core.SliceRankSeparation.eta3
+#print axioms ATG.Core.SliceRankSeparation.sliceDecomp_mono
+#print axioms ATG.Core.SliceRankSeparation.sliceDecomp_mul_diag
+#print axioms ATG.Core.SliceRankSeparation.sliceDecomp_cover
+#print axioms ATG.Core.SliceRankSeparation.tao_slice_diag
+#print axioms ATG.Core.SliceRankSeparation.powTen_cls
+#print axioms ATG.Core.SliceRankSeparation.powTen_dim
+#print axioms ATG.Core.SliceRankSeparation.pascal
+#print axioms ATG.Core.SliceRankSeparation.lowWeightCount_eq
+#print axioms ATG.Core.SliceRankSeparation.binomial_three
+#print axioms ATG.Core.SliceRankSeparation.lowWeightCount_cube
+#print axioms ATG.Core.SliceRankSeparation.weight_hist
+#print axioms ATG.Core.SliceRankSeparation.W_support
+#print axioms ATG.Core.SliceRankSeparation.W_power_slices
+#print axioms ATG.Core.SliceRankSeparation.GHZ2_not_subexp_W
+#print axioms ATG.Core.SliceRankSeparation.exists_nonflattening_spectral_point
+#print axioms ATG.Core.SliceRankSeparation.W_flattenRank
+#print axioms ATG.Core.SliceRankSeparation.flattening_cannot_separate_W_GHZ2
+#print axioms ATG.Core.SliceRankSeparation.strict_nonflattening_witness
+#print axioms ATG.Core.SliceRankSeparation.markov_cover
+#print axioms ATG.Core.SliceRankSeparation.basis_independent_zeta_diag_bound
+#print axioms ATG.Core.SliceRankSeparation.mem_supp
+#print axioms ATG.Core.SliceRankSeparation.diagonal_le_zeta
+#print axioms ATG.Core.SliceRankSeparation.zeta_tenW
+#print axioms ATG.Core.SliceRankSeparation.tight_cover
+#print axioms ATG.Core.SliceRankSeparation.W_power_lower
+#print axioms ATG.Core.SliceRankSeparation.W_slice_rate
+#print axioms ATG.Core.SliceRankSeparation.sliceRank_spec
+#print axioms ATG.Core.SliceRankSeparation.sliceRank_le
+#print axioms ATG.Core.SliceRankSeparation.sliceRank_mono
+#print axioms ATG.Core.SliceRankSeparation.sliceRank_diag
+#print axioms ATG.Core.SliceRankSeparation.sliceRank_W_zeta
+
+-- CopositiveGraphBound
+#print axioms ATG.Geometry.CopositiveGraphBound.clique_upper
+#print axioms ATG.Geometry.CopositiveGraphBound.odd_clique_exact
+#print axioms ATG.Geometry.CopositiveGraphBound.odd_clique_gap
+#print axioms ATG.Geometry.CopositiveGraphBound.pent_psd
+#print axioms ATG.Geometry.CopositiveGraphBound.C5_copos_exceeds_maxcut
+#print axioms ATG.Geometry.CopositiveGraphBound.folded_psd
+#print axioms ATG.Geometry.CopositiveGraphBound.C5_cat0_exceeds_maxcut
+#print axioms ATG.Geometry.CopositiveGraphBound.C5_copos_upper
+#print axioms ATG.Geometry.CopositiveGraphBound.moser_copos_sharp
+#print axioms ATG.Geometry.CopositiveGraphBound.moser_cat0_sharp
+#print axioms ATG.Geometry.CopositiveGraphBound.wagner_copos_sharp
+#print axioms ATG.Geometry.CopositiveGraphBound.wagner_cat0_sharp
+#print axioms ATG.Geometry.CopositiveGraphBound.cut_psd
+#print axioms ATG.Geometry.CopositiveGraphBound.sharp_cuts
+
+-- EdgeSpectrumRigidity
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.simplex
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.ceilingW
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.edge_log
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.edge_values
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.all_edges
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.m2_all
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.strike_all
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.square_edges
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.square_gap
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.segment_simplex
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.segment_entropy
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.segment_step
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.path_lipschitz
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.path_continuous
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.path_endpoints
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.path_formula
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.path_start
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.deficit
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.interior_strict
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.sharp_boundary
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.segment_strict
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.wire_value
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.switched_difference
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.switched_boundary
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.opposite_interiors
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.split_cast
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.split_strassen_preorder
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.split_polynomial
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.projection_val
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.split_two_points
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.split_disconnected
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.split_range
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.split_distinct
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.split_determined
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.split_classification
+#print axioms ATG.Spectral.EdgeSpectrumRigidity.split_cover
+
+-- PencilModuliCollapse
+#print axioms ATG.Arithmetic.PencilModuliCollapse.routed
+#print axioms ATG.Arithmetic.PencilModuliCollapse.columns
+#print axioms ATG.Arithmetic.PencilModuliCollapse.shared
+#print axioms ATG.Arithmetic.PencilModuliCollapse.binary
+#print axioms ATG.Arithmetic.PencilModuliCollapse.rankUpper
+#print axioms ATG.Arithmetic.PencilModuliCollapse.splitUpper
+#print axioms ATG.Arithmetic.PencilModuliCollapse.additive
+#print axioms ATG.Arithmetic.PencilModuliCollapse.squareWire
+#print axioms ATG.Arithmetic.PencilModuliCollapse.singleWire
+#print axioms ATG.Arithmetic.PencilModuliCollapse.supply
+#print axioms ATG.Arithmetic.PencilModuliCollapse.fourFromFive
+#print axioms ATG.Arithmetic.PencilModuliCollapse.threeFromFour
+#print axioms ATG.Arithmetic.PencilModuliCollapse.wire_source
+#print axioms ATG.Arithmetic.PencilModuliCollapse.oneFromTwo
+#print axioms ATG.Arithmetic.PencilModuliCollapse.twoFromThree
+#print axioms ATG.Arithmetic.PencilModuliCollapse.price_add
+#print axioms ATG.Arithmetic.PencilModuliCollapse.price_square
+#print axioms ATG.Arithmetic.PencilModuliCollapse.price_four
+#print axioms ATG.Arithmetic.PencilModuliCollapse.wire_endpoints
+#print axioms ATG.Arithmetic.PencilModuliCollapse.twist_at_endpoints
+#print axioms ATG.Arithmetic.PencilModuliCollapse.jetWire
+#print axioms ATG.Arithmetic.PencilModuliCollapse.jet_price
+#print axioms ATG.Arithmetic.PencilModuliCollapse.exponent_arithmetic
+#print axioms ATG.Arithmetic.PencilModuliCollapse.threshold_arithmetic
+#print axioms ATG.Arithmetic.PencilModuliCollapse.twoNeighbours
+#print axioms ATG.Arithmetic.PencilModuliCollapse.tagged
+#print axioms ATG.Arithmetic.PencilModuliCollapse.spareTags
+#print axioms ATG.Arithmetic.PencilModuliCollapse.Packing.five_capacity
+
+-- ProductPriceability
+#print axioms ATG.Geometry.ProductPriceability.star3_not_2negtype
+#print axioms ATG.Geometry.ProductPriceability.l1_product_cut_metric
+#print axioms ATG.Geometry.ProductPriceability.cut_metric_1negtype
+#print axioms ATG.Geometry.ProductPriceability.copositive_width_lower_bound
+#print axioms ATG.Geometry.ProductPriceability.g34_no_cut_width
+#print axioms ATG.Geometry.ProductPriceability.uniform_lower
+#print axioms ATG.Geometry.ProductPriceability.rational_pair_bounds
+#print axioms ATG.Geometry.ProductPriceability.submodular_width_certificate

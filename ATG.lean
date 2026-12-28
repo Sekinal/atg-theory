@@ -4,9 +4,14 @@ import ATG.Core.ConstructivePrice
 import ATG.Core.StrassenExistence
 import ATG.Core.RealBridge
 import ATG.Core.TensorSemiring
+import ATG.Core.SliceRankSeparation
 import ATG.Spectral.SupportFunctional
+import ATG.Spectral.EdgeSpectrumRigidity
 import ATG.Arithmetic.FrobeniusInvariance
+import ATG.Arithmetic.PencilModuliCollapse
 import ATG.Geometry.ProductMetricFrontier
+import ATG.Geometry.ProductPriceability
+import ATG.Geometry.CopositiveGraphBound
 import ATG.Geometry.Curvature
 import ATG.Arithmetic.Height
 import ATG.Calculus.Canonical
