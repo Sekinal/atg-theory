@@ -28,6 +28,9 @@ import ATG.Dynamics.OverlapExtinction
 import ATG.Arithmetic.GaloisDescent
 import ATG.Geometry.SimplicialHolonomy
 import ATG.Spectral.SpectralZeta
+import ATG.Core.OperadicContraction
+import ATG.Arithmetic.BerkovichSkeleton
+import ATG.Spectral.QuantumFreeATG
 
 /-! Kernel dependency reports for every public theorem and the principal constructions. -/
 
@@ -806,3 +809,61 @@ import ATG.Spectral.SpectralZeta
 #print axioms ATG.Spectral.SpectralZeta.cycle_zeta
 #print axioms ATG.Spectral.SpectralZeta.dag_det
 #print axioms ATG.Spectral.SpectralZeta.dag_zeta
+
+-- OperadicContraction (Ch. XXVI · Tensor-network Steiner energy, entanglement swapping & loop-tree gap)
+#print axioms ATG.Core.OperadicContraction.wires_price
+#print axioms ATG.Core.OperadicContraction.steiner_upper_bound
+#print axioms ATG.Core.OperadicContraction.steiner_minimum
+#print axioms ATG.Core.OperadicContraction.steiner_infimum
+#print axioms ATG.Core.OperadicContraction.bell_chain_triangle
+#print axioms ATG.Core.OperadicContraction.wire_chain_bound
+#print axioms ATG.Core.OperadicContraction.surplus_nonneg
+#print axioms ATG.Core.OperadicContraction.surplus_additive_on_disjoint
+#print axioms ATG.Core.OperadicContraction.bell_contract_exact
+#print axioms ATG.Core.OperadicContraction.W_contract_flattening_rank
+#print axioms ATG.Core.OperadicContraction.W_mixed_inverse
+#print axioms ATG.Core.OperadicContraction.W_pair_minor
+#print axioms ATG.Core.OperadicContraction.square_tree_bound
+#print axioms ATG.Core.OperadicContraction.square_loop_tree_gap
+#print axioms ATG.Core.OperadicContraction.square_steiner_witness
+#print axioms ATG.Core.OperadicContraction.square_squared_gap
+
+-- BerkovichSkeleton (Ch. XXVII · Bruhat-Tits discrete Laplacian, Green symmetry & A2 four-point defect)
+#print axioms ATG.Arithmetic.BerkovichSkeleton.lap_mono_at
+#print axioms ATG.Arithmetic.BerkovichSkeleton.lap_contact
+#print axioms ATG.Arithmetic.BerkovichSkeleton.max_subharmonic
+#print axioms ATG.Arithmetic.BerkovichSkeleton.root_harmonic
+#print axioms ATG.Arithmetic.BerkovichSkeleton.thermal_nonnegative
+#print axioms ATG.Arithmetic.BerkovichSkeleton.thermal_lap
+#print axioms ATG.Arithmetic.BerkovichSkeleton.thermal_subharmonic
+#print axioms ATG.Arithmetic.BerkovichSkeleton.sum_by_edges
+#print axioms ATG.Arithmetic.BerkovichSkeleton.outward_flux
+#print axioms ATG.Arithmetic.BerkovichSkeleton.dirichlet_identity
+#print axioms ATG.Arithmetic.BerkovichSkeleton.green_symmetry
+#print axioms ATG.Arithmetic.BerkovichSkeleton.apartment_four_point
+
+-- QuantumFreeATG (Ch. XXVIII · Catalan/double-factorial moments, Pauli GT curvature & |C4> cluster ranks)
+#print axioms ATG.Spectral.QuantumFreeATG.fact_succ
+#print axioms ATG.Spectral.QuantumFreeATG.fact_pos
+#print axioms ATG.Spectral.QuantumFreeATG.doubleFact_pos
+#print axioms ATG.Spectral.QuantumFreeATG.paths_fact
+#print axioms ATG.Spectral.QuantumFreeATG.catalan_central
+#print axioms ATG.Spectral.QuantumFreeATG.even_fact
+#print axioms ATG.Spectral.QuantumFreeATG.catalan_factorial
+#print axioms ATG.Spectral.QuantumFreeATG.moment_ratio
+#print axioms ATG.Spectral.QuantumFreeATG.pow_le_fact
+#print axioms ATG.Spectral.QuantumFreeATG.catalan_le_doubleFact
+#print axioms ATG.Spectral.QuantumFreeATG.catalan_lt_doubleFact
+#print axioms ATG.Spectral.QuantumFreeATG.ratio_decay
+#print axioms ATG.Spectral.QuantumFreeATG.pauli_commutator
+#print axioms ATG.Spectral.QuantumFreeATG.pauli_commutator_frobenius
+#print axioms ATG.Spectral.QuantumFreeATG.commuting_zero_defect
+#print axioms ATG.Spectral.QuantumFreeATG.commuting_zero_of_mul
+#print axioms ATG.Spectral.QuantumFreeATG.pauli_quartic_gap
+#print axioms ATG.Spectral.QuantumFreeATG.cluster_parity_factor
+#print axioms ATG.Spectral.QuantumFreeATG.diagonal_factor
+#print axioms ATG.Spectral.QuantumFreeATG.diagonal_rank_two
+#print axioms ATG.Spectral.QuantumFreeATG.adjacent_rank_four
+#print axioms ATG.Spectral.QuantumFreeATG.cluster_cyclic
+#print axioms ATG.Spectral.QuantumFreeATG.singleton_rank_two
+#print axioms ATG.Spectral.QuantumFreeATG.w_ratio_certificates

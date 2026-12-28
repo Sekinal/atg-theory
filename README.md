@@ -1,6 +1,6 @@
 # Foundations of Arithmetic Tensor Geometry
 
-**25 chapters** · [Volume V · Uncharted ATG](#volume-v--uncharted-architectures-galois-holonomy--spectral-zeta) · [The Three Walls](#the-three-walls-campaign) · [Volume IV · Harvest of `openai/math`](#volume-iv--the-great-harvest-openaimath-families-001387) · [Open-problem strikes (2024–2026)](#open-problem-strikes-20242026) · [Grand map](theorems/00_referee_audit_vol3.md#the-complete-18-chapter-grand-map-of-arithmetic-tensor-geometry) · [Referee audits](#referee-audits) · [Incubation lab](#incubation-lab--open-problem-probes) · [Discovery engine](#discovery-engine) · [Lean 4.37.1 library](#lean-4-library)
+**28 chapters** · [Volume VI · Deep Architecture](#volume-vi--deep-architecture-operads-berkovich--quantumfree-atg) · [Volume V · Uncharted ATG](#volume-v--uncharted-architectures-galois-holonomy--spectral-zeta) · [The Three Walls](#the-three-walls-campaign) · [Volume IV · Harvest of `openai/math`](#volume-iv--the-great-harvest-openaimath-families-001387) · [Open-problem strikes (2024–2026)](#open-problem-strikes-20242026) · [Grand map](theorems/00_referee_audit_vol3.md#the-complete-18-chapter-grand-map-of-arithmetic-tensor-geometry) · [Referee audits](#referee-audits) · [Incubation lab](#incubation-lab--open-problem-probes) · [Discovery engine](#discovery-engine) · [Lean 4.37.1 library](#lean-4-library)
 
 What does it cost to share a symbol among several sites? A wire measures the distance between two sites. A common alphabet on three sites can distinguish geometries with the same pairwise distances. Even when every shared alphabet has the same cost, other tensors can distinguish the prices.
 
@@ -15,6 +15,7 @@ The monograph develops this question from finite tensor restrictions to geometry
 | [Strategic pillars](#strategic-pillars) | XV–XVIII | Existence, discovery, scaling and source reconstruction |
 | [Volume IV · The Great Harvest](#volume-iv--the-great-harvest-openaimath-families-001387) | XIX–XXII | Complete reusable extraction of `openai/math` (all 382 families through Dec 27, 2026) |
 | [Volume V · Uncharted Architectures](#volume-v--uncharted-architectures-galois-holonomy--spectral-zeta) | XXIII–XXV | Galois-equivariant descent, bosonic/fermionic simplicial holonomy & ATG spectral zeta functions |
+| [Volume VI · Deep Architecture](#volume-vi--deep-architecture-operads-berkovich--quantumfree-atg) | XXVI–XXVIII | Operadic tensor networks, Berkovich/Bruhat–Tits skeletons & quantum/free-probability ATG |
 | [Incubation lab](#incubation-lab--open-problem-probes) | Rounds 1–2 | Mixed Littlewood and Euler–Mascheroni $\gamma$ |
 | [Open-problem strikes](#open-problem-strikes-20242026) | Strikes 1–3 | Disproof of Alman–Li–Pratt Conj. 8.14, sharp CGZ cutoff & $R^G$, and negative answer to Toyoda §1.3 |
 | [The Three Walls](#the-three-walls-campaign) | Walls 1–3 | Direct assault on ATG's three deepest barriers: adelic selection & triangle defect, Euler $\gamma$ determinants, and Mixed Littlewood $c\to 0$ |
@@ -129,6 +130,16 @@ Three original pure-mathematics extensions built from first principles beyond th
 | [XXIV · Higher-simplicial curvature, bosonic/fermionic holonomy & diversity separation](theorems/24_simplicial_holonomy_super_atg.md) | Cut-metric Möbius curvature vanishing & non-flat Regge tetrahedral defect, **bosonic vs. fermionic (skew-symmetric / Kasteleyn) cycle parity duality** (all odd cycles vanish identically with $\mathrm{Var}_{\mathrm{skew}}(C_3) = 0$; Kasteleyn Pfaffian perfect squares on even cycles), and two-level strict separation between Bryant–Tupper diversities and ATG spectral prices ($\mathsf W$-tensor ratio $32/27$). | [Simplicial holonomy](scripts/verify_24_simplicial_holonomy.py) | [SimplicialHolonomy](ATG/Geometry/SimplicialHolonomy.lean) |
 | [XXV · ATG spectral zeta functions, arithmetic partition functions & freezing phase transitions](theorems/25_spectral_zeta_phase_transitions.md) | Exact rational height & orbit-stratified zeta functions over $\mathbb F_q(t)$ matching Wall 1's brute-force counts (`pure: 27, 162`, `pair: 54, 1674`, binary-triple abscissa $\beta_c = 8$), rank-2 modified-energy freezing transition at $\beta_* = 2$, and **Ruelle–ATG dynamical zeta cyclotomic collapse** ($1 - z^6 - z^{12} - z^{18} - 2z^{21} - z^{30}$ at $B=8$ collapsing onto unit-circle cyclotomic poles at $B_0$ and $1$ at $B_\varnothing$). | [Spectral zeta](scripts/verify_25_spectral_zeta.py) | [SpectralZeta](ATG/Spectral/SpectralZeta.lean) |
 
+## Volume VI · Deep architecture (operads, Berkovich & quantum/free ATG)
+
+Three further structural pillars linking ATG to tensor-network operads, non-archimedean Berkovich/Bruhat–Tits geometry, and non-commutative quantum / free-probability operator spaces:
+
+| Chapter | Central theorems & constructions | Python verifier | Lean 4 module |
+|---|---|---|---|
+| [XXVI · Operadic & tensor-network ATG](theorems/26_operadic_contraction_atg.md) | Universal Steiner edge-energy upper bound for arbitrary contracted networks, Bell-chaining triangle inequality, $\mathsf W \circ_e \mathsf W$ cuts $(2,4,4)$ & tensor rank 4, and **exact unit-square treewidth-vs-loop price separation**: 4-cycle $4\log D$, optimal 2-Steiner binary tree $(2+2\sqrt 3)\log D$, center 4-star $4\sqrt 2\log D$, optimal tree-to-loop ratio $(1+\sqrt 3)/2 \approx 1.366025$ (1,031,642 graph-cut checks). | [Operadic ATG](scripts/verify_26_operadic_atg.py) | [OperadicContraction](ATG/Core/OperadicContraction.lean) |
+| [XXVII · Berkovich–Arakelov ATG & Bruhat–Tits skeletons](theorems/27_berkovich_arakelov_atg.md) | Type-II Gauss potentials on $\mathcal T_v \subset \mathbb P^1_{\mathrm{Berk}}$, **primitive total-curvature conservation** $\sum_{x\in\mathcal T_v}\Delta\varphi_T(x)=\deg_{\mathrm{prim}}(T)$, exact thermal-defect Laplacian $\Delta\delta_M = 2\mu_M - \mu_{(\det M)}$ with ramified counterexample, discrete Green's symmetry & intersection pairings across 5 local fields, and $\mathrm{PGL}_3$ $A_2$-apartment four-point defects. | [Berkovich ATG](scripts/verify_27_berkovich_atg.py) | [BerkovichSkeleton](ATG/Arithmetic/BerkovichSkeleton.lean) |
+| [XXVIII · Quantum & free-probability ATG](theorems/28_quantum_free_probability_atg.md) | Non-commutative Gibbs–von Neumann variational law with exact Golden–Thompson leading curvature $\|[A,B]\|_F^2/(24dw^3)$, **4-qubit ring cluster state $|C_4\rangle$** balanced-cut ranks $(4,4,2)$ and exact square ATG price $2\sqrt 2\,s\log 2$, and **free-semicircle vs. classical Gaussian separation** via the exact Catalan/double-factorial law $C_m/(2m-1)!! = 2^m/(m+1)!$. | [Quantum & free ATG](scripts/verify_28_quantum_free_atg.py) | [QuantumFreeATG](ATG/Spectral/QuantumFreeATG.lean) |
+
 ## Incubation lab · Open-problem probes
 
 Fresh-context "incubation walks" (isolated from ATG notation) followed by adversarial desk synthesis, exact Python verification, and Lean 4 formalization in [`incubation/`](incubation/).
@@ -195,7 +206,7 @@ python3 -m venv .venv
 python3 -m pip install numpy
 ```
 
-Run all 24 standalone verifiers, then Chapter XVI’s unit tests and discovery experiment. The subshell stops on the first failed check.
+Run all 27 standalone verifiers, then Chapter XVI’s unit tests and discovery experiment. The subshell stops on the first failed check.
 
 ```sh
 (
@@ -214,7 +225,7 @@ Each chapter table links its individual verifier. Chapter XVI uses the package i
 
 ## Lean 4 library
 
-The standalone [library entry point](ATG.lean) imports **30 mathematical modules** and the separate [`ATG/AxiomsCheck` report](ATG/AxiomsCheck.lean) (716 audited declarations across the 30 modules, zero `sorry`, zero `native_decide`, zero custom axioms). The [toolchain](lean-toolchain) pins Lean 4.37.1. The [Lake project](lakefile.lean) has no Mathlib dependency. With `elan` and Lake available, run
+The standalone [library entry point](ATG.lean) imports **33 mathematical modules** and the separate [`ATG/AxiomsCheck` report](ATG/AxiomsCheck.lean) (768 audited declarations across the 33 modules, zero `sorry`, zero `native_decide`, zero custom axioms). The [toolchain](lean-toolchain) pins Lean 4.37.1. The [Lake project](lakefile.lean) has no Mathlib dependency. With `elan` and Lake available, run
 
 ```sh
 lake build
@@ -253,6 +264,9 @@ lake env lean ATG/AxiomsCheck.lean
 | [ATG/Arithmetic/GaloisDescent](ATG/Arithmetic/GaloisDescent.lean) | Group action on log-prices, Galois-square spectral collapse, quadratic Jensen–Gibbs strict inequality, $\mathrm{GL}_4(\mathbb F_2)$ intertwining $\mu_{\mathbb F_4/\mathbb F_2}^{\otimes 2} \cong \mu_{\mathbb F_4/\mathbb F_2}^{\oplus 2}$, rank-3 optimality over $\mathbb F_2$ and Galois-orbit adelic ensemble cancellation |
 | [ATG/Geometry/SimplicialHolonomy](ATG/Geometry/SimplicialHolonomy.lean) | Exact cut-metric Möbius curvature vanishing, contact tripod gap $2/3$ and $\mathsf W$-tensor ratio $32/27$, bosonic vs. fermionic triangle/square determinants, Kasteleyn perfect square, odd-cycle reversal cancellation and diversity triangle inequality |
 | [ATG/Spectral/SpectralZeta](ATG/Spectral/SpectralZeta.lean) | Formal power-series inverse algebra, exact projective height zeta identity, rank-1/rank-2 and binary-triple orbit shell counts (`27, 54, 162, 1674, 64770`), simple-cycle trace & cyclotomic determinant $1 - z^L$ and DAG collapse $\zeta \equiv 1$ |
+| [ATG/Core/OperadicContraction](ATG/Core/OperadicContraction.lean) | Steiner edge-energy upper bound, Bell-chain triangle inequality, contraction surplus, binary wire & $\mathsf W$-gluing ranks and exact unit-square tree-vs-loop Steiner gap witness |
+| [ATG/Arithmetic/BerkovichSkeleton](ATG/Arithmetic/BerkovichSkeleton.lean) | Discrete graph Laplacian, pointwise-maximum subharmonicity, root-counting harmonicity, thermal-defect Laplacian, exact Dirichlet energy & Green's symmetry and $A_2$-apartment four-point defect |
+| [ATG/Spectral/QuantumFreeATG](ATG/Spectral/QuantumFreeATG.lean) | Exact Catalan/double-factorial law $(m+1)!C_m = 2^m(2m-1)!!$ and ratio decay, Pauli commutator Frobenius norm & Golden–Thompson quartic gap, and 4-qubit cluster state $|C_4\rangle$ parity factorization and ranks $(4,4,2)$ |
 
 The local library formalizes selected results. Its price model uses rational costs and a parameter for the positive-width sum operation. The [reference collection](reference/) includes separate upstream Lean excerpts and release records. The [Chapter XVIII comparison](theorems/18_archaeology_recovery.md#L270-L338) explains their scope. The [source audit](theorems/00_referee_audit_vol2.md#what-the-21-reference-files-establish) distinguishes definitions, class hypotheses and proved declarations.
 

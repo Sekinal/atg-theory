@@ -28,4 +28,7 @@ import ATG.Dynamics.OverlapExtinction
 import ATG.Arithmetic.GaloisDescent
 import ATG.Geometry.SimplicialHolonomy
 import ATG.Spectral.SpectralZeta
+import ATG.Core.OperadicContraction
+import ATG.Arithmetic.BerkovichSkeleton
+import ATG.Spectral.QuantumFreeATG
 import ATG.AxiomsCheck
