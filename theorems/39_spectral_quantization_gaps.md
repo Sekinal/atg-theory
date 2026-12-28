@@ -1,0 +1,307 @@
+# Volume X · Chapter XXXIX — The gap spectrum of 3-tensors and entropy-lattice quantization
+
+**Strike 6 · Uniform entropy in fixed coordinates**
+
+The repeated arm of a W changes the answer. On $\{001,010,100,200\}$ the optimum is
+$$
+ B=\sqrt[3]{(71+17\sqrt{17})/16}=2.06599033\ldots.
+$$
+This is the **first value above 2 for arbitrary finite supports**, even allowing constant legs. For **tight supports with three varying legs**, the corresponding answer is
+$$
+ D=\sqrt[3]{(11+5\sqrt5)/2}=2.23004041\ldots.
+$$
+Both statements hold without a box bound. Write $W_*=3/2^{2/3}$. With three varying legs there is no value in $(W_*,2)$. Dropping that hypothesis introduces exactly two values in this interval.
+
+## 1. Scope and terminology
+
+For a finite nonempty $S\subseteq\mathbb N^3$ take the alphabets $X_j=\pi_j S$ and write
+$$
+ h(S)=\max_{P\in\Delta(S)}\frac13\sum_{j=0}^2 H(P_j),
+ \qquad Z(S)=\exp h(S),\qquad H(q)=-\sum_i q_i\log q_i.
+$$
+Logs are natural, $0\log0=0$, and $Z(\varnothing)=0$ by convention. Tuples in the tables use one digit per coordinate. This is the fixed-coordinate quantity of [Chapter XXXIII](33_support_functional_creal.md). All statements about spectra below concern $Z$.
+
+[Costa–Dalai](https://arxiv.org/abs/1905.07355) study a slice-rank gap. [Christandl–Gesmundo–Zuiddam](https://arxiv.org/abs/2212.01668) establish subrank gaps. [Gesmundo–Zuiddam](https://arxiv.org/abs/2307.06115) obtain the next gap up to about $2.68$ for asymptotic subrank and asymptotic slice rank of 3-tensors over any field. Those results involve different optimizations. In particular, one cannot transfer their gap to a fixed uniform average of three marginal entropies. The computations here make no basis minimization and no claim of solving an outstanding tensor-rank problem.
+
+* **Three-concise** here means $|X_j|\ge2$ for all $j$, equivalently no single coordinate slice covers $S$. Tensor conciseness normally requires full flattening ranks. Merely using every letter does not ensure that condition.
+* **Free** means distinct edges agree in at most one coordinate. An **antichain** in the given product order is free. **Oblique** allows reordering the alphabets to obtain an antichain.
+* **Tight** means injective integer labels $u,v,w$ on the three alphabets have sum zero on every edge. Sorting each alphabet by its labels gives an antichain. Requiring labels increasing in a preassigned order is an additional restriction. The value $Z$ is invariant under those reorderings and leg permutations.
+
+**Threshold at 1.** A singleton has value 1. A pair at Hamming distance $d$ has value $2^{d/3}$, since each varying leg has the same binary entropy. By monotonicity, $Z>1$ iff there are two different points. Thus the first value above 1 is $\sqrt[3]2$ without restrictions, $\sqrt[3]4$ for free supports, and $W_*$ with three varying legs. Any two varying legs guarantee a pair differing in both. Indeed, take two points differing on the first of these legs. If they agree on the second, a third point changing that letter differs on the first from at least one of them.
+
+If an infinite subset of $\mathbb N^3$ is allowed and the objective is the supremum over finitely supported laws, some projection is infinite. Choosing $n$ points with distinct letters there gives $Z\ge n^{1/3}$ for every $n$. Only the finite case contributes finite levels.
+
+## 2. The dual test and the integer incidence equations
+
+**Theorem 1 (dual characterization).** For $c>0$, $Z(S)=c^{-1/3}$ iff there are positive probability vectors $q_j$ on the used alphabets and a law $p$ on $S$ with marginals $q_j$ such that
+$$
+ R_x=\prod_j q_j(x_j)\ge c\quad (x\in S),\qquad
+ p_x(R_x-c)=0\quad (x\in S).
+$$
+The inequalities alone give the upper bound, even for independent test vectors on larger alphabets. The optimal marginals are unique. A maximizing joint law need not be unique.
+
+**Proof.** For any law $P$,
+$$
+ \sum_j H(P_j)=-\sum_x P_x\log R_x-\sum_j D_{\rm KL}(P_j\Vert q_j)\le-\log c .
+$$
+The proposed $p$ attains equality. Conversely a maximizer exists by compactness. A used letter missing from its marginals would gain a term $-t\log t$ on mixing mass $t$ onto an incident edge, whereas positive entries change by $O(t)$. Hence all used letters have positive mass. At the maximum the directional derivative of the entropy sum toward $\delta_x$ equals $-\log R_x-3h(S)\le0$. Its $p$-average is zero. This gives both price conditions. Strict concavity in the marginal vectors gives uniqueness. In particular,
+$$
+ Z(S)^{-3}=\max_{q_0,q_1,q_2}\min_{x\in S}R_x .
+$$
+
+**Theorem 2 (entropy-lattice law).** An exact description of the unrestricted nonzero spectrum is obtained by the following finite integer data for each candidate. Choose three blocks of rows and distinct columns $a_e$ having one 1 in each block and zeros elsewhere. Take a nonempty linearly independent column family $A$. For a distinguished column $a_0$ let $L$ be the integer lattice generated by the differences $a_e-a_0$. Solve
+$$
+ q=Ap,\quad p>0,\quad {\bf1}^{\mathsf T}p=1,\qquad
+ q^{\ell^+}=q^{\ell^-}\quad(\ell\text{ running over generators of }L).
+$$
+Delete unused rows. Each positive solution contributes precisely $(q^{a_0})^{-1/3}$. For a prescribed larger support require coverage of its letters and $q^{a_x}\ge q^{a_0}$ on all additional columns. For the tight spectrum require an element of the rational left kernel of the **whole** incidence matrix with distinct entries within each block. Clearing denominators gives integer labels.
+
+To prove completeness, take a maximizing law of minimum support. A linear dependence among its positive columns has coefficients summing to zero by summing one block. Moving until a weight vanishes keeps the marginals fixed, a contradiction. Thus at most $\sum |X_j|-2$ active columns suffice. The binomials express exactly equality of the active products. Theorem 1 proves both directions and uniqueness of the positive solution for an independent family. This gives a polynomial membership test, including inequalities. The lattice alone omits the marginal feasibility constraint.
+
+**Algebraicity and local finiteness.** The displayed system uses rational polynomials. Its unique positive solution has real algebraic coordinates by real closed field quantifier elimination (equivalently, transfer to the real algebraic numbers). The same holds for the positive cube root. This does not require tightness or rational optimal weights. For a bound $M$, choosing one edge per letter on a largest leg with equal masses gives
+$$
+ \max_j |X_j|\le Z(S)^3\le\prod_j |X_j|.
+$$
+The upper bound follows from the alphabet entropy bounds. Hence there are only finitely many values through $M$, and exhaustive generation through $\lfloor M^3\rfloor$ letters per leg gives a terminating exact enumeration in principle. This quantization uses algebraic equations, with no universal rational grid for the entropies.
+
+## 3. A structural proof of the low levels
+
+Call two edges disjoint if they differ in all three coordinates. Every three-concise support contains either a disjoint pair or a translated and relabeled W. To see this, take a pair differing in legs 0 and 1 as in §1. If there is no disjoint pair they agree in leg 2. Choose an edge changing leg 2. To meet both previous edges it must take one of their first two letters from each, in opposite positions. This is the W pattern. Both configurations are inclusion-minimal, giving all minimal classes. Their values are respectively 2 and $W_*$, witnessed by equal masses and constant products $1/8$ and $4/27$. This proves the first concise threshold.
+
+For $\{000,110,001\}$, the last two points are disjoint. The binary upper bound is 2, so masses $(0,1/2,1/2)$ are optimal. For $\{000,110\}$ the value is $2^{2/3}$.
+
+**Theorem 3.** The complete three-concise spectrum through $D$ in increasing order is
+$$
+ W_*,\qquad 2,\qquad B,\qquad \sqrt[3]{32/3},\qquad D.
+$$
+For free, antichain or tight three-concise supports only $W_*,2,D$ occur in this range.
+
+**Proof, intersecting case.** Relabel the W as $100,010,001$. An edge meeting all three is the origin, a point on one of the three axes, or $111$. For exactly two nonzero coordinates it misses the opposite W edge. For three nonzero coordinates it must match every tip. If $111$ is present, all additional tips and the origin are excluded, and the four uniform masses give 2.
+
+Otherwise let $r_j\ge1$ count the nonzero letters on axis $j$. The positive solution of
+$$
+ \sum_j \frac{r_j}{\lambda+r_j}=1
+$$
+is unique by strict decrease from 3 to 0. Give each tip on axis $j$ mass $1/(\lambda+r_j)$ and the origin mass zero. The central letter in leg $j$ has probability $\lambda/(\lambda+r_j)$. Every tip has product $c=\lambda^2/\prod_j(\lambda+r_j)$ and the origin has product $\lambda c$. Since $\lambda\ge2$, Theorem 1 applies. Increasing any count strictly increases $Z$, since any optimum must use each new letter.
+
+| Sorted counts up to permutation | $\lambda$ | $Z^3$ |
+|---|---|---|
+| $1,1,1$ | $2$ | $27/4$ |
+| $2,1,1$ | $(1+\sqrt{17})/2$ | $(71+17\sqrt{17})/16$ |
+| $3,1,1$ | $3$ | $32/3$ |
+| $2,2,1$ | $1+\sqrt5$ | $(11+5\sqrt5)/2$ |
+
+The remaining minimal comparison is $4,1,1$. Giving the four tips on the long arm mass $1/8$ each and the other two mass $1/4$ each yields $Z^3\ge64/(3\sqrt3)>D^3$. Repetition on an arm violates freeness. In particular, splitting one arm into two has masses $(5-\sqrt{17})/4$ on **each** split tip and $(\sqrt{17}-3)/4$ on each remaining tip. The total on the split arm is $(5-\sqrt{17})/2$.
+
+**Proof, disjoint case.** A binary support containing $000,111$ has value 2. If a new letter occurs, choose a third edge using it. After permuting legs and merging other new letters into old ones, the resulting three points have one of the forms
+$$
+ \{000,111,002\},\qquad \{000,111,012\}.
+$$
+Merging can only decrease entropy, by the entropy chain rule. In the first case split total mass $s$ equally between $000,002$ and put the rest on $111$. Equal products require $s^3/2=(1-s)^3$, giving $Z=1+\sqrt[3]2>D$. In the second case give $000,111$ mass $x=(3-\sqrt5)/2$ each. The products $x^2(1-x)$ and $(1-2x)(1-x)^2$ agree and yield $D$. These comparisons follow directly by cubing positive quantities. The second configuration is equivalent to $000,011,102$, tight with labels $(0,2),(0,1),(0,-1,-2)$. W and the binary diagonal are also tight (use unit increments and offset $-1$ for W, increments $1,1,-2$ for the diagonal). Sorting labels gives antichain representatives. This completes the proof.
+
+## 4. Constant legs and symmetric supports
+
+**One constant leg.** The exact spectrum of the remaining bipartite graph, allowing either side to be constant, is
+$$
+ Z^3=\left(\sum_{i=1}^k\sqrt{n_i}\right)^2,\qquad k\ge1,\ n_i\in\mathbb Z_{>0}.
+$$
+Indeed, in each connected component of the positive-mass graph all left marginal entries agree and all right entries agree, by propagation of the constant edge product. If the sides have sizes $a_i,b_i$ and component mass $s_i$, then $s_i^2/(a_i b_i)=c$. Sum over components. Conversely use disjoint stars of sizes $1\times n_i$ with mass proportional to $\sqrt{n_i}$, spread uniformly on the edges. Free graphs in a single slice must be matchings, so their cubes are squares.
+
+Consequently the unrestricted **cubes** through 9, in order, are
+$$
+ 1,2,3,4,5,3+2\sqrt2,6,27/4,7,4+2\sqrt3,8,B^3,9.
+$$
+For the slice formula one needs at most three summands here. This proves both that $B$ is globally next after 2 and that $\sqrt[3]7$ and $\sqrt[3]{4+2\sqrt3}$ are exactly the unrestricted values in $(W_*,2)$. Tight supports allowing a constant leg start at $1,\sqrt[3]4,W_*,2,\sqrt[3]9,D$. A constant leg in a $2\times2\times3$ box gives cube at most 6, so even with missing symbols both small boxes avoid $(W_*,2)$.
+
+**Permutation symmetry.** A symmetric support on $n$ used symbols is a union of orbits indexed by multisets $e$ of size three. Let $b_e$ be their count vectors. Averaging a law over leg permutations cannot decrease the objective, by concavity. The exact problem in every dimension is to maximize $H(q)$ on $\operatorname{conv}\{b_e/3\}$. Thus Theorem 2 simplifies to $3q=\sum p_e b_e$, equal active $q^{b_e}$ and the same inactive inequalities. An independent family has at most $n$ orbits. Conversely every such family gives a symmetric support by including all permutations.
+
+For $n\ge2$ the minimum is $W_*(n-1)^{1/3}$. If there is a mixed orbit, choose one of its letters to skip and a different one to represent by this orbit. For each other unskipped symbol choose any incident orbit. Average these $n-1$ choices, allowing repeats. Every probability is at least $1/(3(n-1))$. The least entropy subject to this floor occurs at a vertex, with one entry $2/3$ and the others at the floor. All pure diagonals give $n$ if there is no mixed orbit. The union of the orbits $00i$, $1\le i<n$, attains the bound by equal products. In particular $n=5$ first reaches 3 and $n>5$ cannot contribute below or at 3. The finite symmetric table below therefore also settles the full symmetric spectrum through 3.
+
+## 5. Exact finite atlas
+
+The [verifier](../scripts/verify_40_spectral_quantization.py) found **26 tight levels through 3**, including constant legs, in formats through $4\times4\times4$. Of these, 23 use three varying legs in at least one realization. The concise search in the five specified boxes found 40 levels. The searches overlap. IDs index the sorted union of the computed families, so they are **not** global ordinals.
+
+### Reading the roots
+
+For each row, let $d$ be its displayed decimal. The value is the unique $z$ in $(d-10^{-8},d+10^{-8})$ satisfying $F(z^{-3})=0$. The coefficient list gives $F$ in **descending powers**. For instance 004 means $4c^2-71c+8=0$ with $c=z^{-3}$. Root isolation is part of the check. These specifications are exact even for degree seven. The T column marks every value realized by a tight support in the search. Its witness has priority over a general or symmetric witness.
+
+| ID | $d$ | Coefficients of $F$ | T | Witness |
+|---|---:|---|:---:|---|
+| 000 | 1.00000000 | `1,-1` | ✓ | `000` |
+| 001 | 1.58740105 | `4,-1` | ✓ | `000 011` |
+| 002 | 1.88988157 | `27,-4` | ✓ | `000 011 101` |
+| 003 | 2.00000000 | `8,-1` | ✓ | `000 111` |
+| 004 | 2.06599033 | `4,-71,8` |  | `000 001 012 102` |
+| 005 | 2.08008382 | `9,-1` | ✓ | `000 011 022` |
+| 006 | 2.20128483 | `32,-3` |  | `000 001 002 013 103` |
+| 007 | 2.23004041 | `1,11,-1` | ✓ | `000 011 102` |
+| 008 | 2.25992105 | `27,27,9,-1` |  | `000 001 112` |
+| 009 | 2.26739467 | `4,-12,1` |  | `000 011 102 112` |
+| 010 | 2.28942849 | `12,-1` | ✓ | `000 111 012 102` |
+| 011 | 2.38110158 | `27,-2` |  | `000 001 012 103` |
+| 012 | 2.43607404 | `9,-26,431,-261,16` | ✓ | `000 011 022 102` |
+| 013 | 2.44224957 | `64,33,12,-1` |  | `000 001 002 113` |
+| 014 | 2.45672183 | `4,12,14,-1` |  | `000 001 012 113` |
+| 015 | 2.46227098 | `16,-16,1` |  | `000 001 012 103 113` |
+| 016 | 2.46548630 | `9,-14,-119,8` |  | `000 011 022 102 112` |
+| 017 | 2.48112579 | `32,59,-4` |  | `000 011 102 013 103` |
+| 018 | 2.49812680 | `224,467,468,-32` |  | `000 001 112 013 103` |
+| 019 | 2.51984210 | `16,-1` | ✓ | `000 011 022 033` |
+| 020 | 2.55215107 | `144,-236,1809,-108` | ✓ | `000 011 101 022 112` |
+| 021 | 2.58740105 | `125,33,15,-1` | ✓ | `000 011 122` |
+| 022 | 2.59374151 | `1,27,-19,1` |  | `000 011 102 122` |
+| 023 | 2.59551898 | `9,-18,1` |  | `000 011 102 112 122` |
+| 024 | 2.60298471 | `8,-71,4` | ✓ | `000 111 022 102` |
+| 025 | 2.61012880 | `27,216,504,540,-32` |  | `000 011 101 112 122` |
+| 026 | 2.62074139 | `18,-1` |  | `000 111 022 122` |
+| 027 | 2.63080508 | `243,1566,2147,-1288,64` |  | `000 001 022 112 202` |
+| 028 | 2.68664206 | `27,18,-1` | ✓ | `000 011 022 112 202` |
+| 029 | 2.72568089 | `81,-4` |  | `001 010 100 002 020 200 003 030 300` |
+| 030 | 2.75350715 | `48,16,20,-1` | ✓ | `000 011 022 103` |
+| 031 | 2.75510461 | `19683,-22356,1024` | ✓ | `000 011 101 022 112 202` |
+| 032 | 2.79600831 | `16,349,-16` | ✓ | `000 011 102 023 113` |
+| 033 | 2.84732210 | `216,108,18,-1` |  | `000 001 122 212` |
+| 034 | 2.85673828 | `16,-24,1` | ✓ | `000 011 102 123` |
+| 035 | 2.85952323 | `243,675,602,-27` | ✓ | `000 111 012 122 202` |
+| 036 | 2.86560561 | `529,-12856,46698,-49440,16581,-26408,7120,-256` | ✓ | `000 011 122 023 103` |
+| 037 | 2.87563382 | `27,18,52,-26,1` |  | `000 011 122 202 212` |
+| 038 | 2.88449914 | `24,-1` | ✓ | `000 111 022 102 013 123` |
+| 039 | 2.88988157 | `29791,132,1488,-64` | ✓ | `000 111 022 202` |
+| 040 | 2.89800179 | `243,-1053,1493,-449,16` |  | `000 111 022 122 202` |
+| 041 | 2.91430839 | `512,-317,408,-16` | ✓ | `000 011 022 033 103` |
+| 042 | 2.91563731 | `216,-207,8` |  | `000 011 101 122 222` |
+| 043 | 2.95079375 | `81,-9,103,-4` | ✓ | `000 011 101 112 222` |
+| 044 | 2.96425129 | `3888,-9396,5981,-216` |  | `000 021 111 122 202 212` |
+| 045 | 2.98060072 | `120528,-230580,367895,-257528,192240,-6912` | ✓ | `000 121 211 022 112 202` |
+| 046 | 2.99417662 | `1024,-4928,759,408,-16` | ✓ | `000 011 102 023 203` |
+| 047 | 3.00000000 | `27,-1` | ✓ | `000 111 222` |
+| 061 | 3.15851469 | `250047,-72468,2048` |  | `002 020 200 003 030 300 011 101 110` |
+| 091 | 3.38110158 | `24389,-2130,348,-8` |  | `002 020 200 003 030 300 111` |
+| 154 | 3.57165237 | `729,-16` | ✓ | `000 011 102 033 223 303` |
+| 180 | 3.61071861 | `4096,-6784,3155,-64` | ✓ | `000 011 112 202 033 123 303` |
+| 232 | 3.75510461 | `79856973251047,148895124128724,52597902661584,-15748380326720,1332077051904,-76768346112,1073741824` | ✓ | `000 111 022 202 033 223 303` |
+| 240 | 3.77976315 | `54,-1` | ✓ | `000 011 122 202 133 313` |
+| 258 | 3.83617956 | `9020994678513,2599289740800,-4634247168,-243252854784,4294967296` | ✓ | `000 121 211 022 112 202 033 223 303` |
+| 298 | 3.88988157 | `205379,51540,2832,-64` | ✓ | `000 111 222 033 303` |
+| 346 | 3.93111209 | `243,-4` | ✓ | `000 111 122 202 223 333` |
+| 354 | 3.94442548 | `16974593,-9637380,2930800,-296640,4096` | ✓ | `000 021 111 132 202 233 323` |
+| 369 | 3.95569024 | `80621568,50295168,48683673,-800000` | ✓ | `000 021 111 122 232 302 033 223 313` |
+| 398 | 3.97947915 | `250047,-36234,512` |  | `002 020 200 033 303 330 112 121 211` |
+| 423 | 4.00000000 | `64,-1` | ✓ | `000 111 222 333` |
+
+### The first rectangular box
+
+With all letters used, the five values for $2\times2\times3$ across the requested sizes are
+$$
+ B,\quad D,\quad 1+\sqrt[3]2,\quad
+ \sqrt[3]{6+4\sqrt2},\quad \sqrt[3]{12}.
+$$
+They correspond to 004, 007, 008, 009 and 010. Only 007 and 010 occur for tight supports of this format. In the atlas 026 is $2^{1/3}3^{2/3}$ and 038 is $\sqrt[3]{24}$, while 039 is $1+W_*$ by the disjoint direct sum formula.
+
+### Three varying legs by support size
+
+A format gives **used** alphabet sizes. For a larger ambient box, take the union over fitting formats, allowing permutations of the legs. The size is the number of distinct points. Every matching format/size combination appears below, with a dash for an empty family.
+
+| Format | Size | All level IDs |
+|---|---:|---|
+| 222 | 2 | 003 |
+| 222 | 3 | 002 003 |
+| 222 | 4 | 002 003 |
+| 222 | 5 | 003 |
+| 222 | 6 | 003 |
+| 222 | 7 | 003 |
+| 222 | 8 | 003 |
+| 223 | 2 | — |
+| 223 | 3 | 007 008 |
+| 223 | 4 | 004 007 008 009 010 |
+| 223 | 5 | 004 007 008 009 010 |
+| 223 | 6 | 007 008 009 010 |
+| 223 | 7 | 007 009 010 |
+| 223 | 8 | 009 010 |
+| 224 | 2 | — |
+| 224 | 3 | — |
+| 224 | 4 | 011 013 014 019 |
+| 224 | 5 | 006 011 013 014 015 017 018 019 |
+| 224 | 6 | 006 011 013 014 015 017 018 019 |
+| 224 | 7 | 011 013 014 015 017 018 019 |
+| 224 | 8 | 011 014 015 017 018 019 |
+| 233 | 2 | — |
+| 233 | 3 | 021 |
+| 233 | 4 | 012 014 019 021 022 024 026 |
+| 233 | 5 | 007 012 014 016 019 020 021 022 023 024 025 026 |
+| 233 | 6 | 007 012 014 016 019 020 021 022 023 024 025 026 |
+| 233 | 7 | 012 014 016 019 020 021 022 023 024 025 026 |
+| 233 | 8 | 016 019 020 021 022 023 024 025 026 |
+| 333 | 2 | — |
+| 333 | 3 | 047 |
+| 333 | 4 | 033 034 039 047 |
+| 333 | 5 | 027 028 033 034 035 037 039 040 041 042 043 047 |
+| 333 | 6 | 011 027 028 031 033 034 035 037 038 039 040 041 042 043 044 045 047 |
+| 333 | 7 | 011 027 028 031 033 034 035 037 038 039 040 041 042 043 044 045 047 |
+| 333 | 8 | 027 028 031 033 034 035 037 038 039 040 041 042 043 044 045 047 |
+
+### Tight and symmetric families
+
+Tight counts use independent letter permutations, keeping leg positions fixed in each sorted format. Only nonempty formats are shown. The full run with `--all` gives the IDs by cardinality even above 3, and an exact defining support for each such value via Theorem 1.
+
+| Format | Tight classes | Levels at all sizes | IDs through 3 |
+|---|---:|---:|---|
+| 111 | 1 | 1 | 000 |
+| 122 | 1 | 1 | 001 |
+| 133 | 1 | 1 | 005 |
+| 144 | 1 | 1 | 019 |
+| 222 | 2 | 2 | 002 003 |
+| 223 | 2 | 2 | 007 010 |
+| 224 | 1 | 1 | 019 |
+| 233 | 5 | 5 | 012 019 020 021 024 |
+| 234 | 5 | 5 | 030 032 034 036 038 |
+| 244 | 13 | 10 | 041 047 |
+| 333 | 31 | 9 | 028 031 034 035 039 041 043 045 047 |
+| 334 | 61 | 28 | 046 |
+| 344 | 304 | 107 | — |
+| 444 | 3053 | 218 | — |
+
+The symmetric search uses labeled alphabets. It permits **all** support sizes, including full cubes. The root atlas above includes the symmetric levels beyond 3 as well.
+
+| Used symbols | Supports | All level IDs |
+|---|---:|---|
+| 2 | 13 | 002 003 |
+| 3 | 981 | 011 031 039 047 |
+| 4 | 1,044,569 | 029 061 091 154 180 232 240 258 298 346 354 369 398 423 |
+
+Every nonempty product-order antichain of the four-symbol cube was also visited, **232,847** in total. Removing tight classes and identifying letter permutations leaves 675 further classes, with 66 levels, all above 3. The union of tight and additional antichain levels has 399 values. Thus the tight and antichain lists through 3 coincide in this box, although the families differ.
+
+## 6. Reproducing and auditing the search
+
+The verifier uses Python 3, NumPy and SymPy. The standard run checks all families. The extended report also prints every higher level, indexed by its witness support and the equations of Theorem 1 when marked `KKT`.
+
+```sh
+python3 -B scripts/verify_40_spectral_quantization.py
+python3 -B scripts/verify_40_spectral_quantization.py --all
+lake build ATG.Spectral.SpectralQuantization && lake env lean -DwarningAsError=true ATG/Spectral/SpectralQuantization.lean
+```
+
+**Exhaustion.** The concise scan visits 14,800 classes and the tight scan 3,481. Represent a support by its sorted nonempty slices on the last leg. Keep the least sequence under the first two alphabet permutations. An improvement of a prefix improves the full sorted sequence, since adding further slices can only decrease its first order statistics. Full projections are tested at the leaves. Tight slices are disjoint matchings, so there can be at most 16 edges. Within each slice the row-plus-column labels must coincide. Integer elimination checks whether these equations force equality of two rows, columns or distinct slice sums. If none is forced, their finitely many proper equality subspaces cannot cover the rational solution space. A rational choice avoiding all collisions, cleared of denominators, is the required grading. Prefix pruning is sound since forced equalities persist.
+
+The independent antichain scan takes points in lexicographic order, retaining only later incomparable points. Tight representatives need no second optimization, since sorting their labels puts them in this scan. A separate orbit-mask recursion visits 1,045,563 symmetric supports on two through four symbols. It reuses a candidate only between an active subset and the superset whose inequalities are checked for that subset.
+
+**Algebraic checks.** Newton iteration proposes an active family and a partition of the letters by marginal probability. For a class with multiplicity $m_i$ and common probability $q_i$, its total mass $m_iq_i$ is the average of the counts of class $i$ on the edges. These linear equations, the active cubic equations and $ct=1$ give an elimination system. In the atlas, exact Gröbner elimination over the rationals supplies a polynomial for $c$ and expressions for the $q_i$ in the isolated root. The verifier counts roots in the stated rational interval, reduces every edge product modulo the selected factor, and uses rational interval arithmetic to prove signs. It solves for positive joint weights in **each original incidence matrix**, checking all marginal equations and normalization. When two descriptions give the same value, it checks the same monic factor and isolating interval. All 424 reported intervals are pairwise disjoint. No identification rests solely on rounded decimals.
+
+**Higher levels.** For larger systems outside the atlas the verifier also uses a convexity certificate. Within one proposed level and multiplicity pattern form the convex hull of the vectors $b_e/m$ (entrywise division), over all proposed instances, with $b_e$ the class counts. Maximize $G(q)=-\sum_i m_i q_i\log q_i$. For each actual law, averaging equal-class entries increases or preserves the entropy sum, so this is a common upper bound. Conversely it suffices to lift its maximizer to each original instance.
+
+At a rational trial point $Q$ made from trial masses, let $l$ be the minimum product over the hull generators and $u$ the maximum over the trial generators. The dual inequality and averaging at $Q$ give
+$$
+ -\log u\le G(Q)\le G(q^*)\le-\log l .
+$$
+The same derivative proof as Theorem 1 applies, because the total weighted mass is 3. The Hessian of $-G$ dominates the identity on the positive cube. Hence $\|Q-q^*\|_2^2\le2\log(u/l)\le2(u-l)/l$. The verifier bounds this last quantity by $\varepsilon^2$ with $\varepsilon=10^{-7}$. Edges whose product at $Q-\varepsilon\mathbf1$ exceeds $u$ cannot be active. For all remaining generators the program checks that the linear map recovered from an independent set of rows solves the full marginal equations. The coordinate error bound proves positivity of its joint weights at $q^*$. Normalization follows by summing one marginal. This proves equality across the grouped instances. In the special case of full incidence matrices equal up to row and column permutations, direct rational product bounds and invariance of the entropy sum suffice.
+
+## 7. Kernel boundary
+
+The [Lean module](../ATG/Spectral/SpectralQuantization.lean) imports the fixed-support and slice-rank developments and uses their `CReal` operations. The following are kernel results.
+
+* `kl_dual_certificate` allows three independent distributions, checks their normalizations on covering alphabets, and gives the entropy upper bound for **every** supported law. `flat_prices` supplies an attainment criterion for a joint law covering the whole support.
+* `above_one_iff`, `two_leg_wire_lower_bound`, `pair_exact`, `fan_exact` and `concise_three_lower_bound` give the threshold tests and the two minimal concise patterns.
+* `concise_gap` excludes $(W_*,2)$ in arbitrary finite three-concise supports. `box223_gap` covers every subset of the indicated box, including the binary cube. `line_exact` and `seven_between` exhibit the unrestricted counterexample.
+* `exact_level_evaluations` supplies four attained log optima with their power identities. In the split case the identity is $B^3(71-17\sqrt{17})=8$. `strict_spectral_ladder` proves $1<\sqrt[3]4<W_*<2<B<3$ and excludes every natural-number flattening rank for the three intermediate nonintegral values.
+
+The four requested theorems and both gap theorems use only the standard Lean logical dependencies `propext`, `Classical.choice` and `Quot.sound`. The general necessity argument, lattice classification, minimality above 2 and the finite catalogue are proved or checked outside Lean as described above. In particular, the kernel checks the split value and the gap below 2. The argument that no value falls strictly between 2 and the split value uses §§3–4.

@@ -44,6 +44,10 @@ import ATG.Geometry.CopositiveGraphBound
 import ATG.Spectral.EdgeSpectrumRigidity
 import ATG.Arithmetic.PencilModuliCollapse
 import ATG.Geometry.ProductPriceability
+import ATG.Spectral.SpectralQuantization
+import ATG.Geometry.OddCycleHolonomy
+import ATG.Spectral.QuantumNetworkFlow
+import ATG.Calculus.DetPermSeparation
 
 /-! Kernel dependency reports for every public theorem and the principal constructions. -/
 
@@ -1579,3 +1583,79 @@ import ATG.Geometry.ProductPriceability
 #print axioms ATG.Geometry.ProductPriceability.uniform_lower
 #print axioms ATG.Geometry.ProductPriceability.rational_pair_bounds
 #print axioms ATG.Geometry.ProductPriceability.submodular_width_certificate
+
+-- SpectralQuantization
+#print axioms ATG.Spectral.SpectralQuantization.height_cube
+#print axioms ATG.Spectral.SpectralQuantization.kl_dual_certificate
+#print axioms ATG.Spectral.SpectralQuantization.flat_prices
+#print axioms ATG.Spectral.SpectralQuantization.split_cube
+#print axioms ATG.Spectral.SpectralQuantization.wire_cube
+#print axioms ATG.Spectral.SpectralQuantization.wire_exact
+#print axioms ATG.Spectral.SpectralQuantization.fork_exact
+#print axioms ATG.Spectral.SpectralQuantization.split_exact
+#print axioms ATG.Spectral.SpectralQuantization.exact_level_evaluations
+#print axioms ATG.Spectral.SpectralQuantization.strict_spectral_ladder
+#print axioms ATG.Spectral.SpectralQuantization.fan_of_meets
+#print axioms ATG.Spectral.SpectralQuantization.pair_exact
+#print axioms ATG.Spectral.SpectralQuantization.fan_exact
+#print axioms ATG.Spectral.SpectralQuantization.concise_three_lower_bound
+#print axioms ATG.Spectral.SpectralQuantization.concise_gap
+#print axioms ATG.Spectral.SpectralQuantization.box223_gap
+#print axioms ATG.Spectral.SpectralQuantization.line_exact
+#print axioms ATG.Spectral.SpectralQuantization.seven_between
+#print axioms ATG.Spectral.SpectralQuantization.two_leg_wire_lower_bound
+#print axioms ATG.Spectral.SpectralQuantization.above_one_iff
+
+-- OddCycleHolonomy
+#print axioms ATG.Geometry.OddCycleHolonomy.odd_cycle_copos_exact
+#print axioms ATG.Geometry.OddCycleHolonomy.odd_cycle_eucl_lower
+#print axioms ATG.Geometry.OddCycleHolonomy.odd_cycle_eucl_gap
+#print axioms ATG.Geometry.OddCycleHolonomy.cubic_cut_copositivity
+#print axioms ATG.Geometry.OddCycleHolonomy.fano_max_cut_and_bound
+#print axioms ATG.Geometry.OddCycleHolonomy.C7_four_sharpen
+#print axioms ATG.Geometry.OddCycleHolonomy.odd_cycle_max_cut
+#print axioms ATG.Geometry.OddCycleHolonomy.cubic_half_perimeter
+#print axioms ATG.Geometry.OddCycleHolonomy.cubic_metric_bound
+
+-- QuantumNetworkFlow
+#print axioms ATG.Spectral.QuantumNetworkFlow.rank_deficient
+#print axioms ATG.Spectral.QuantumNetworkFlow.wide_kernel
+#print axioms ATG.Spectral.QuantumNetworkFlow.pencil_defect
+#print axioms ATG.Spectral.QuantumNetworkFlow.qmf_strictly_lt_mincut
+#print axioms ATG.Spectral.QuantumNetworkFlow.minor_le
+#print axioms ATG.Spectral.QuantumNetworkFlow.bridge_attained
+#print axioms ATG.Spectral.QuantumNetworkFlow.bridge_two
+#print axioms ATG.Spectral.QuantumNetworkFlow.qmf_exact
+#print axioms ATG.Spectral.QuantumNetworkFlow.routed
+#print axioms ATG.Spectral.QuantumNetworkFlow.cube_gain
+#print axioms ATG.Spectral.QuantumNetworkFlow.power_bridge
+#print axioms ATG.Spectral.QuantumNetworkFlow.cutEntropy_eq
+#print axioms ATG.Spectral.QuantumNetworkFlow.laminar_entropy_product_add
+#print axioms ATG.Spectral.QuantumNetworkFlow.cutZeta_mul
+#print axioms ATG.Spectral.QuantumNetworkFlow.cutZeta_add
+#print axioms ATG.Spectral.QuantumNetworkFlow.ghz_cut_support
+#print axioms ATG.Spectral.QuantumNetworkFlow.ordered_coefficients
+#print axioms ATG.Spectral.QuantumNetworkFlow.shape_entropies
+#print axioms ATG.Spectral.QuantumNetworkFlow.nonlaminar_crossing_gap
+#print axioms ATG.Spectral.QuantumNetworkFlow.spectrum_cap
+#print axioms ATG.Spectral.QuantumNetworkFlow.crossing_spectra
+#print axioms ATG.Spectral.QuantumNetworkFlow.fixed_support_gap
+
+-- DetPermSeparation
+#print axioms ATG.Calculus.DetPermSeparation.char2_collapse
+#print axioms ATG.Calculus.DetPermSeparation.perm3_rank_le_4
+#print axioms ATG.Calculus.DetPermSeparation.det3_rank_le_5
+#print axioms ATG.Calculus.DetPermSeparation.perm3_not_rank_3
+#print axioms ATG.Calculus.DetPermSeparation.det3_not_rank_4
+#print axioms ATG.Calculus.DetPermSeparation.perm3_rank_eq_4
+#print axioms ATG.Calculus.DetPermSeparation.det3_rank_eq_5
+#print axioms ATG.Calculus.DetPermSeparation.perm3_slice_rank_3
+#print axioms ATG.Calculus.DetPermSeparation.det3_slice_rank_3
+#print axioms ATG.Calculus.DetPermSeparation.det3_perm3_exact_slice_rank_3
+#print axioms ATG.Calculus.DetPermSeparation.perm3_subrank_2
+#print axioms ATG.Calculus.DetPermSeparation.det3_subrank_2
+#print axioms ATG.Calculus.DetPermSeparation.perm3_commutator
+#print axioms ATG.Calculus.DetPermSeparation.signed3_equiv
+#print axioms ATG.Calculus.DetPermSeparation.signed3_rank_le_four_iff
+#print axioms ATG.Calculus.DetPermSeparation.det3_perm3_same_support_and_zeta
+#print axioms ATG.Calculus.DetPermSeparation.det3_perm3_identical_support_functional

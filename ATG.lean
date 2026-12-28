@@ -7,11 +7,15 @@ import ATG.Core.TensorSemiring
 import ATG.Core.SliceRankSeparation
 import ATG.Spectral.SupportFunctional
 import ATG.Spectral.EdgeSpectrumRigidity
+import ATG.Spectral.SpectralQuantization
+import ATG.Spectral.QuantumNetworkFlow
 import ATG.Arithmetic.FrobeniusInvariance
 import ATG.Arithmetic.PencilModuliCollapse
 import ATG.Geometry.ProductMetricFrontier
 import ATG.Geometry.ProductPriceability
 import ATG.Geometry.CopositiveGraphBound
+import ATG.Geometry.OddCycleHolonomy
+import ATG.Calculus.DetPermSeparation
 import ATG.Geometry.Curvature
 import ATG.Arithmetic.Height
 import ATG.Calculus.Canonical
