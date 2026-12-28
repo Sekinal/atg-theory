@@ -1,5 +1,8 @@
 import ATG.Core.Layout
 import ATG.Core.Price
+import ATG.Core.ConstructivePrice
+import ATG.Core.StrassenExistence
+import ATG.Core.RealBridge
 import ATG.Geometry.Curvature
 import ATG.Arithmetic.Height
 import ATG.Calculus.Canonical
@@ -31,4 +34,5 @@ import ATG.Spectral.SpectralZeta
 import ATG.Core.OperadicContraction
 import ATG.Arithmetic.BerkovichSkeleton
 import ATG.Spectral.QuantumFreeATG
+import ATG.Core.UnifiedBridge
 import ATG.AxiomsCheck

@@ -1,6 +1,6 @@
 # Foundations of Arithmetic Tensor Geometry
 
-**28 chapters** · [Volume VI · Deep Architecture](#volume-vi--deep-architecture-operads-berkovich--quantumfree-atg) · [Volume V · Uncharted ATG](#volume-v--uncharted-architectures-galois-holonomy--spectral-zeta) · [The Three Walls](#the-three-walls-campaign) · [Volume IV · Harvest of `openai/math`](#volume-iv--the-great-harvest-openaimath-families-001387) · [Open-problem strikes (2024–2026)](#open-problem-strikes-20242026) · [Grand map](theorems/00_referee_audit_vol3.md#the-complete-18-chapter-grand-map-of-arithmetic-tensor-geometry) · [Referee audits](#referee-audits) · [Incubation lab](#incubation-lab--open-problem-probes) · [Discovery engine](#discovery-engine) · [Lean 4.37.1 library](#lean-4-library)
+**31 chapters** · [Volume VII · First-Principles Existence](#volume-vii--first-principles-existence-constructive-prices-strassen--creal) · [Volume VI · Deep Architecture](#volume-vi--deep-architecture-operads-berkovich--quantumfree-atg) · [Volume V · Uncharted ATG](#volume-v--uncharted-architectures-galois-holonomy--spectral-zeta) · [The Three Walls](#the-three-walls-campaign) · [Volume IV · Harvest of `openai/math`](#volume-iv--the-great-harvest-openaimath-families-001387) · [Open-problem strikes (2024–2026)](#open-problem-strikes-20242026) · [Grand map](theorems/00_referee_audit_vol4_6.md#the-complete-28-chapter--3-strike--3-wall-grand-map-of-arithmetic-tensor-geometry) · [Referee audits](#referee-audits) · [Incubation lab](#incubation-lab--open-problem-probes) · [Discovery engine](#discovery-engine) · [Lean 4.37.1 library](#lean-4-library)
 
 What does it cost to share a symbol among several sites? A wire measures the distance between two sites. A common alphabet on three sites can distinguish geometries with the same pairwise distances. Even when every shared alphabet has the same cost, other tensors can distinguish the prices.
 
@@ -16,6 +16,7 @@ The monograph develops this question from finite tensor restrictions to geometry
 | [Volume IV · The Great Harvest](#volume-iv--the-great-harvest-openaimath-families-001387) | XIX–XXII | Complete reusable extraction of `openai/math` (all 382 families through Dec 27, 2026) |
 | [Volume V · Uncharted Architectures](#volume-v--uncharted-architectures-galois-holonomy--spectral-zeta) | XXIII–XXV | Galois-equivariant descent, bosonic/fermionic simplicial holonomy & ATG spectral zeta functions |
 | [Volume VI · Deep Architecture](#volume-vi--deep-architecture-operads-berkovich--quantumfree-atg) | XXVI–XXVIII | Operadic tensor networks, Berkovich/Bruhat–Tits skeletons & quantum/free-probability ATG |
+| [Volume VII · First-Principles Existence](#volume-vii--first-principles-existence-constructive-prices-strassen--creal) | XXIX–XXXI | Constructive positive-width cut prices, zero-Mathlib Strassen existence & Bishop `CReal` Gibbs duality |
 | [Incubation lab](#incubation-lab--open-problem-probes) | Rounds 1–2 | Mixed Littlewood and Euler–Mascheroni $\gamma$ |
 | [Open-problem strikes](#open-problem-strikes-20242026) | Strikes 1–3 | Disproof of Alman–Li–Pratt Conj. 8.14, sharp CGZ cutoff & $R^G$, and negative answer to Toyoda §1.3 |
 | [The Three Walls](#the-three-walls-campaign) | Walls 1–3 | Direct assault on ATG's three deepest barriers: adelic selection & triangle defect, Euler $\gamma$ determinants, and Mixed Littlewood $c\to 0$ |
@@ -49,6 +50,7 @@ Read the verdicts alongside the chapters. Corrections and later resolutions are 
 | [Volume I](theorems/00_referee_audit.md#verdicts) | I–IV | [Prescribed degrees and rational places](theorems/00_referee_audit.md#equality-at-prescribed-degree) |
 | [Volume II](theorems/00_referee_audit_vol2.md#verdicts) | V–VIII | [Constant-field existence](theorems/00_referee_audit_vol2.md#the-constant-field-input), [octonion table](theorems/00_referee_audit_vol2.md#cartan-multiplicity-and-the-octonion-table) and [six-point inversion](theorems/00_referee_audit_vol2.md#the-six-point-inversion) |
 | [Volume III, Dynamics and pillars](theorems/00_referee_audit_vol3.md#verdicts) | IX–XVIII | [Five-site book test](theorems/00_referee_audit_vol3.md#x-and-xv--the-book-settles-the-five-site-test), [finite separation repair](theorems/00_referee_audit_vol3.md#xi--repair-of-the-finite-separation-argument) and [engine review](theorems/00_referee_audit_vol3.md#xvi--engine-review-and-a-reproducible-input-failure) |
+| [Volumes IV–VI, Strikes 1–3 & Walls 1–3](theorems/00_referee_audit_vol4_6.md) | XIX–XXVIII, Strikes 1–3, Walls 1–3 | 16 verdicts (3 Pass, 10 Qualify, 3 Correct), sparse-output collapse audit, XXII/Wall 2/XXVI fixes and 34-entry Grand Map |
 
 ## One triangle, three realizations
 
@@ -140,6 +142,17 @@ Three further structural pillars linking ATG to tensor-network operads, non-arch
 | [XXVII · Berkovich–Arakelov ATG & Bruhat–Tits skeletons](theorems/27_berkovich_arakelov_atg.md) | Type-II Gauss potentials on $\mathcal T_v \subset \mathbb P^1_{\mathrm{Berk}}$, **primitive total-curvature conservation** $\sum_{x\in\mathcal T_v}\Delta\varphi_T(x)=\deg_{\mathrm{prim}}(T)$, exact thermal-defect Laplacian $\Delta\delta_M = 2\mu_M - \mu_{(\det M)}$ with ramified counterexample, discrete Green's symmetry & intersection pairings across 5 local fields, and $\mathrm{PGL}_3$ $A_2$-apartment four-point defects. | [Berkovich ATG](scripts/verify_27_berkovich_atg.py) | [BerkovichSkeleton](ATG/Arithmetic/BerkovichSkeleton.lean) |
 | [XXVIII · Quantum & free-probability ATG](theorems/28_quantum_free_probability_atg.md) | Non-commutative Gibbs–von Neumann variational law with exact Golden–Thompson leading curvature $\|[A,B]\|_F^2/(24dw^3)$, **4-qubit ring cluster state $|C_4\rangle$** balanced-cut ranks $(4,4,2)$ and exact square ATG price $2\sqrt 2\,s\log 2$, and **free-semicircle vs. classical Gaussian separation** via the exact Catalan/double-factorial law $C_m/(2m-1)!! = 2^m/(m+1)!$. | [Quantum & free ATG](scripts/verify_28_quantum_free_atg.py) | [QuantumFreeATG](ATG/Spectral/QuantumFreeATG.lean) |
 
+## Volume VII · First-principles existence (constructive prices, Strassen & `CReal`)
+
+Closing ATG's foundational existence and continuous–formal gap completely inside zero-dependency Lean 4.37.1 (`Std` only, no Mathlib):
+
+| Chapter | Central first-principles theorems & constructions | Python verifier | Lean 4 module |
+|---|---|---|---|
+| [XXIX · Constructive flattening, cut-metric & $p$-adic prices](theorems/29_constructive_flattening_tree_prices.md) | Discovered & kernel-proved the sparse-output collapse of unrestricted `ATG.FlexPrice` (`flex_gauss`, `MultPrice.collapse`), proved exact rectangularity necessity/sufficiency (`RectPrice`, `universal_target`), constructed genuine positive-width `cutRankPrice` over $\mathbb Q$ (Kronecker rank multiplicativity, wire $=n$, $M_2 = 4$, weighted cut products & Hölder equality), plus general $p$-adic `gaussPrice` inhabiting `ATG.Price`. | [Constructive prices](scripts/verify_29_constructive_prices.py) | [ConstructivePrice](ATG/Core/ConstructivePrice.lean) |
+| [XXX · First-principles Strassen spectral existence](theorems/30_first_principles_spectral_existence.md) | Complete zero-Mathlib Lean 4.37.1 proof of **Strassen's Asymptotic Spectrum Existence & Duality Theorem**: `zorn_preorder` from `Classical.choice`, `maximal_total`, Dedekind-cut arithmetic (`cut_add`, `cut_mul`), `subexp_duality`, `subexp_separation`, and `asymptotic_sandwich`, paired with explicit flattening, support and quantum functionals. | [Strassen existence](scripts/verify_30_spectral_existence.py) | [StrassenExistence](ATG/Core/StrassenExistence.lean) |
+| [XXXI · Constructive real analysis & positive-width `RealPrice`](theorems/31_constructive_real_analysis_atg.md) | Zero-dependency Bishop regular Cauchy reals `CReal`, ordered commutative ring, Taylor `rexp`, inverse `rlog` (plus verified executable bisection), **real Gibbs–Shannon variational duality** (`kl_nonneg`, `gibbs_variational`, `gibbs_attained`, `jensen_gibbs_lse`), and real-valued positive-width `RealPrice` eliminating the abstract `Warm` parameter. | [Real bridge](scripts/verify_31_real_bridge.py) | [RealBridge](ATG/Core/RealBridge.lean) |
+| [Audit IV–VI · Unified core bridge & adversarial referee audit](theorems/00_referee_audit_vol4_6.md) | Bridges `Layout`, `Price`, `Curvature`, `OperadicContraction`, `GaloisDescent`, `SimplicialHolonomy`, `ConstructivePrice`, and `RealBridge` into one stack—proving `joint_nonvacuity` and `positive_real_M2` (`(cutRealPrice isolateZero)(M_2) = some (rlog 4) > 0`)—alongside a 16-document adversarial audit. | [Core bridge](scripts/verify_32_core_bridge.py) | [UnifiedBridge](ATG/Core/UnifiedBridge.lean) |
+
 ## Incubation lab · Open-problem probes
 
 Fresh-context "incubation walks" (isolated from ATG notation) followed by adversarial desk synthesis, exact Python verification, and Lean 4 formalization in [`incubation/`](incubation/).
@@ -206,7 +219,7 @@ python3 -m venv .venv
 python3 -m pip install numpy
 ```
 
-Run all 27 standalone verifiers, then Chapter XVI’s unit tests and discovery experiment. The subshell stops on the first failed check.
+Run all 31 standalone verifiers, then Chapter XVI’s unit tests and discovery experiment. The subshell stops on the first failed check.
 
 ```sh
 (
@@ -225,7 +238,7 @@ Each chapter table links its individual verifier. Chapter XVI uses the package i
 
 ## Lean 4 library
 
-The standalone [library entry point](ATG.lean) imports **33 mathematical modules** and the separate [`ATG/AxiomsCheck` report](ATG/AxiomsCheck.lean) (768 audited declarations across the 33 modules, zero `sorry`, zero `native_decide`, zero custom axioms). The [toolchain](lean-toolchain) pins Lean 4.37.1. The [Lake project](lakefile.lean) has no Mathlib dependency. With `elan` and Lake available, run
+The standalone [library entry point](ATG.lean) imports **37 mathematical modules** and the separate [`ATG/AxiomsCheck` report](ATG/AxiomsCheck.lean) (1,100 audited declarations across the 37 modules, zero `sorry`, zero `native_decide`, zero custom axioms). The [toolchain](lean-toolchain) pins Lean 4.37.1. The [Lake project](lakefile.lean) has no Mathlib dependency. With `elan` and Lake available, run
 
 ```sh
 lake build
@@ -267,6 +280,10 @@ lake env lean ATG/AxiomsCheck.lean
 | [ATG/Core/OperadicContraction](ATG/Core/OperadicContraction.lean) | Steiner edge-energy upper bound, Bell-chain triangle inequality, contraction surplus, binary wire & $\mathsf W$-gluing ranks and exact unit-square tree-vs-loop Steiner gap witness |
 | [ATG/Arithmetic/BerkovichSkeleton](ATG/Arithmetic/BerkovichSkeleton.lean) | Discrete graph Laplacian, pointwise-maximum subharmonicity, root-counting harmonicity, thermal-defect Laplacian, exact Dirichlet energy & Green's symmetry and $A_2$-apartment four-point defect |
 | [ATG/Spectral/QuantumFreeATG](ATG/Spectral/QuantumFreeATG.lean) | Exact Catalan/double-factorial law $(m+1)!C_m = 2^m(2m-1)!!$ and ratio decay, Pauli commutator Frobenius norm & Golden–Thompson quartic gap, and 4-qubit cluster state $|C_4\rangle$ parity factorization and ranks $(4,4,2)$ |
+| [ATG/Core/ConstructivePrice](ATG/Core/ConstructivePrice.lean) | General $p$-adic `gaussPrice` inhabiting `ATG.Price`, kernel-proved sparse-output collapse (`flex_gauss`, `MultPrice.collapse`), rectangularity characterization (`RectPrice`, `universal_target`), positive-width `cutRankPrice` over $\mathbb Q$ (Kronecker rank, wire $=n$, $M_2=4$), weighted cut products & Hölder equality |
+| [ATG/Core/StrassenExistence](ATG/Core/StrassenExistence.lean) | Zero-Mathlib Zorn's lemma, maximal Strassen preorder totality, Dedekind-cut semiring homomorphisms (`cut_add`, `cut_mul`), Strassen `subexp_duality`, `subexp_separation` and `asymptotic_sandwich` |
+| [ATG/Core/RealBridge](ATG/Core/RealBridge.lean) | Bishop regular Cauchy reals `CReal`, ordered commutative ring, Taylor `rexp`, inverse `rlog`, real Gibbs–Shannon variational duality (`kl_nonneg`, `gibbs_variational`, `gibbs_attained`, `jensen_gibbs_lse`) and real-valued positive-width `RealPrice` |
+| [ATG/Core/UnifiedBridge](ATG/Core/UnifiedBridge.lean) | Inter-module bridge unifying `Layout`, `Price`, `Curvature`, `OperadicContraction`, `GaloisDescent`, `SimplicialHolonomy`, `ConstructivePrice` and `RealBridge`: `joint_nonvacuity`, `calibrated_width_zero`, `cutRealPrice` and `positive_real_M2` ($M_2 \mapsto \log 4 > 0$) |
 
 The local library formalizes selected results. Its price model uses rational costs and a parameter for the positive-width sum operation. The [reference collection](reference/) includes separate upstream Lean excerpts and release records. The [Chapter XVIII comparison](theorems/18_archaeology_recovery.md#L270-L338) explains their scope. The [source audit](theorems/00_referee_audit_vol2.md#what-the-21-reference-files-establish) distinguishes definitions, class hypotheses and proved declarations.
 
